@@ -3,7 +3,7 @@ app/node_modules/
 app/out/
 app/logs/
 app/.runtime/mail-config.json
-app/.runtime/mobile-news-*.json
-app/.runtime/mobile-dlsite-*.json
+app/.runtime/mobile-news-20*.json
+app/.runtime/mobile-dlsite-20*.json
 app/.runtime/schedule/mobile-run.json
 *.tmp-*
