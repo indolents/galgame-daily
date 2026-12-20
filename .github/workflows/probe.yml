@@ -1,5 +1,5 @@
 name: probe-tieba
-on: workflow_dispatch: {}
+on:/n  workflow_dispatch:
 jobs:
   probe:
     runs-on: ubuntu-latest
