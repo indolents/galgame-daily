@@ -1,0 +1,29 @@
+name: probe-tieba
+on: workflow_dispatch: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: cd app && npm ci --omit=dev --no-audit --no-fund
+      - name: Probe list and content anonymously
+        run: |
+          node -e "
+          const t=require('./app/runner/tieba.cjs');
+          (async()=>{
+            const list=await t.listPage(1);
+            console.log('LIST_OK posts='+list.posts.length);
+            const cand=list.posts.filter(p=>!p.isTop).slice(0,2);
+            for(const c of cand){
+              console.log('TRY '+c.id+' '+c.title.slice(0,30));
+              const p=await t.fetchPost(c.id);
+              console.log('RESULT id='+p.id+' err='+(p.error||'none')+' title='+p.title.slice(0,30)+' floors='+p.floors.length+' pages='+p.pageCount+' filtered='+p.filtered);
+              if(p.floors&&p.floors[0]) console.log('FLOOR1 '+p.floors[0].text.replace(/\s+/g,' ').slice(0,80));
+              await new Promise(r=>setTimeout(r,1500));
+            }
+          })().catch(e=>{console.error('PROBE_FAIL',e.message);process.exit(1)});
+          "
