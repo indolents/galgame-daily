@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"Evening Survivor\",\"studio\":\"男爵領\",\"summary\":\"某日，整座城市突然坠入异界，旧支配者复活，北神乐来澄与友人们遭到异形袭击，被撕裂、侵犯、肢解与吞食。她成为唯一的幸存者，从血与脏腑之海中爬起，立誓为友人复仇，并一定要活到最后。页面注明本作是虚构作品，体验版目前仅用于验证运行，与制品版存在差异，且部分背景图像使用了AI图像。\",\"appeal\":\"女主人公在亲友被惨杀后孤身求生，并以复仇为动力的绝望生存剧。\",\"novelty\":\"整座城市突坠异界、旧支配者复活的舞台设定；官方另注明背景图像部分使用AI生成。\",\"releaseDate\":\"2026-01-20\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"オカルト\",\"売春/援交\",\"命令/無理矢理\"],\"gameType\":\"页面未明确说明\"}]}",
+  "usage": {
+    "inputTokens": 877,
+    "outputTokens": 1150,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9323
+  },
+  "completed": true
+}

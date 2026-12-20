@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"悪虐融合シンセシス\",\"studio\":\"ふぉるろーん\",\"summary\":\"勇者打倒魔王、人类开始侵略魔界已数十年，一名隐居魔界边境的魔族完成了将人类与魔物融合的禁忌魔术。为取得材料，该魔族袭击人类据点、俘虏士兵并加以凌○，再将其改造成忠于自己的怪物娘。随后编成融合体「モン娘」军团，向人类夺回魔界。\",\"appeal\":\"以3D呈现人外娘/怪物娘题材，融合捕获、精神支配、恶堕与调教等要素。\",\"novelty\":\"围绕人类与魔物融合体「モン娘」的编成与夺回魔界展开；页面未明确说明具体玩法系统。\",\"releaseDate\":\"2026-10-24\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"人外娘/モンスター娘\",\"ファンタジー\",\"悪堕ち\",\"命令/無理矢理\",\"精神支配\",\"しつけ\",\"屈辱\"],\"gameType\":\"3D作品\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 783,
+    "outputTokens": 713,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8792
+  },
+  "completed": true
+}

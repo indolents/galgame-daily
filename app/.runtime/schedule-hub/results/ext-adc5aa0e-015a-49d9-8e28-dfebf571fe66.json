@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"超昂大戦 エスカレーションヒロインズ\",\"studio\":\"アリスソフト\",\"summary\":\"迎来开服 6 周年的 R18 网页游戏，本周先开前夜祭：登录送蝶鉱石、主线体力减半、经验加成等十项活动，下周进入周年本番。\",\"appeal\":\"老牌厂商的跨作品女主角大乱斗，周年福利一次放满。\",\"novelty\":\"6 周年特设站公开，主线第 4 部与新联动预告同步放出。\",\"releaseDate\":null,\"eventType\":\"other\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"活动\",\"网页游戏\",\"周年\"],\"gameType\":\"SLG\",\"newsRole\":\"other\"},{\"title\":\"アトラク=ナクア\",\"studio\":\"アリスソフト\",\"summary\":\"1997 年的 AliceSoft 名作，本次以复刻联动形式回到《超昂大戦》，活动「あやかしと呼ばれた少女」复刻中，女郎蜘蛛初音与奏子限时登场。\",\"appeal\":\"蜘蛛姐妹的经典设定重现，还带两套限定皮肤。\",\"novelty\":\"复刻活动与《ぱすてるチャイム》的封印设定交叉，跨作品联动。\",\"releaseDate\":\"1997-12-18\",\"eventType\":\"other\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"复刻联动\",\"经典\",\"活动\"],\"gameType\":\"AVG\",\"newsRole\":\"other\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

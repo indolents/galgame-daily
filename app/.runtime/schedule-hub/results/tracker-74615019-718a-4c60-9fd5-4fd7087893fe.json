@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"もんむす・くえすと!前章 ～負ければ妖女に犯される～\",\"studio\":\"とろとろレジスタンス\",\"summary\":\"这是一款以幻想世界为舞台的成人向RPG冒险游戏。见习勇者少年为了建立人类与魔物能够共存的世界，踏上讨伐魔王的旅程；通常部分采用冒险形式，战斗部分采用指令式RPG形式。\",\"appeal\":\"战斗失败后会被女性型妖女怪物逆推，且不含男性主动侵犯女性的场景，主打彻底偏向M向的内容。\",\"novelty\":\"60种以上敌人全部为女性型怪物，几乎都会发动快乐攻击，并且每只怪物都设有败北后的逆推场景；捕食表现可关闭。\",\"releaseDate\":\"2011-03-09\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"逆レ\"],\"gameType\":\"指令式RPG冒险游戏\"}]}",
+  "usage": {
+    "inputTokens": 1289,
+    "outputTokens": 532,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9117
+  },
+  "completed": true
+}

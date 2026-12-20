@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"アマカノ3 ～Perfect Edition～\",\"studio\":\"あざらしそふと\",\"summary\":\"《アマカノ3》的强化版，在原本内容之上追加各女主角的后日谈 append，并加入可自由组合立绘与背景的「女主角模式」与 E-mote 动作。\",\"appeal\":\"已经买过本篇的玩家可以免费打升级补丁，等于白得一段后日谈。\",\"novelty\":\"立绘加背景自由拼场景的「女主角模式」是这系列第一次做。\",\"releaseDate\":\"2027-02-26\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":\"アマカノ3\",\"tags\":[\"纯爱\",\"后日谈\",\"寮生活\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"perfect_edition\",\"newWorkEvidence\":\"2025年9月に発売された、恋愛AVG『アマカノ』シリーズの最新作『アマカノ3』が、『アマカノ3 ～Perfect Edition～』としてパワーUP!! 『アマカノ3』の内容に加え、各ヒロインとのその後のストーリーが描かれたアペンドが追加されている。\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"美少女万華鏡 Complete Collection -15th Anniversary Edition-\",\"studio\":\"ωstar\",\"summary\":\"将《美少女万華鏡》系列第1弾至最终作共7部作品一并收录的15周年纪念合集包，原画为八宝備仁、剧本为吉祥寺ドロレス。官方说明中，初期3作的成人场景动画已升级版本，第1弾追加了霧枝的动画，第3弾在成人场景中追加了BGV；曾考虑全作4K化，但因成本与工数不合现实，最终维持与以往相同的高清规格。\",\"appeal\":\"用一盒完整回顾15年系列全作，并附初期3作成人场景动画的加强版本。\",\"novelty\":\"系列集大成式合集，对早期作品追加新影像与BGV等增量内容。\",\"releaseDate\":\"2026-10-30\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"合集\",\"オカルト\",\"官能\",\"アニメーション\",\"18禁\"],\"gameType\":\"AVG\"}]}",
+  "usage": {
+    "inputTokens": 6691,
+    "outputTokens": 1150,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 15137
+  },
+  "completed": true
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"アンラベル・トリガー -Prelude to War-\",\"studio\":\"Archive\",\"summary\":\"收录《アンラベル・トリガー》三篇前日谭与后日谭的追加碟：ナトレ的前日谭、エステル的恋爱谭、ミリセント的后日谭。\",\"appeal\":\"把本篇里戏份不足的副女主一次补齐，ナトレ的前日谭被认为是三篇里最扎心的一篇。\",\"novelty\":\"同时是通往 2026 年续作《-Cold War-》的桥接作品，触及龙种与鸟人等本篇未展开的设定。\",\"releaseDate\":\"2025-07-25\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"アンラベル・トリガー\",\"tags\":[\"FD\",\"前日谭\",\"后日谭\",\"悬疑\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"fandisc\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

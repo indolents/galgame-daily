@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"ワンナイトアフター -ONE NIGHT AFTER-\",\"studio\":\"SMEE\",\"summary\":\"BugBug 12 月号卷头特集作品，久保寺月子穿圣诞装的新绘封面做成了 B2 挂画。\",\"appeal\":\"挂画一张 5,000 日元，12 月 7 日截止。\",\"novelty\":\"封面版与色色版两种差分，W 麂皮面料。\",\"releaseDate\":\"2026-11-27\",\"eventType\":\"merchandise\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"周边\",\"挂画\",\"纯爱\"],\"gameType\":\"AVG\",\"newsRole\":\"other\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"SMEE最新作『ワンナイトアフター』\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

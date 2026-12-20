@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"TINTIN-CAMOCAMO ベロチューエスカレーション\",\"studio\":\"アトリエかぐや Honky-Tonk Pumpkin\",\"summary\":\"祖父的鸭锅店要关门，主人公回去过最后一个夏天，与亲姐、年长青梅和旅行客姐姐同住。\",\"appeal\":\"四个大姐姐加一套顺滑 H 动画，姐姐控的整包配置。\",\"novelty\":\"以「店要关门」为理由把四个人集中到一个屋檐下。\",\"releaseDate\":\"2026-11-27\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"姐姐\",\"同居\",\"后宫\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"2026年11月27日発売予定\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

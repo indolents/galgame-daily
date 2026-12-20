@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ホロウワルド\",\"studio\":\"リーフジオメトリ\",\"summary\":\"リーフジオメトリ制作的 DLsite 同人游戏，采用男主人公视角，属奇幻题材。作品标签为「おねショタ」「女性優位」「逆レ」「男性受け」，内容侧重女性主导的人物关系。本次 ver.1.10 更新追加了新的活动与场景，具体追加内容页面未明确说明。\",\"appeal\":\"吸引点在于「おねショタ」「女性優位」「逆レ」构成的女性主导关系。\",\"novelty\":\"奇幻题材结合女性優位设定；本次 ver.1.10 更新追加新事件与新场景，具体内容页面未明确说明。\",\"releaseDate\":\"2026-08-10\",\"eventType\":\"other\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"男主人公\",\"おねショタ\",\"女性優位\",\"ファンタジー\",\"アナル\",\"淫乱\",\"逆レ\",\"男性受け\"],\"gameType\":\"\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 657,
+    "outputTokens": 928,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8881
+  },
+  "completed": true
+}

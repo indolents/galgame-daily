@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"【究極ボリューム】ド田舎兄妹 全部入り【75G】\",\"studio\":\"Whisp\",\"summary\":\"把「ド田舎兄妹」系列内容打包整合的合集商品，容量超过75G。收录已应用追加内容的多语言本篇与3D版及模型套件、5部ASMR、4段视频、22首原声、5134张完整CG集、6720张立绘集、含翻译在内约13M文本，以及7张主视觉图。\",\"appeal\":\"一次收齐系列全部内容、容量超过75G，且标价低廉。\",\"novelty\":\"以多语言本篇＋3D版/模型套件＋ASMR＋视频＋原声＋CG/立绘集的混合形式整体打包。\",\"releaseDate\":\"2026-07-01\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"ASMR\",\"癒し\",\"バイノーラル/ダミヘ\",\"妹\",\"黒髪\",\"スレンダー\"],\"gameType\":\"3D作品／ASMR音声合集\"}]}",
+  "usage": {
+    "inputTokens": 711,
+    "outputTokens": 649,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8656
+  },
+  "completed": true
+}

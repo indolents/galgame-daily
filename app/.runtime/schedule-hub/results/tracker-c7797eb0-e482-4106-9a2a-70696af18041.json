@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"のっとめあ！\",\"studio\":\"ブナンナシメジ\",\"summary\":\"本作是被女主角们用「色仕掛け」主动接近的男性主角向作品，标签显示为「逆レ」「男性受け」。作品并附有「オールハッピー」「逆転無し」标记，即整体走向为全员幸福、不做逆转展开。具体玩法、系统与剧情细节页面未明确说明。\",\"appeal\":\"以女主角主动进攻、男性受け视角展开的全员幸福向内容。\",\"novelty\":\"明示「逆転無し」的全员幸福构成；更具体的独创要素页面未明确说明。\",\"releaseDate\":\"2026-01-10\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"オールハッピー\",\"逆転無し\",\"色仕掛け\",\"逆レ\",\"男性受け\"],\"gameType\":\"\"}]}",
+  "usage": {
+    "inputTokens": 651,
+    "outputTokens": 560,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8507
+  },
+  "completed": true
+}

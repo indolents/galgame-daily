@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"DECOY 群青の魔女 DLC 悠遠の旅人\",\"studio\":\"すてねこLAB.\",\"summary\":\"すてねこLAB.（ディーゼルマイン 的姊妹社团）为《DECOY 群青の魔女》推出的 DLC 第 2 弹，也是系列完结篇。本体是侧视 2D 动作 RPG，以荒废的末日世界观与手绘点阵动画闻名，拿过 2024 年 DLsite Award 大赏；DLC 追加大量地图，继续追查世界真相。\",\"appeal\":\"点阵动画的 H 场景配上类银河恶魔城的探索。\",\"novelty\":\"完结篇补完世界观，即使没买第 1 弹《静穏の灯火》也能玩。\",\"releaseDate\":\"2026-11-19\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"DECOY 群青の魔女 DLC第1弾 静穏の灯火\",\"tags\":[\"已发售\",\"DLC\",\"点阵\",\"类银河恶魔城\"],\"gameType\":\"ACT\",\"newsRole\":\"new_work\",\"releaseKind\":\"edition\",\"newWorkEvidence\":\"今回紹介するDLC第2弾はそのシリーズ完結編となっており\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

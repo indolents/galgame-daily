@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\"items\":[{\"title\":\"迷宮街のグレイス\",\"studio\":\"ラブリープリチー超愛してる\",\"summary\":\"因种种缘由背负巨额债务的强势剑士格蕾丝，为筹措资金而在迷宫探索之余，不得已反复向男人们提供性服务。在此过程中她逐渐萌生作为女性的自觉，最终沦为男人们共有的孕妻。页面将该作定位为以露出与羞耻为特化的阶段性堕落作品。\",\"appeal\":\"强势女剑士为还债被迫接客、在探索与屈辱中一步步堕落的落差感与羞耻露出题材。\",\"novelty\":\"页面自称本格派 roguelike，并把露出羞耻与阶段性堕落作为核心特化方向。\",\"releaseDate\":\"2021-09-09\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"女性視点\",\"羞恥/恥辱\",\"妊娠/孕ませ\",\"回し\",\"露出\",\"処女\",\"ぼて腹/妊婦\"],\"gameType\":\"ローグライク（迷宮探索型）\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}\n```",
+  "usage": {
+    "inputTokens": 721,
+    "outputTokens": 834,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8851
+  },
+  "completed": true
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"超昂大戦 エスカレーションヒロインズ\",\"studio\":\"\",\"summary\":\"迎来六周年的社交游戏，周年活动与新手指引活动同时进行，官方向玩家发福利码。\",\"appeal\":\"系统简单、入坑门槛低，周年时点新手活动最厚。\",\"novelty\":\"与『アトラク=ナクア』的联动活动同期举办。\",\"releaseDate\":null,\"eventType\":\"other\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"社交游戏\",\"周年\",\"活动\"],\"gameType\":\"社交游戏\",\"newsRole\":\"other\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"ついに6周年を迎えた本作は歴史の長いソーシャルゲームながらシステムはとてもシンプル\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

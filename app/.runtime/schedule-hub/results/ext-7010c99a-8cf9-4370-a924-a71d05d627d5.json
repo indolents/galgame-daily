@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"DECOY 群青の魔女 DLC 悠遠の旅人\",\"studio\":\"すてねこLAB.\",\"summary\":\"点阵绘探索型动作 RPG《DECOY 群青の魔女》的 DLC，追加大量地图，用来补完本篇没有讲透的世界真相。\",\"appeal\":\"点阵动画的动作与 H 都在这套体系里。\",\"novelty\":\"以 DLC 完结篇的形式收束世界观。\",\"releaseDate\":\"2026-11-19\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"DLC\",\"点阵\",\"探索\",\"完结篇\"],\"gameType\":\"ACN\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

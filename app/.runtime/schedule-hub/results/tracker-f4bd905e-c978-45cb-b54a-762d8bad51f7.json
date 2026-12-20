@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"妹はルームメイト！\",\"studio\":\"お前も猫になるんだよ\",\"summary\":\"因为宿舍的水管坏了，在修好之前，结衣被接到哥哥家里暂住。多年未见的妹妹态度冷淡，对哥哥也毫不客气，两人由此开始了同一屋檐下的生活。\",\"appeal\":\"与多年未见、态度冷淡的妹妹意外同居，在日常相处中展开的兄妹日常。\",\"novelty\":\"以“ダウナー”气质、不加客套的妹妹与哥哥的同居生活为核心，属于日常系短篇作品。\",\"releaseDate\":\"2026-10-26\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"男主人公\",\"妹\",\"ダウナー\",\"日常/生活\",\"すやすやえっち\",\"黒髪\",\"処女\"],\"gameType\":\"\"}]}",
+  "usage": {
+    "inputTokens": 613,
+    "outputTokens": 576,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8485
+  },
+  "completed": true
+}

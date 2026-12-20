@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"CelSector\",\"studio\":\"YumamiSoft\",\"summary\":\"本作是一款科幻题材的横版动作射击游戏，玩家需要在广阔的地图中探索。故事发生在设施陷落之后：那里已化为欲望与恶意横行的迷宫，玩家要在其中求生，对抗徘徊的异形。\",\"appeal\":\"在广阔地图中探索并射击战斗，同时结合异种、触手等成人向内容。\",\"novelty\":\"成人向横版射击中带有换装要素，并与异种题材结合；页面未明确说明其他首创点。\",\"releaseDate\":\"2026-01-23\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"きせかえ\",\"異種えっち\",\"出産\",\"触手\",\"中出し\",\"妊娠/孕ませ\",\"膨乳\",\"屈辱\"],\"gameType\":\"SF横版动作射击\"}]}",
+  "usage": {
+    "inputTokens": 710,
+    "outputTokens": 591,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8597
+  },
+  "completed": true
+}

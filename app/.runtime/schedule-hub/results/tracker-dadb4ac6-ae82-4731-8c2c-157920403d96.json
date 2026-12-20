@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"状態異常 =Abnormal Condition= ～酩酊/憑依/改変/苗床編～\",\"studio\":\"オクトピグ\",\"summary\":\"一款以鼠标瞄准为核心的弹幕射击动作游戏：玩家需要一边躲避敌人的弹幕，一边瞄准敌人并点击攻击。游戏内收录手枪、机枪、突击步枪、狙击步枪等约40种枪械，并可通过“扩张部件”调整弹数与威力，改装出属于自己的性能。\",\"appeal\":\"一边躲弹幕一边瞄准射击的操作快感，加上约40种枪械与扩张部件带来的改装乐趣。\",\"novelty\":\"页面重点展示的是枪械数量与“扩张部件”自定义系统，具体玩法特色页面未明确说明。\",\"releaseDate\":\"2026-09-12\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"断面図\",\"着衣\",\"快楽堕ち\",\"退廃/背徳/インモラル\",\"売春/援交\",\"異種えっち\",\"命令/無理矢理\",\"妊娠/孕ませ\"],\"gameType\":\"ガンシューティングアクション\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 749,
+    "outputTokens": 841,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8886
+  },
+  "completed": true
+}

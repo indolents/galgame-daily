@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\"items\":[{\"title\":\"シニシスタ2 SiNiSistar2\",\"studio\":\"ウー\",\"summary\":\"一款以被敌人击败时的绝望感、对毁灭与死亡的憧憬、以及被虐性官能为题旨的简洁动作RPG。主角为修女，画面采用像素风格。官方在商品说明中提示本作含有暴力场景与怪诞表现，并提醒不擅长的玩家留意。\",\"appeal\":\"把“被击败之后的绝望与被虐快感”本身当作卖点，配合像素画风与修女设定来呈现。\",\"novelty\":\"围绕绝望、毁灭憧憬与被虐官能这组主题构筑玩法体验，并明确以丸呑み、産卵、妊娠等怪诞要素作为内容构成。\",\"releaseDate\":\"2025-04-12\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":null,\"tags\":[\"ドット\",\"シスター\",\"丸呑み\",\"産卵\",\"妊娠/孕ませ\",\"屈辱\",\"巨乳/爆乳\",\"リョナ\"],\"gameType\":\"アクションRPG\"}]}\n```",
+  "usage": {
+    "inputTokens": 628,
+    "outputTokens": 690,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8614
+  },
+  "completed": true
+}

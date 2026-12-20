@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"シードオブザデッド:スイートホーム\",\"studio\":\"TeamKRAMA\",\"summary\":\"一款以僵尸横行的末日世界为舞台的 3D 作品，主角手持多种武器与袭来怪物战斗，并在终末后的世界里与女主角们共同生活。页面介绍称，女主角受伤时可通过性行为进行回复。\",\"appeal\":\"在与怪物厮杀、暴力与性支配的 Z 世界中，守护可爱的她，兼具战斗动作与情色回复要素。\",\"novelty\":\"将武器战斗、僵尸末日生存与女主角回复机制结合为一款 3D 作品。\",\"releaseDate\":\"2021-08-28\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"男主人公\",\"寝取られ\",\"ホラー\",\"ラブラブ/あまあま\",\"異種えっち\",\"屈辱\",\"リョナ\"],\"gameType\":\"3D动作\"}]}",
+  "usage": {
+    "inputTokens": 705,
+    "outputTokens": 211,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8212
+  },
+  "completed": true
+}

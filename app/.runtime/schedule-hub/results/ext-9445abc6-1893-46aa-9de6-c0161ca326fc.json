@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"ギャルズフィクション\",\"studio\":\"自宅すたじお\",\"summary\":\"自宅すたじお的新作：因青梅竹马的母亲影响而迷上辣妹的主角二条初音（男）自己扮成辣妹，转入没有校服的学园后与天利ひまり、神志那葵、东云すず等真辣妹展开有点色气的学园生活。\",\"appeal\":\"主角自己就是辣妹装扮，被真辣妹倒追与主动进攻两条线都能看。\",\"novelty\":\"把「辣妹控男主」写成外貌也是辣妹的设定，性转感与正统 BG 并存。\",\"releaseDate\":null,\"eventType\":\"other\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"学园\",\"辣妹\",\"喜剧\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"幼なじみの母親の影響でギャル好きになった主人公の二条初音（男）は、自らギャルコスをするまでに成長していた。\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

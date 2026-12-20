@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"淫呪の迷宮 ～ミラと遊蕩の主～\",\"studio\":\"GrayGreed\",\"summary\":\"以「稀有掉落 + 装备合成」为核心的迷宫 RPG，主角在层层地牢里刷素材、合装备往下推。\",\"appeal\":\"增益和减益都能无限叠加合成，直接造出最强化装备去砸关卡。\",\"novelty\":\"把装备合成做成主要成长线，堆叠出来的词条强度没有上限。\",\"releaseDate\":\"2026-11-21\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"迷宫RPG\",\"装备合成\",\"女主\",\"淫纹\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

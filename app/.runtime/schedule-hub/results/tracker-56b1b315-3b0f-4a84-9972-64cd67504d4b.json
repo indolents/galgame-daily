@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ASTREIA -アストレイア-\",\"studio\":\"おむすびーむ\",\"summary\":\"故事发生在一块依靠<圣石>之力长期驱魔、维持和平的大地上。一名淫魔以强大术法击碎了圣石的守护，混乱迅速蔓延，凶徒与凶恶怪物趁机横行。为解放这片被力量支配、陷入无序的土地，年轻的冒险者们集结起来。\",\"appeal\":\"以3D画面展现女主角在被淫魔与怪物蹂躙的崩坏世界中战斗的题材。\",\"novelty\":\"按标签所示，本作采用3D表现，并围绕女主人公、战斗中的情色场面、异种与多人场景展开，具体的系统细节页面未明确说明。\",\"releaseDate\":\"2026-09-20\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"女主人公\",\"戦闘エロ\",\"異種えっち\",\"複数プレイ/乱交\",\"屈辱\",\"レズ/女同士\"],\"gameType\":\"3D作品\"}]}",
+  "usage": {
+    "inputTokens": 705,
+    "outputTokens": 624,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8625
+  },
+  "completed": true
+}

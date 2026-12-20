@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"雪音の仇討ち物語\",\"studio\":\"傾世遊庵\",\"summary\":\"舞台设定在人妖共存的日ノ本，雪女之乡在一夜之间遭到袭击，同胞被凌辱、烧尽。唯一幸存的少女雪音在烧毁的故乡与血灰之中立誓复仇，仇人有五名。\",\"appeal\":\"以雪女幸存少女的复仇为主线，冷冽眼神中燃烧的决心与杀意构成主要吸引点。\",\"novelty\":\"围绕雪音向五名仇敌复仇展开的成人向作品；具体游玩系统与玩法页面未明确说明。\",\"releaseDate\":\"2026-08-30\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"着物/和服\",\"拘束\",\"羞恥/恥辱\",\"触手\",\"しつけ\",\"中出し\",\"屈辱\",\"回し\"],\"gameType\":\"\"}]}",
+  "usage": {
+    "inputTokens": 730,
+    "outputTokens": 538,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8564
+  },
+  "completed": true
+}

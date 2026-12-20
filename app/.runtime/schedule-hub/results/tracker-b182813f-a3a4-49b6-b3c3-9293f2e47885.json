@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"できる後輩アオイちゃん！ ～二人ぐらし始まっちゃいました～\",\"studio\":\"むねにくたべたい\",\"summary\":\"由于不动产公司的失误，主角开始与可爱的后辈青井同居。起初两人关系生硬，但在分担做饭、打扫、洗衣等家务的过程中逐渐亲近起来。作品以同居生活为舞台，描写日常中的各种交流。\",\"appeal\":\"与可爱的后辈从生硬的同居关系逐渐拉近距离，通过家务等日常互动逐步加深关系。\",\"novelty\":\"采用3D作品表现，并以“同居、同棲”生活为核心，把做饭、打扫、洗衣等日常交流，以及窥视、夜○い这类同居场景作为内容构成。\",\"releaseDate\":\"2026-03-26\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"同居\",\"同棲\",\"日常/生活\"],\"gameType\":\"3D作品\"}]}",
+  "usage": {
+    "inputTokens": 651,
+    "outputTokens": 510,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8457
+  },
+  "completed": true
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"神の血:The Blood of Yidhra\",\"studio\":\"WhitePeach\",\"summary\":\"一款 2D 横版动作游戏：玩家在游戏中交替使用枪械、近战武器与特殊武器，击倒失去理性的感染者。剧情承接前作《The Shadow of Yidhra》，以德尔塔、双叶、真纪等人为中心，补完围绕“伊德拉”的真相。作品收录含 R18G 表现的 CG 与 H 场景动画，这些内容可在设置中开关。\",\"appeal\":\"一边切换多种武器清理感染者群，一边推进围绕伊德拉的黑暗剧情，并获得含 R18G 演出的成人场景。\",\"novelty\":\"在前作枪械与近战基础上追加火焰喷射器、榴弹发射器、复合弓等特殊武器，每种武器有各自攻击表现，并配有敌人部位缺损演出；R18G 要素默认开启，可在设置中关闭。\",\"releaseDate\":\"2026-06-25\",\"eventType\":\"announcement\",\"isSequel\":true,\"predecessorTitle\":\"The Shadow of Yidhra\",\"tags\":[\"アニメ\",\"女主人公\",\"戦闘エロ\",\"ゾンビ\",\"命令/無理矢理\",\"屈辱\",\"合意なし\",\"リョナ\"],\"gameType\":\"2D横版动作射击\"}]}",
+  "usage": {
+    "inputTokens": 798,
+    "outputTokens": 523,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8617
+  },
+  "completed": true
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"王様恋愛ミニファンディスク ロイヤルスイート\",\"studio\":\"ASa Project\",\"summary\":\"『王様恋愛』的迷你 FD，八位女主角两人一组，收录四篇比本篇甜得多的后日谈。\",\"appeal\":\"本篇横冲直撞的国王，在 FD 里被女主角们吃定。\",\"novelty\":\"不用八条单人线，改用两人一组的四篇短篇。\",\"releaseDate\":\"2027-01-29\",\"eventType\":\"announcement\",\"isSequel\":true,\"predecessorTitle\":\"王様恋愛\",\"tags\":[\"FD\",\"甜腻\",\"后日谈\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"fandisc\",\"newWorkEvidence\":\"2027年1月29日発売予定\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

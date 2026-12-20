@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"エトワール・マリアージュ！～六人のヒロインと酒場を盛り上げるいちゃいちゃRPG～\",\"studio\":\"Twinkle STARs\",\"summary\":\"为了不输给人气新店，主角要用传闻中美味的魔物料理让酒馆重新兴旺起来。前往迷宫打倒魔物、采集素材，再用收集到的食材开店，把店铺一步步做大。作品把探索、经营与恋爱生活串在一起，是一款“可爱又色气”的纯爱后宫RPG。\",\"appeal\":\"迷宫探索、酒馆经营与六位女主角的甜蜜恋爱三线并行，走纯爱后宫路线。\",\"novelty\":\"用魔物料理开店经营作为主线驱动，探索采集与店铺成长相互衔接。\",\"releaseDate\":\"2026-05-28\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"オールハッピー\",\"ツクール\",\"純愛\",\"ハーレム\",\"ファンタジー\",\"ラブラブ/あまあま\",\"パイズリ\",\"フェラチオ\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 698,
+    "outputTokens": 456,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8450
+  },
+  "completed": true
+}

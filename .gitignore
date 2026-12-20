@@ -1,0 +1,9 @@
+# 依赖与产物（Actions 里 npm ci 现装；状态与页面不提交到仓库）
+app/node_modules/
+app/out/
+app/logs/
+app/.runtime/mail-config.json
+app/.runtime/mobile-news-*.json
+app/.runtime/mobile-dlsite-*.json
+app/.runtime/schedule/mobile-run.json
+*.tmp-*

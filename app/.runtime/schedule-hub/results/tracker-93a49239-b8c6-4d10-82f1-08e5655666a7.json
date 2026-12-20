@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"NTRサッカー\",\"studio\":\"Hizure\",\"summary\":\"这是一款以足球为主题的作品。故事围绕「ゴールデンドア計画」展开：该计划从全国各地召集有潜力的足球选手，让他们互相竞争，不论年龄与经历，只要有可能性就欢迎加入。玩家将锻炼自身、在街头体验各种活动，并与队友以及她们加深关系，最终以在「ゴールデンドアカップ」中取胜为目标。\",\"appeal\":\"在足球竞技的日常中同时推进与队友及女性角色的关系，并包含寝取和ハーレム要素。\",\"novelty\":\"以足球队伍与杯赛夺冠为主线，把关系加深与寝取、ハーレム内容结合在同一流程里。\",\"releaseDate\":\"2026-07-03\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"寝取り\",\"ハーレム\",\"淫乱\",\"中出し\",\"フェラチオ\"],\"gameType\":\"\"}]}",
+  "usage": {
+    "inputTokens": 688,
+    "outputTokens": 505,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8489
+  },
+  "completed": true
+}

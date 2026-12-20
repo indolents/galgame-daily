@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"モンスターズガーデン 魔物娘と地下迷宮\",\"studio\":\"藤札\",\"summary\":\"一款以魔物娘为题材的地下迷宫 RPG：给魔物娘喂食可将其收为同伴，再通过“配合”孕育新的魔物娘并不断强化队伍。收录自动生成迷宫、触摸互动与 H 动画，并随本体发布多弹免费 DLC，追加新的地下迷宫。\",\"appeal\":\"收集、配合、强化魔物娘的养成循环，配合触摸 H 功能与流畅的 H 动画。\",\"novelty\":\"配合时带有遗传与技能继承系统，可自由生成属于自己的原创魔物娘，另有自动生成迷宫、在线排行榜与无限迷宫等要素。\",\"releaseDate\":\"2026-03-17\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"おさわり\",\"男主人公\",\"ツクール\",\"サキュバス/淫魔\",\"人外娘/モンスター娘\",\"ファンタジー\",\"中出し\",\"獣耳\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 1466,
+    "outputTokens": 560,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9322
+  },
+  "completed": true
+}

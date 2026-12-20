@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"クレア・ストラグル\",\"studio\":\"実用主義カンパニー\",\"summary\":\"一款以培养女主角克蕾雅、目标是让她从学院毕业的养成动作RPG。玩家需要在培养部分与包含战斗的剧情部分之间往返，体验约两年的学院生活。女主角克蕾雅是异世界转生前为男性的所谓TS美少女，官方在游玩前特别提示了这一点。\",\"appeal\":\"在养成与战斗剧情两个部分之间往返，陪伴女主角度过约两年学院生活，并逐步推动她成长。\",\"novelty\":\"主角设定为TS（性转）美少女，且面向不适应TS要素玩家的“TS关闭设定”正在开发中；地图素材、背景图与特效等部分使用了AI，官方说明CG完全未使用AI。\",\"releaseDate\":\"2026-07-30\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"快楽堕ち\",\"性転換(TS)\",\"異種えっち\",\"畜えち\",\"フタナリ\"],\"gameType\":\"アクションRPG\"}]}",
+  "usage": {
+    "inputTokens": 1173,
+    "outputTokens": 695,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9164
+  },
+  "completed": true
+}

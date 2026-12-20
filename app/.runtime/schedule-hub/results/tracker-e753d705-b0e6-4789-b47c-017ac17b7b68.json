@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"洋館に消えた娼年\",\"studio\":\"フリークスタジオ\",\"summary\":\"故事发生在深山森林深处的一座巨大洋馆：从街头销声匿迹的娼年们，如今仍在这座封闭的宅邸里，被女主人和客人强迫提供性服务。作品为完全 3D 游戏，采用不易眩晕的古典生存恐怖式视角，玩家需要一边躲避敌人一边解开谜题。通关后可获得一双鞋，穿上后更难被敌人抓住、移动速度更快。\",\"appeal\":\"在洋馆里被女性追逐的逆推情境，加上 3D 追逐与解谜带来的紧张感。\",\"novelty\":\"采用“绝对不会晕”的古典生存恐怖式视角制作 3D 成人游戏，并在通关后提供加速鞋，方便回收未收集的 H 场景（页面称“可能”可以）。\",\"releaseDate\":\"2026-10-17\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"悪役令嬢\",\"熟女\",\"おねショタ\",\"女性優位\",\"ハーレム\",\"逆レ\",\"童貞\"],\"gameType\":\"3D 逃脱解谜\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 773,
+    "outputTokens": 1016,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9085
+  },
+  "completed": true
+}

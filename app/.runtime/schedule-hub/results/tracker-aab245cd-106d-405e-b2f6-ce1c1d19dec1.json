@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ドラゴンブラッド～竜の呪いと精液で神に復讐を誓うRPG～\",\"studio\":\"あせろら\",\"summary\":\"以龙之诅咒和向神复仇为主题的成人 RPG。作品围绕复仇冒险展开，并包含异种、拘束、羞耻、怀孕等成人内容标签。ver2.00 后，在雪山遇到执行者シオン后可从世界地图选择时空裂口前往平行世界新地图，シオン与转生酱会加入队伍。\",\"appeal\":\"复仇主线与异种、拘束、羞耻、怀孕等成人情境相结合，并包含伙伴入队和地图探索。\",\"novelty\":\"后续版本追加平行世界新地图、シオン与转生酱两名伙伴，以及シオン的角色歌曲。\",\"releaseDate\":\"2025-01-24\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"おっぱい\",\"売春/援交\",\"異種えっち\",\"淫乱\",\"拘束\",\"羞恥/恥辱\",\"妊娠/孕ませ\",\"処女\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 755,
+    "outputTokens": 1499,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9550
+  },
+  "completed": true
+}

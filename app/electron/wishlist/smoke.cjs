@@ -1,0 +1,133 @@
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const {nativeImage}=require('electron');
+const {writeJSON}=require('../store.cjs');
+const {normalizeTags}=require('./tags.cjs');
+const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function run(main,context,consoleErrors){
+ const {wishlist:w,galgameHub:hub,tracker,store}=context,checks=path.join(w.root,'checks');await fs.mkdir(checks,{recursive:true});
+ const filename='b'.repeat(32)+'.jpg',pixels=Buffer.alloc(200*300*4);for(let i=0;i<pixels.length;i+=4){pixels[i]=125;pixels[i+1]=158;pixels[i+2]=145;pixels[i+3]=255;}
+ await fs.mkdir(path.join(w.root,'media'),{recursive:true});await fs.writeFile(path.join(w.root,'media',filename),nativeImage.createFromBitmap(pixels,{width:200,height:300}).toJPEG(80));
+ let modelCalls=0;w.runner={async run(_config,_id,prompt){modelCalls++;const titles=['离线样例 · 星灯之约','离线样例 · 月光邮局','离线样例 · 手动新作'].filter(t=>prompt.includes(t));return {text:JSON.stringify({items:titles.map(title=>({title,evidence:title,basis:'离线界面样例：根据原名与厂商核对为同一部 Galgame，用于验证依据展示。',confidence:'confirmed',references:[{url:'https://vndb.org/v1'}],tags:['奇幻']}))}),usage:{totalTokens:100},web:{searches:1,queries:['离线样例 Galgame'],sources:[{url:'https://vndb.org/v1',title:'离线样例 · 参考来源'}],errors:[]}};},async close(){},async recover(){return null;}};
+ const metadataQueries=[];
+ w.metadata={async search(title,config){const provider=config.vndb?'vndb':'bangumi';metadataQueries.push(provider);return {matches:[{provider,id:title.includes('星灯')?'999991':'999992',title,aliases:[title],tags:['奇幻','剧情'],...(provider==='vndb'?{vndbTags:normalizeTags([{id:'g2',name:'Fantasy',rating:2.8,spoiler:0,lie:false,category:'cont'},{id:'g999991',name:'Spoiler fixture',rating:1.5,spoiler:2,lie:false,category:'cont'}])}:{}),coverUrl:'https://lain.bgm.tv/fixture.jpg',summary:'明确标注的离线界面样例，非真实作品资料。',releaseDate:'待定',url:'https://bgm.tv/subject/999991'}],errors:[]};}};
+ w.metadata.vndb=async title=>(await w.metadata.search(title,{vndb:true})).matches;
+ w.cacheCover=async item=>{item.cover='wcover://local/'+filename;};
+ w.data.items={};w.data.dlsite={};w.data.candidates={};w.data.jobs={};
+ w.data.config.bangumi=true;w.data.config.vndb=false;
+ const body='推荐《离线样例 · 星灯之约》。推荐《离线样例 · 月光邮局》。';
+ await store.putPost({id:'999111',title:'离线样例 · 推荐帖子',forum:'galgame',url:'https://tieba.baidu.com/p/999111',author:'测试',savedAt:new Date().toISOString(),updatedAt:new Date().toISOString(),pageCount:1,completedPages:[1],warnings:[],complete:true,floors:[{id:'f1',number:1,isOp:true,author:'测试',authorId:'1',avatar:'',time:'',replyCount:0,replies:[],html:'<p>'+body+'</p>'}]});
+ tracker.data.recommendations['999111']={id:'999111',title:'离线样例 · 推荐帖子',category:'作品推荐',summary:'用于检查入口。',createdAt:Date.now(),reportedAt:Date.now(),floorCount:1,filtered:0};tracker.changed();
+ const make=(id,source,title)=>({id,source,title,studio:'离线测试',url:source==='dlsite'?'https://www.dlsite.com/maniax/work/=/product_id/'+id+'.html':'https://www.bugbug.news/b_game/999111/',cover:'wcover://local/'+filename,original:'推荐《'+title+'》',tags:['奇幻'],gameType:'ADV',releaseDate:'2027-01-01',ranks:{},firstSeenAt:Date.now(),lastSeenAt:Date.now(),analysisStatus:'done'});
+ hub.data.records={'wish-news':make('wish-news','bugbug','离线样例 · 星灯之约'),RJ999111:make('RJ999111','dlsite','离线样例 · DLsite 游戏')};hub.data.config.automatic=false;hub.data.config.analyze=false;hub.changed();await w.save();w.changed();
+ const js=async code=>{try{return await main.webContents.executeJavaScript(code,true);}catch(e){throw new Error('界面脚本失败：'+code+'\n'+e.message+'\n'+consoleErrors.join('\n'));}};
+ const ready=async code=>{const end=Date.now()+15000;while(!await js(code)){if(Date.now()>end)throw new Error('愿望单界面等待超时：'+code);await sleep(60);}};
+ const click=async selector=>{await ready(`!!document.querySelector(${JSON.stringify(selector)})`);return js(`{const element=document.querySelector(${JSON.stringify(selector)});const menu=element.closest('.gallery-menu');if(menu)menu.open=true;element.click();}`);};
+ const go=async(tool,page)=>{await click(`[data-tool="${tool}"][data-page="${page}"]`);await ready(`!!document.querySelector('[data-tool="${tool}"][data-page="${page}"][aria-current="page"]')`);};
+ await ready(`!!document.querySelector('[data-tool="wishlist"]')`);
+ await go('tieba','library');await click('[data-action="wishlist-analyze"][data-kind="offline"]');await ready(`document.querySelectorAll('.wish-candidate').length===2`);assert.equal(w.view().items.length,0);
+ await ready(`[...document.querySelectorAll('.wish-cover img')].every(i=>i.complete&&i.naturalWidth>0)`);
+ await fs.writeFile(path.join(checks,'candidates.png'),(await main.webContents.capturePage()).toPNG());
+ await click('[data-action="module:dismiss"]');await ready(`document.querySelectorAll('.wish-candidate').length===1`);await click('[data-action="module:dismiss"]');await ready(`document.querySelectorAll('.wish-candidate').length===0`);
+ assert.ok(await js(`!!document.querySelector('.wish-dismissed')&&!!document.querySelector('[data-action="module:refresh-job"]')`));
+ await go('wishlist','wish-settings');await click('#wish-bangumi');await click('#wish-vndb');await click('[data-action="module:save"]');await ready(`document.querySelector('#notifications').textContent.includes('资料接口设置已保存')`);
+ await go('tieba','library');await click('[data-action="wishlist-analyze"][data-kind="offline"]');await ready(`document.querySelectorAll('.wish-candidate').length===2&&[...document.querySelectorAll('.wish-candidate')].every(c=>c.textContent.includes('已匹配 VNDB'))`);
+ assert.ok(await js(`document.querySelector('.wish-vndb-tag').textContent.includes('奇幻')&&document.querySelector('.wish-vndb-tag').textContent.includes('2.80 / 3')`));
+ assert.ok(await js(`!!document.querySelector('.wish-tag-spoilers:not([open])')&&document.querySelector('.wish-tag-spoilers').textContent.includes('Spoiler fixture')`));
+ assert.ok(await js(`document.querySelector('.wish-candidate-form [name="tags"]').readOnly&&document.querySelector('.wish-candidate-form').textContent.includes('VNDB 简介 · 原文')`));
+ assert.equal(modelCalls,1,'忽略后重复点击只查询当前资料源');assert.deepEqual(metadataQueries,['bangumi','bangumi','vndb','vndb']);
+ await click('[data-action="module:refresh-job"]');await ready(`!!document.querySelector('[data-action="module:refresh-job"]:not([disabled])')`);assert.equal(modelCalls,1);
+ await js(`document.querySelector('.wish-vndb-panel').scrollIntoView({block:'center'});new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);await sleep(200);
+ await fs.writeFile(path.join(checks,'restored-vndb.png'),(await main.webContents.capturePage()).toPNG());
+ await js(`document.querySelector('.wish-candidate-form [name="note"]').value='等正式发售后再玩';`);await click('[data-action="module:confirm"]');await ready(`document.querySelectorAll('.wish-candidate').length===1`);assert.equal(w.view().items.length,1);
+ await go('wishlist','galgame-wishes');await ready(`document.querySelectorAll('[data-wish-id]').length===1`);assert.equal(w.view().items[0].note,'等正式发售后再玩');assert.equal(w.view().items[0].metadata.vndbTags.length,2);
+ // Exercise the status selector through the renderer and real IPC, without model calls.
+ const selectSection=async section=>{await click(`[data-action="module:section"][data-section="${section}"]`);await ready(`document.querySelector('.wish-page').dataset.wishSection===${JSON.stringify(section)}`);};
+ const setStatus=async status=>{
+  const before=await js(`({id:document.querySelector('[data-module-change="play-status"]').dataset.id,section:document.querySelector('.wish-page').dataset.wishSection})`);
+  await js(`{const select=document.querySelector('[data-module-change="play-status"]');select.value=${JSON.stringify(status)};select.dispatchEvent(new Event('change',{bubbles:true}));}`);
+  const destination=status==='platinum'?'platinum':'wishlist';
+  if(destination!==before.section){
+   await ready(`!document.querySelector('[data-wish-id="${before.id}"]')`);
+   assert.equal(await js(`document.querySelector('.wish-page').dataset.wishSection`),before.section,'修改状态后移出当前栏，不自动跳栏');
+   await selectSection(destination);
+  }
+  await ready(`document.querySelector('.wish-play-badge')?.dataset.playStatus===${JSON.stringify(status)}`);
+ };
+ assert.equal(await js(`document.querySelector('[data-module-change="play-status"]').value`),'unplayed');
+ await setStatus('playing');assert.equal(w.view().items[0].playStatus,'playing');
+ await setStatus('platinum');assert.equal(w.view().items[0].playStatus,'platinum');
+ await ready(`document.querySelector('.wish-play-badge img').complete&&document.querySelector('.wish-play-badge img').naturalWidth>0`);
+ await js(`window.toolbox.settings({appearance:'dark'})`);await ready(`document.documentElement.dataset.theme==='dark'`);
+ const statusShot=async name=>{await js(`document.querySelector('#notifications').innerHTML='';document.querySelector('.wish-section-tabs').scrollIntoView({block:'start'});new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))`);await sleep(220);await fs.writeFile(path.join(checks,name+'.png'),(await main.webContents.capturePage()).toPNG());};
+ await statusShot('play-status-dark');
+ await js(`window.toolbox.settings({appearance:'light'})`);await ready(`document.documentElement.dataset.theme==='light'`);
+ await statusShot('play-status-light');
+ const statusBounds=main.getBounds();main.setBounds({width:900,height:760});await sleep(200);
+ assert.ok(await js(`document.querySelector('.main-scroll').scrollWidth<=document.querySelector('.main-scroll').clientWidth+1`));
+ await statusShot('play-status-narrow');main.setBounds(statusBounds);
+ await js(`window.toolbox.settings({appearance:'dark'})`);await ready(`document.documentElement.dataset.theme==='dark'`);
+ await setStatus('unplayed');await setStatus('platinum');assert.equal(modelCalls,1);
+ await click('[data-action="module:details"]');assert.ok(await js(`!!document.querySelector('.gallery-details:not([hidden]) .wish-vndb-panel')`));await fs.writeFile(path.join(checks,'galgame-wishlist.png'),(await main.webContents.capturePage()).toPNG());
+ await click('[data-action="module:refresh-metadata"]:not([data-id])');await ready(`!document.querySelector('.wish-status')&&document.querySelector('#notifications').textContent.includes('已更新 1 / 1')`);assert.equal(modelCalls,1,'愿望单更新不调用模型');assert.equal(w.view().items[0].playStatus,'platinum','VNDB 更新保留白金状态');
+ // Check the actual single-card update menu, including pending/failure feedback.
+ await click('[data-action="module:details"]');
+ const originalVndb=w.metadata.vndb;let failUpdate;
+ w.metadata.vndb=async()=>new Promise((_resolve,reject)=>{failUpdate=()=>reject(new Error('离线测试：连接中断'));});
+ await click('[data-action="module:refresh-metadata"][data-id]');await ready(`!!document.querySelector('.wish-update-status')`);
+ assert.ok(failUpdate);failUpdate();await ready(`!!document.querySelector('.wish-update-error')&&document.querySelector('#notifications').textContent.includes('更新失败')`);
+ assert.ok(await js(`document.querySelector('.wish-update-error').checkVisibility()&&document.querySelector('.gallery-details').hidden`));
+ w.metadata.vndb=originalVndb;await click('[data-action="module:refresh-metadata"][data-id]');await ready(`!document.querySelector('.wish-update-error')&&!document.querySelector('.wish-update-status')`);assert.equal(modelCalls,1);
+ // Grouping uses saved fields only. Keep fixtures isolated from later entry tests.
+ const originalItems=structuredClone(w.data.items),sample=w.view().items[0];
+ w.data.items={};
+ for(let i=0;i<32;i++){
+  const id='group-'+i;w.data.items[id]={...sample,id,playStatus:i===1?'playing':'unplayed',title:'离线分组样例 '+i,createdAt:Date.parse(i===0?'2026-11-06T15:59:00Z':'2026-11-06T16:01:00Z')+i,releaseDate:i===0?'2020-05-29':i===31?'待定':'2026-11-07',metadata:{...sample.metadata,developers:i===31?[]:[{id:'p1',name:'Example Studio',original:'样例会社'}]}};
+ }
+ w.data.items['hidden-platinum']={...sample,id:'hidden-platinum',title:'已白金样例',playStatus:'platinum'};w.changed();
+ await selectSection('wishlist');
+ assert.equal(await js(`document.querySelectorAll('.wish-section-tab').length`),2,'只有愿望单和白金两栏');
+ await ready(`document.querySelector('[data-section="wishlist"] b').textContent==='32'&&document.querySelector('[data-section="platinum"] b').textContent==='1'`);
+ assert.ok(await js(`!document.querySelector('[data-wish-id="hidden-platinum"]')`));
+ await selectSection('platinum');await ready(`document.querySelectorAll('[data-wish-id]').length===1&&!!document.querySelector('[data-wish-id="hidden-platinum"]')`);
+ await selectSection('wishlist');
+ await click('[data-action="module:group"][data-grouping="added"]');await ready(`document.querySelectorAll('[data-wish-id]').length===30`);
+ assert.equal(await js(`document.querySelector('.wish-group').dataset.group`),'2026-11-07');
+ await click('[data-action="module:more"]');await ready(`document.querySelectorAll('[data-wish-id]').length===32`);
+ await click('[data-action="module:group"][data-grouping="released"]');await ready(`document.querySelectorAll('[data-wish-id]').length===30`);
+ assert.equal(await js(`document.querySelector('.wish-group').dataset.group`),'2026-11');
+ await click('[data-action="module:more"]');await ready(`document.querySelectorAll('.wish-group').length===3`);
+ await click('[data-action="module:group"][data-grouping="developer"]');await ready(`document.querySelector('.wish-group').dataset.group==='p1'`);
+ await click('[data-action="module:more"]');await ready(`document.querySelectorAll('[data-wish-id]').length===32`);
+ assert.ok(await js(`document.querySelector('[data-group="unknown"]').textContent.includes('会社待补充')`));
+ await js(`{const input=document.querySelector('#wish-filter');input.value='Example Studio';input.dispatchEvent(new Event('input',{bubbles:true}));}`);await ready(`!document.querySelector('[data-group="unknown"]')&&document.querySelector('.wish-toolbar').textContent.includes('31 / 32')`);
+ await js(`{const input=document.querySelector('#wish-filter');input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));}`);
+ await ready(`document.querySelector('#wish-filter').value===''`);
+ await go('wishlist','wish-settings');await go('wishlist','galgame-wishes');assert.equal(await js(`document.querySelector('[data-grouping="developer"]').getAttribute('aria-pressed')`),'true');
+ // A reload opens the wishlist by default and keeps platinum separated.
+ await selectSection('platinum');await js(`location.reload()`);await ready(`document.querySelector('.wish-page')?.dataset.wishSection==='wishlist'&&document.querySelectorAll('[data-wish-id]').length===30`);
+ assert.ok(await js(`!document.querySelector('[data-wish-id="hidden-platinum"]')`));
+ w.data.items=originalItems;w.changed();await selectSection('platinum');await click('[data-action="module:group"][data-grouping="added"]');await ready(`document.querySelectorAll('[data-wish-id]').length===1`);
+ await go('galgame-hub','games');await ready(`!!document.querySelector('[data-hub-id="RJ999111"]')`);
+ await js(`document.querySelector('[data-hub-id="RJ999111"]').dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,clientX:600,clientY:350}))`);await ready(`!!document.querySelector('.wish-context-menu')`);await click('[data-action="wishlist-dlsite"]');await ready(`!document.querySelector('.wish-context-menu')`);assert.equal(w.view().dlsite.length,1);assert.equal(w.view().items.length,1);
+ await go('wishlist','dlsite-wishes');await ready(`document.querySelectorAll('[data-wish-id]').length===1`);assert.ok(await js(`document.querySelector('.wish-page').textContent.includes('DLsite 游戏')`));await setStatus('playing');assert.equal(w.view().dlsite[0].playStatus,'playing');await setStatus('platinum');assert.equal(w.view().dlsite[0].playStatus,'platinum');await setStatus('unplayed');assert.equal(w.view().dlsite[0].playStatus,'unplayed');assert.equal(w.view().items[0].playStatus,'platinum');await fs.writeFile(path.join(checks,'dlsite-wishlist.png'),(await main.webContents.capturePage()).toPNG());
+ await go('galgame-hub','news');await click('[data-action="wishlist-analyze"][data-kind="news"]');await ready(`document.querySelectorAll('.wish-candidate').length===2`);
+ await go('galgame-tracker','recommendations');await click('[data-action="wishlist-analyze"][data-kind="tracker"]');await ready(`document.querySelectorAll('.wish-candidate').length===4`);assert.equal(modelCalls,3);
+ await go('wishlist','wish-settings');await ready(`!!document.querySelector('#wish-bangumi')`);await click('[data-action="module:save"]');await ready(`document.querySelector('#notifications').textContent.includes('资料接口设置已保存')`);
+ await go('wishlist','galgame-wishes');await click('[data-action="module:manual"]');await js(`document.querySelector('#wish-manual-title').value='离线样例 · 手动新作'`);await click('[data-action="module:manual-submit"]');await ready(`document.querySelectorAll('.wish-candidate').length===5`);assert.equal(modelCalls,3,'手动资料搜索不调用模型');
+ const manual=w.view().candidates.find(c=>c.title==='离线样例 · 手动新作');
+ await js(`{const form=[...document.querySelectorAll('.wish-candidate-form')].find(f=>f.dataset.id===${JSON.stringify(manual.id)});form.querySelector('.wish-refine').open=true;form.elements.namedItem('hint').value='核对为 Galgame 普通版';form.elements.namedItem('note').value='联网重查保留备注';}`);
+ await click(`[data-action="module:research"][data-id="${manual.id}"]`);await ready(`document.querySelectorAll('.wish-candidate').length===5&&!document.querySelector('[data-candidate-id="${manual.id}"]')&&!document.querySelector('.wish-status [data-action="module:pause"]')`);
+ assert.equal(modelCalls,4);assert.equal(w.view().candidates.find(c=>c.title===manual.title&&!c.dismissed).note,'联网重查保留备注');assert.ok(await js(`document.querySelector('.wish-candidates').textContent.includes('识别依据')&&document.querySelector('.wish-candidates').textContent.includes('参考来源')`));
+ await js(`document.querySelector('#notifications').innerHTML='';new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);await sleep(150);await fs.writeFile(path.join(checks,'ai-research.png'),(await main.webContents.capturePage()).toPNG());
+ await click('[data-action="module:manual"]');await js(`document.querySelector('#wish-manual-title').value='离线样例 · 手动新作';document.querySelector('#wish-manual-hint').value='查找这部 Galgame 的正式原名'`);await click('[data-action="module:manual-ai"]');await ready(`document.querySelectorAll('.wish-candidate').length===6`);assert.equal(modelCalls,5);
+ hub.data.reports={'daily-identification':{id:'daily-identification',title:'2026-11-06 新作速报',createdAt:Date.now(),scanAt:Date.now(),locked:false,articleCount:1,items:[{id:'wish-news',title:'离线样例 · 星灯之约',studio:'离线测试',gameType:'ADV',releaseDate:'2027-01-01',introduction:'推荐《离线样例 · 星灯之约》。',gameplay:'离线玩法样例。',appeal:'离线吸引点。',novelty:'离线特色。',sources:[]}]}};hub.changed();
+ await go('galgame-hub','daily-news');await click('[data-action="wishlist-analyze"][data-kind="daily"]');await ready(`document.querySelectorAll('.wish-candidate').length===7`);assert.equal(modelCalls,6);assert.equal(w.view().jobs.find(j=>j.source.kind==='daily').status,'done');assert.equal(w.view().items.length,1,'日报识别仍需用户确认才能收藏');
+ await go('galgame-hub','daily-news');await click('[data-action="wishlist-analyze"][data-kind="daily"]');await ready(`document.querySelectorAll('.wish-candidate').length===7&&!document.querySelector('.wish-status [data-action="module:pause"]')`);assert.equal(modelCalls,6,'重复识别日报不重跑模型');
+ assert.equal(consoleErrors.length,0,consoleErrors.join('\n'));
+ const gallery=await require('../gallery-smoke.cjs').run(main,context);
+ const pixelStudy=await require('../pixel-study-smoke.cjs').run(main,context);
+ const proof={platinumSeparated:true,onlyTwoSections:true,playingStaysInWishlist:true,sectionCounts:true,defaultWishlistAfterReload:true,moveBackToWishlist:true,manualPlayStatus:true,platinumIcon:true,playStatusBothLists:true,playStatusThemesAndNarrow:true,pixelStudy,gallery,ok:true,offlineEntry:true,newsEntry:true,dailyEntry:true,dailyRecognitionDedup:true,trackerEntry:true,confirmationRequired:true,localCover:true,notePersisted:true,dlsiteContextMenu:true,separateLists:true,settings:true,manualWithoutModel:true,dismissThenSwitchVndb:true,restoreWithoutModel:true,refreshJobButton:true,aiResearchWithHint:true,reasonAndSourcesVisible:true,manualAiSearch:true,realModelCalls:0,fixtureModelCalls:modelCalls,consoleErrors};await writeJSON(path.join(checks,'result.json'),proof);console.log(JSON.stringify(proof));
+}
+module.exports={run};

@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"蜜宵のファミリア\",\"studio\":\"Dry Parsley\",\"summary\":\"一款以攻略迷宫、将击败的怪物娘收为同伴为核心的 3D 成人 RPG。玩家可以组建符合自己喜好的后宫队伍，白天冒险、夜晚享乐。可成为同伴的角色共有 35 名，各自拥有专属技能并能成长到终盘；战斗风格各异，玩家可以按照外观喜好或技能协同自由编成队伍。\",\"appeal\":\"35 名怪物娘全员可招募入队，白天推迷宫、夜晚享后宫的双重玩法。\",\"novelty\":\"H 场景超过 100 个，采用 60fps 动画与全程语音；作品以 RPG Maker MZ 制作，因演出中大量使用视频表现，官方建议使用配备独立 GPU 的环境，并提示务必先用体验版确认运行情况。\",\"releaseDate\":\"2026-07-09\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"純愛\",\"ハーレム\",\"ファンタジー\",\"手コキ\",\"ノーマルプレイ\",\"パイズリ\",\"ぶっかけ\"],\"gameType\":\"RPG（RPG Maker MZ 制作）\"}]}",
+  "usage": {
+    "inputTokens": 784,
+    "outputTokens": 431,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8511
+  },
+  "completed": true
+}

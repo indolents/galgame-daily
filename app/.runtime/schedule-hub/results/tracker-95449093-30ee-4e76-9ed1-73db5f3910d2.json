@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"サキュバスの巣\",\"studio\":\"フジザクラワークス\",\"summary\":\"主人公被サキュバス抓住后被迫缔结一份单方面契约，契约期满的条件是让サキュバス生下30个孩子。作品以女性优势、逆推和孕育题材为核心，并用Live2D动画表现。页面未明确说明具体的游戏系统与游玩流程。\",\"appeal\":\"女性优势、逆推、孕育题材搭配Live2D动效。\",\"novelty\":\"以随机生成的サキュバス和「子作り30人」这一契约条件作为设定核心。\",\"releaseDate\":\"2026-10-08\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"断面図\",\"サキュバス/淫魔\",\"人外娘/モンスター娘\",\"女性優位\",\"逆レ\",\"男性受け\",\"妊娠/孕ませ\",\"ぼて腹/妊婦\"],\"gameType\":\"成人向同人游戏（Live2D动画）\"}]}",
+  "usage": {
+    "inputTokens": 685,
+    "outputTokens": 634,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8615
+  },
+  "completed": true
+}

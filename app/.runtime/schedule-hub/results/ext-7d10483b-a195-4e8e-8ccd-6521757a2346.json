@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"没落剣姫セリシア\",\"studio\":\"アトリエデスポン\",\"summary\":\"找失散兄长、追查灭门仇人的剑姬在旅途中一步步堕落，走的是背德幻想 RPG 路线。\",\"appeal\":\"从名门剑姬到卖身求生的下坠曲线，全部做在主线流程里。\",\"novelty\":\"把「寻亲复仇」的正剧骨架和卖春、凌辱的堕落线并排推进。\",\"releaseDate\":\"2026-11-21\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"RPG\",\"女主\",\"幻想\",\"堕落\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

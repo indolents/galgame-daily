@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"紅蓮四奏ピュアエレメンツ\",\"studio\":\"NoTears\",\"summary\":\"《红莲飞翔Pure Flame》事件结束后，日向市恢复了和平。Pure Flame、Pure Elizabeth、Black Cute、Pure Dark四人以“Pure Elements”的身份共同守护城市。然而和平并未持续太久：本应已被击败的BB团，其手下杂兵“Zakos”被人目击，四人随即赶往现场。\",\"appeal\":\"四名变身女主角组成小队，共同守护城市，并与寝取られ、后宫、怀孕等成人向要素结合。\",\"novelty\":\"本作是《红莲飞翔Pure Flame》事件后的续篇，以四人合流的“Pure Elements”小队为故事核心。\",\"releaseDate\":\"2026-01-16\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"紅蓮飛翔ピュアフレイム\",\"tags\":[\"断面図\",\"ツクール\",\"変身ヒロイン\",\"寝取られ\",\"ハーレム\",\"ファンタジー\",\"妊娠/孕ませ\",\"ぼて腹/妊婦\"],\"gameType\":\"ツクール\"}]}",
+  "usage": {
+    "inputTokens": 705,
+    "outputTokens": 853,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8854
+  },
+  "completed": true
+}

@@ -1,0 +1,96 @@
+const {app,BrowserWindow,ipcMain,session,protocol,net,shell,dialog,Tray,Menu}=require('electron');
+const path=require('node:path');
+const fs=require('node:fs/promises');
+const {pathToFileURL}=require('node:url');
+const crypto=require('node:crypto');
+const {Store,safeChild,readJSON,writeJSON}=require('./store.cjs');
+const {TiebaAdapter}=require('./tieba/adapter.cjs');
+const {DownloadQueue}=require('./tieba/download.cjs');
+const {ToolRegistry,loadBundledTools}=require('./tools.cjs');
+const {scenes,resolveScene,appearance}=require('../shared/scenes.cjs');
+const {exportPost}=require('./export.cjs');
+const {localFileResponse}=require('./local-file.cjs');
+
+app.setName('MonsterToolbox');
+const dataArgument=process.argv.find(a=>a.startsWith('--data-dir='));if(dataArgument)app.setPath('userData',path.resolve(dataArgument.slice(11)));
+if((process.argv.includes('--galgame-smoke')||process.argv.includes('--wishlist-smoke'))&&!dataArgument)throw new Error('情报桌面检查必须使用独立的 --data-dir');
+protocol.registerSchemesAsPrivileged([{scheme:'archive',privileges:{standard:true,secure:true,supportFetchAPI:true,stream:true}},{scheme:'themeasset',privileges:{standard:true,secure:true,supportFetchAPI:true}},{scheme:'wcover',privileges:{standard:true,secure:true,supportFetchAPI:true}},{scheme:'gcover',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
+let main,loginWindow,store,adapter,queue,accountSession;const registry=new ToolRegistry();let account={loggedIn:false};let extraState={syncing:false};const consoleErrors=[];
+const diagnosticArgument=process.argv.find(a=>a.startsWith('--diagnostic-file='));
+let diagnosticWrites=Promise.resolve();
+const runtimeServices=[];let tracker=null,tray=null,quitting=false,shutdownComplete=false;
+function emit(extra){if(extra)Object.assign(extraState,extra);if(main&&!main.isDestroyed())main.webContents.send('toolbox:changed');if(diagnosticArgument&&store){const report={at:new Date().toISOString(),dataPath:store.root,accountConnected:account.loggedIn,favorites:store.state.favorites.length,posts:store.state.posts.length,syncing:extraState.syncing,jobs:store.state.jobs.map(j=>({id:j.id,tool:j.tool,status:j.status,phase:j.phase,error:j.error}))};diagnosticWrites=diagnosticWrites.catch(()=>{}).then(()=>writeJSON(path.resolve(diagnosticArgument.slice(18)),report));}}
+async function refreshAccount(){const cookies=await accountSession.cookies.get({name:'BDUSS'});const valid=cookies.some(c=>(c.domain==='baidu.com'||c.domain.endsWith('.baidu.com'))&&(!c.expirationDate||c.expirationDate>Date.now()/1000));account={loggedIn:valid};emit();}
+function allowedBaidu(url){try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)&&(u.hostname==='baidu.com'||u.hostname.endsWith('.baidu.com'));}catch{return false;}}
+async function login(){
+  if(loginWindow&&!loginWindow.isDestroyed()){loginWindow.show();loginWindow.focus();return;}
+  loginWindow=new BrowserWindow({width:1100,height:800,title:'登录百度贴吧 · 魔物百宝箱',autoHideMenuBar:true,webPreferences:{session:accountSession,nodeIntegration:false,contextIsolation:true,sandbox:true}});
+  loginWindow.webContents.setWindowOpenHandler(({url})=>{if(allowedBaidu(url))void loginWindow.loadURL(url);return {action:'deny'};});
+  loginWindow.webContents.on('will-navigate',(e,url)=>{if(!allowedBaidu(url))e.preventDefault();});
+  loginWindow.on('closed',()=>{loginWindow=null;void refreshAccount();});
+  void loginWindow.loadURL('https://tieba.baidu.com/i/i/storethread').catch(e=>{if(loginWindow&&!loginWindow.isDestroyed())loginWindow.webContents.executeJavaScript(`document.title='页面加载失败，请刷新重试'`).catch(()=>{});});
+}
+function validateSettings(value){const output={};if(!value||typeof value!=='object')throw new Error('设置格式错误');
+  if(value.scene!==undefined){if(typeof value.scene!=='string'||(![...scenes,...store.state.customScenes].some(s=>s.id===value.scene)&&value.scene!=='auto'))throw new Error('未知的场景');output.scene=value.scene;}
+  if(value.appearance!==undefined){if(!['auto','light','dark'].includes(value.appearance))throw new Error('无效的外观模式');output.appearance=value.appearance;}
+  if(value.fontSize!==undefined){if(!Number.isInteger(value.fontSize)||value.fontSize<13||value.fontSize>24)throw new Error('字号应为 13 至 24');output.fontSize=value.fontSize;}
+  if(value.requestDelay!==undefined){if(!Number.isInteger(value.requestDelay)||value.requestDelay<800||value.requestDelay>10000)throw new Error('请求间隔应为 800 至 10000 毫秒');output.requestDelay=value.requestDelay;}
+  if(value.imageFit!==undefined){if(!['contain','cover'].includes(value.imageFit))throw new Error('图片显示方式错误');output.imageFit=value.imageFit;}
+  return output;
+}
+function handle(name,fn){ipcMain.handle('toolbox:'+name,async(event,...args)=>{if(event.sender!==main?.webContents||event.senderFrame!==main.webContents.mainFrame)return {ok:false,error:'不受信任的调用来源'};try{return {ok:true,value:await fn(...args)};}catch(e){return {ok:false,error:e.message||String(e)};}});}
+async function importTheme(){
+  const picked=await dialog.showOpenDialog(main,{title:'选择主题包文件夹（包含 theme.json）',properties:['openDirectory']});if(picked.canceled)return {cancelled:true};const root=picked.filePaths[0];const spec=await readJSON(path.join(root,'theme.json'),null);if(!spec||typeof spec.name!=='string'||!spec.image)throw new Error('主题包需要 theme.json，包含 name 与 image');
+  if(spec.calendar&&!['solar','lunar'].includes(spec.calendar))throw new Error('calendar 应为 solar 或 lunar');
+  if(spec.calendar&&(!Number.isInteger(spec.month)||spec.month<1||spec.month>12||!Number.isInteger(spec.day)||spec.day<1||spec.day>31))throw new Error('主题日期规则错误');
+  for(const n of ['before','after','priority'])if(spec[n]!==undefined&&(!Number.isInteger(spec[n])||spec[n]<0||spec[n]>(n==='priority'?1000:31)))throw new Error('主题日期范围或优先级错误');
+  const source=safeChild(root,spec.image);if(!/\.(png|webp|jpe?g)$/i.test(source))throw new Error('主题图片支持 PNG、WebP 或 JPG');const sourceStat=await fs.lstat(source);if(!sourceStat.isFile()||sourceStat.isSymbolicLink()||sourceStat.size>30*1024*1024)throw new Error('主题图片需要是 30MB 以内的普通文件');
+  const realRoot=await fs.realpath(root);const realSource=await fs.realpath(source);safeChild(realRoot,path.relative(realRoot,realSource));
+  const id='custom-'+crypto.randomUUID(),dir=safeChild(store.root,'themes',id);await fs.mkdir(dir,{recursive:true});const name='image'+path.extname(source).toLowerCase();await fs.copyFile(source,path.join(dir,name));
+  const scene={id,name:spec.name.slice(0,80),kind:'custom',image:`themeasset://local/${id}/${name}`,calendar:spec.calendar,month:spec.month,day:spec.day,before:spec.before||0,after:spec.after||0,priority:spec.priority||110};
+  if(spec.nightImage){const night=safeChild(root,spec.nightImage);if(!/\.(png|webp|jpe?g)$/i.test(night))throw new Error('夜间图片格式错误');const stat=await fs.lstat(night);if(!stat.isFile()||stat.isSymbolicLink()||stat.size>30*1024*1024)throw new Error('夜间图片无效');const real=await fs.realpath(night);safeChild(realRoot,path.relative(realRoot,real));const filename='night'+path.extname(night).toLowerCase();await fs.copyFile(night,path.join(dir,filename));scene.nightImage=`themeasset://local/${id}/${filename}`;}
+  store.state.customScenes.push(scene);await store.save();emit();return {name:scene.name};
+}
+
+async function start(){
+  store=new Store(app.getPath('userData'));await store.init();accountSession=session.fromPartition('persist:tieba-account');
+  accountSession.setUserAgent(accountSession.getUserAgent().replace(/\sElectron\/\S+/g,'').replace(/\sMonsterToolbox\/\S+/g,''));
+  accountSession.setPermissionRequestHandler((_wc,_permission,callback)=>callback(false));
+  let accountTimer;accountSession.cookies.on('changed',()=>{clearTimeout(accountTimer);accountTimer=setTimeout(()=>void refreshAccount(),700);});
+  await refreshAccount();adapter=new TiebaAdapter(accountSession,()=>store.state.settings.requestDelay);adapter.mediaSession={fetch:(url,options)=>globalThis.fetch(url,options)};queue=new DownloadQueue(store,adapter,emit);const toolContext={store,queue,adapter,emit,getMainWindow:()=>main,registerService:service=>runtimeServices.push(service)};await loadBundledTools(registry,toolContext);tracker=toolContext.tracker;
+  protocol.handle('archive',async request=>{try{const u=new URL(request.url);const match=u.pathname.match(/^\/(\d+)\/media\/([a-f0-9]{24}\.[a-z0-9]+)$/);if(u.hostname!=='post'||!match)return new Response('Not found',{status:404});return await localFileResponse(safeChild(store.postDir(match[1]),'media',match[2]),request);}catch{return new Response('Not found',{status:404});}});
+  protocol.handle('themeasset',async request=>{try{const u=new URL(request.url);const m=u.pathname.match(/^\/(custom-[a-f0-9-]+)\/((?:image|night)\.(?:png|webp|jpe?g))$/);if(u.hostname!=='local'||!m)return new Response('Not found',{status:404});return await localFileResponse(safeChild(store.root,'themes',m[1],m[2]),request);}catch{return new Response('Not found',{status:404});}});
+  protocol.handle('gcover',async request=>{try{const u=new URL(request.url);if(u.hostname!=='local'||!/^\/[a-f0-9]{32}\.jpg$/.test(u.pathname))return new Response('Not found',{status:404});return await localFileResponse(safeChild(store.root,'tools/galgame-hub/media',u.pathname.slice(1)),request);}catch{return new Response('Not found',{status:404});}});
+  protocol.handle('wcover',async request=>{try{const u=new URL(request.url);if(u.hostname!=='local'||!/^\/[a-f0-9]{32}\.jpg$/.test(u.pathname))return new Response('Not found',{status:404});return await localFileResponse(safeChild(store.root,'tools/wishlist/media',u.pathname.slice(1)),request);}catch{return new Response('Not found',{status:404});}});
+  handle('state',()=>{const allScenes=[...scenes,...store.state.customScenes];const now=new Date();return {...store.state,scenes:allScenes,activeScene:resolveScene(now,store.state.settings,allScenes).id,activeAppearance:appearance(now,store.state.settings.appearance),account,dataPath:store.root,tools:registry.manifests(),version:app.getVersion(),windowActive:process.argv.includes('--galgame-smoke')||!!(main?.isVisible()&&!main?.isMinimized()&&main?.isFocused()),...extraState};});
+  handle('command',(tool,action,payload)=>registry.invoke(tool,action,payload));
+  handle('settings',async values=>{Object.assign(store.state.settings,validateSettings(values));await store.save();emit();return store.state.settings;});
+  handle('readPost',id=>store.getPost(id));handle('login',login);
+  handle('logout',async()=>{if(queue.running||extraState.syncing||tracker?.running)throw new Error('请先暂停下载、追更并等待收藏同步结束');await accountSession.clearStorageData({storages:['cookies','localstorage','indexdb','serviceworkers','cachestorage']});await refreshAccount();});
+  handle('openExternal',async url=>{const u=new URL(url);if(!['https:','http:'].includes(u.protocol))throw new Error('不支持此链接类型');await shell.openExternal(u.href);});
+  handle('openData',async()=>{const error=await shell.openPath(store.root);if(error)throw new Error(error);});handle('importTheme',importTheme);handle('exportPost',id=>exportPost(store,main,id));
+  main=new BrowserWindow({width:1440,height:980,minWidth:880,minHeight:650,title:'魔物百宝箱',icon:path.join(__dirname,'assets/icon.png'),backgroundColor:'#f5f4ec',show:!process.argv.includes('--wishlist-smoke')&&!process.argv.includes('--galgame-smoke')&&!process.argv.includes('--smoke')&&!process.argv.includes('--tracker-smoke')&&!process.argv.some(a=>a.startsWith('--probe-post=')),autoHideMenuBar:true,webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true}});
+  main.webContents.setWindowOpenHandler(()=>({action:'deny'}));main.webContents.on('will-navigate',(event,url)=>{if(url!==main.webContents.getURL())event.preventDefault();});
+  if(!process.argv.includes('--wishlist-smoke')&&!process.argv.includes('--galgame-smoke')&&!process.argv.includes('--smoke')&&!process.argv.includes('--tracker-smoke')){tray=new Tray(path.join(__dirname,'assets/icon.png'));tray.setToolTip('魔物百宝箱');const show=()=>{if(main&&!main.isDestroyed()){main.show();main.restore();main.focus();}};tray.on('double-click',show);tray.setContextMenu(Menu.buildFromTemplate([{label:'打开魔物百宝箱',click:show},{label:'暂停 Galgame 情报任务',click:()=>void toolContext.galgameHub?.pause()},{label:'暂停 Galgame 追更',click:()=>void tracker?.pause()},{type:'separator'},{label:'退出软件',click:()=>app.quit()}]));main.on('close',event=>{if(!quitting&&(tracker?.running||tracker?.data.config.enabled)){event.preventDefault();main.hide();}});}
+  main.on('show',()=>emit());main.on('focus',()=>emit());
+  main.on('closed',()=>app.quit());
+  main.on('close',event=>{const hub=toolContext.galgameHub;if(!quitting&&(toolContext.wishlist?.running||hub?.running||hub?.data.config.automatic)){event.preventDefault();main.hide();}});
+  main.webContents.on('console-message',details=>{if(details.level==='error')consoleErrors.push(details.message);});
+  await main.loadFile(path.join(__dirname,'../dist/index.html'));
+  emit();if(process.argv.includes('--connect-account'))await login();
+  const probeArgument=process.argv.find(a=>a.startsWith('--probe-post='));
+  if(probeArgument){const id=probeArgument.slice(13);if(/^\d+$/.test(id)){const output=process.argv.find(a=>a.startsWith('--probe-output='));try{if(output)await writeJSON(path.resolve(output.slice(15)),{stage:'api-request',at:new Date().toISOString()});const snapshot={api:await adapter.readAPI('/c/f/pb/page_pc',{kz:id,pn:1,r:0,lz:0,mark_type:0,back:0,session_request_times:1}),stage:'page-request'};if(output)await writeJSON(path.resolve(output.slice(15)),snapshot);if(!process.argv.includes('--probe-api-only'))try{adapter.captureNetwork=true;Object.assign(snapshot,await adapter.page(`https://tieba.baidu.com/p/${id}?pn=1&see_lz=0`));snapshot.stage='complete';}catch(e){snapshot.pageError=e.message;}if(output)await writeJSON(path.resolve(output.slice(15)),snapshot);}catch(e){if(output)await writeJSON(path.resolve(output.slice(15)),{error:e.message});}}}
+  if(process.argv.includes('--smoke')){await require('./smoke.cjs').runSmoke(main,store,emit,consoleErrors);app.quit();}
+  if(process.argv.includes('--galgame-smoke')){await require('./galgame/smoke.cjs').run(main,toolContext.galgameHub,consoleErrors);app.quit();}
+  if(process.argv.includes('--wishlist-smoke')){await require('./wishlist/smoke.cjs').run(main,toolContext,consoleErrors);app.quit();}
+  if(process.argv.includes('--tracker-smoke')){await require('./tracker/smoke.cjs').run(main,tracker,store,consoleErrors,toolContext.tiebaBrowser);app.quit();}
+  const trackerReadProbe=process.argv.find(a=>a.startsWith('--tracker-read-probe='));
+  if(trackerReadProbe){const output=path.resolve(trackerReadProbe.slice('--tracker-read-probe='.length));const proof={accountConnected:account.loggedIn,modelCalls:0};try{const list=await tracker.list(1,new AbortController().signal);proof.listCount=list.posts.length;proof.ordinaryCount=list.posts.filter(p=>!p.isTop).length;proof.latest=list.posts.filter(p=>!p.isTop).slice(0,3);const sample=list.posts.find(p=>p.title.includes('万华镜5'))||list.posts.find(p=>!p.isTop);const record={id:sample.id};const floors=await require('./tracker/content.cjs').readContent(adapter,record,async()=>{},new AbortController().signal);proof.sample={id:sample.id,title:sample.title,readFloors:record.reading.floors.length,textFloors:floors.length,filtered:record.reading.filtered,opTextFloors:floors.filter(f=>f.isOp).length};proof.dsh=await tracker.connection();proof.success=true;}catch(e){proof.success=false;proof.error=e.message;}await writeJSON(output,proof);}
+  const diyList=process.argv.find(a=>a.startsWith('--diy-list='));
+  if(diyList){const output=path.resolve(diyList.slice('--diy-list='.length)),cpFile=path.join(path.dirname(output),'scan-checkpoint.json'),signal=new AbortController().signal,posts=[],seen=new Set();let since=0;try{since=JSON.parse(await fs.readFile(cpFile,'utf8')).lastScan||0;}catch{}let recommended=new Set();try{recommended=new Set(JSON.parse(await fs.readFile(path.join(path.dirname(output),'recommended.json'),'utf8')).ids||[]);}catch{}const now=Date.now(),OVERLAP=86400000,start=since?since-OVERLAP:now-3*86400000,info={accountConnected:account.loggedIn,modelCalls:0,since:new Date(start).toISOString(),until:new Date(now).toISOString(),matureUntil:new Date(now-86400000).toISOString(),pages:[],error:null};try{for(let page=1;page<=25;page++){const list=await tracker.list(page,signal);info.pages.push({page,count:list.posts.length});if(!list.posts.length)break;let fresh=0;for(const p of list.posts){if(seen.has(p.id))continue;seen.add(p.id);if(!p.isTop&&p.createdAt>=start)fresh++;posts.push({id:p.id,title:p.title,createdAt:p.createdAt,replies:p.replies,isTop:!!p.isTop,known:recommended.has(p.id)});}if(page>1&&fresh===0)break;}}catch(e){info.error=e.message;}if(!info.error&&posts.some(p=>!p.isTop)){await writeJSON(cpFile,{lastScan:now,updatedAt:new Date(now).toISOString()});}else{info.checkpointKept=true;}await writeJSON(output,{...info,posts});app.quit();}
+  const diyPosts=process.argv.find(a=>a.startsWith('--diy-posts=')),diyIds=process.argv.find(a=>a.startsWith('--diy-ids=')),diySource=process.argv.find(a=>a.startsWith('--diy-source='));
+  if(diyPosts&&diyIds){const output=path.resolve(diyPosts.slice('--diy-posts='.length)),signal=new AbortController().signal,{readContent}=require('./tracker/content.cjs');const ids=diyIds.slice('--diy-ids='.length).split(',').filter(Boolean);let titles={};if(diySource){try{titles=Object.fromEntries((JSON.parse(await fs.readFile(path.resolve(diySource.slice('--diy-source='.length)),'utf8')).posts||[]).map(p=>[p.id,p.title]));}catch{}}const out=[];for(const id of ids){const row={id,title:titles[id]||'',floors:[],error:null,modelCalls:0};try{const record={id};const floors=await readContent(adapter,record,async()=>{},signal);row.floors=floors.map(f=>({n:f.number,op:!!f.isOp,text:f.text}));row.filtered=record.reading.filtered;row.pageCount=record.reading.pageCount;row.validFloors=record.reading.floors.length;}catch(e){row.error=e.message;}out.push(row);}await writeJSON(output,{modelCalls:0,posts:out});app.quit();}
+  const retryArgument=process.argv.find(a=>a.startsWith('--retry-job='));if(retryArgument)await queue.act('retry',retryArgument.slice(12));
+}
+const lock=app.requestSingleInstanceLock();if(!lock)app.quit();else{app.on('second-instance',()=>{if(main){if(main.isMinimized())main.restore();main.show();main.focus();}});app.whenReady().then(start).catch(async e=>{console.error(e);if(process.argv.includes('--wishlist-smoke')||process.argv.includes('--galgame-smoke')||process.argv.includes('--smoke')||process.argv.includes('--tracker-smoke')){await fs.mkdir(app.getPath('userData'),{recursive:true});await fs.writeFile(path.join(app.getPath('userData'),'test-error.txt'),e.stack||e.message);}else dialog.showErrorBox('魔物百宝箱启动失败',e.message);app.exit(1);});}
+app.on('before-quit',event=>{if(shutdownComplete)return;event.preventDefault();if(quitting)return;quitting=true;queue?.controller?.abort('paused');Promise.allSettled(runtimeServices.map(service=>service.dispose())).then(()=>store?.pending).finally(()=>{adapter?.dispose();tray?.destroy();shutdownComplete=true;app.quit();});});app.on('window-all-closed',()=>app.quit());

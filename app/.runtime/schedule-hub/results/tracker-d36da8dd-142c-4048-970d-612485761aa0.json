@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ヴィルネーメレト\",\"studio\":\"KICHUREA\",\"summary\":\"一款以高自由度为核心的大型开放世界 RPG，已完成制作并作为完整作品发售。作品在战斗系统上同样注重游戏性，剧情与事件通过大量图像素材来呈现。作者表示制作周期超过 9 年，并按同伴收集与全员怀孕两种路线各通关测试 3 次。\",\"appeal\":\"开放世界探索加上战斗玩法与大量成人事件图像，一次提供长线游玩量。\",\"novelty\":\"制作周期 9 年以上，本作新规事件基本图像达 1800～2000 张以上（不含战斗立绘与差分）。\",\"releaseDate\":\"2020-06-01\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"男主人公\",\"つるぺた\",\"ハーレム\",\"ファンタジー\",\"閉じ込め\",\"搾乳\",\"中出し\",\"妊娠/孕ませ\"],\"gameType\":\"オープンワールド大型RPG\"}]}",
+  "usage": {
+    "inputTokens": 772,
+    "outputTokens": 565,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8633
+  },
+  "completed": true
+}

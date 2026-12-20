@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\n  \"items\": [\n    {\n      \"title\": \"エニシアと契約紋 ～馬蹄通りの小聖女～\",\n      \"studio\": \"しもばしら工房\",\n      \"summary\": \"以女主角エニシア为中心的作品，讲述她为了偿还债务而四处奔走的故事。过程中她一面解决街道上出现的各种麻烦，一面不断被卷入各种局面。作品以幻想世界的小圣女与街区「馬蹄通り」为舞台展开。\",\n      \"appeal\": \"看性格温吞的女主角在还债途中被各种人和事推着走、屡屡吃亏的受难向展开，且以着衣场景为主。\",\n      \"novelty\": \"主打「おっとりした主人公がなんだかんだ流されてしまう」这类被裹挟情境，且明确以着衣情色为大半篇幅。\",\n      \"releaseDate\": \"2023-03-26\",\n      \"eventType\": \"release\",\n      \"isSequel\": null,\n      \"predecessorTitle\": null,\n      \"tags\": [\n        \"女主人公\",\n        \"着衣\",\n        \"シスター\",\n        \"売春/援交\",\n        \"ファンタジー\",\n        \"屈辱\",\n        \"回し\",\n        \"巨乳/爆乳\"\n      ],\n      \"gameType\": \"\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 750,
+    "outputTokens": 534,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8580
+  },
+  "completed": true
+}

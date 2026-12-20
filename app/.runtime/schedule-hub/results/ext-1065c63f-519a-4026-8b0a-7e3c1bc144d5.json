@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"Dreamin' Her - 僕は、彼女の夢を見る。-\",\"studio\":\"プロトタイプ\",\"summary\":\"LIFE0 的悬疑恋爱 AVG，备考失意的高三生梦里出现与青梅一模一样的少女，Switch 版追加中英双语与触屏支持。\",\"appeal\":\"与『セヴンデイズ』同一世界线，Steam 版评价很高。\",\"novelty\":\"Switch 版可随时切换日英文本，并支持 Lite 与触屏。\",\"releaseDate\":\"2026-07-16\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"悬疑\",\"移植\",\"青春\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"edition\",\"newWorkEvidence\":\"珠玉の感動作が、満を持してNintendo Switchにも登場だ!!\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

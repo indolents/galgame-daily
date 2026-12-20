@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"最終試験くじら\",\"studio\":\"CIRCUS\",\"summary\":\"CIRCUS 2004 年的名作以 DL 版和 FANZA GAMES 浏览器版复活，DL 版 7 月 31 日发售。舞台是空中有鲸鱼游过的乡下小镇，巡回剧团的久遠寺睦转学而来。\",\"appeal\":\"前期是松弛的青春日常，终盘鲸鱼把日常撕开，落差做得极狠。\",\"novelty\":\"浏览器版免安装、手机平板都能玩，存档可跨设备，和 DL 版分开计算。\",\"releaseDate\":\"2026-07-31\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"已发售\",\"移植\",\"名作复活\",\"浏览器版\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"edition\",\"newWorkEvidence\":\"2004年に発売されたCIRCUSの名作美少女ゲーム『最終試験くじら』がDL版になって帰ってきた!!\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

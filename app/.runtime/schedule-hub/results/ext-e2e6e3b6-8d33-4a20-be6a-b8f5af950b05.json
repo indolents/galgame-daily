@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"怪盗シルバーキャット2NextAce\",\"studio\":\"夢かき屋\",\"summary\":\"怪盗シルバーキャット系列第二弹，这次改成 RPG，看女怪盗能不能从敌人手里逃掉。\",\"appeal\":\"怪盗题材配逃脱玩法，失败就是被抓住的下场。\",\"novelty\":\"系列从上一部改成 RPG 结构，把脱逃做成了关卡目标。\",\"releaseDate\":\"2026-11-21\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"怪盗シルバーキャット\",\"tags\":[\"RPG\",\"怪盗\",\"拘束\",\"逃脱\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

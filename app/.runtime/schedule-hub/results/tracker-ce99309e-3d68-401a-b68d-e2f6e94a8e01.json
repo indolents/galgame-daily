@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ファンタジー戦略戦術シミュレーション ディザーターズ(Deserter's)\",\"studio\":\"WhiteCute & AlphaNuts\",\"summary\":\"本作是曾在功能机与智能机上累计售出超过20万份的奇幻战略战术模拟系列最新作，这一版实现18禁化，同时在官网配布全年龄化补丁。游戏使用自主编程开发的原创引擎，原画由原职业动画师担任，100张以上CG全部搭载Live2D定点动画。正篇为硬派正统的奇幻战略战术模拟，登场人物中任何身份的角色都可选为主角，并备有大量分支选项，自由度很高。\",\"appeal\":\"33+α名攻略对象全员具备多段护甲破坏与成人立绘，且不限身份皆可当主角，配合扩充后的“奴隶战士系统”带来的调教与羞辱向内容。\",\"novelty\":\"原创引擎开发、逾百张主CG全部搭载Live2D定点动画，并同时提供18禁本体的全年龄化补丁切换。\",\"releaseDate\":\"2026-03-14\",\"eventType\":\"announcement\",\"isSequel\":true,\"predecessorTitle\":null,\"tags\":[\"ファンタジー\",\"閉じ込め\",\"羞恥/恥辱\",\"しつけ\",\"下僕\",\"露出\"],\"gameType\":\"ファンタジー戦略戦術シミュレーション\"}]}",
+  "usage": {
+    "inputTokens": 959,
+    "outputTokens": 768,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9023
+  },
+  "completed": true
+}

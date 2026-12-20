@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ストレイ・シープと死人の恋 Vol.2\",\"studio\":\"MOONSTONE\",\"summary\":\"MOONSTONE 时隔约10年的完全新作《ストレイ・シープ》系列，是一部分两部分构成的悬疑恐怖 AVG，本作为其第2部。舞台设在欢乐街新宿，拥有能看见现实另一侧之能力的侦探主人公春留川仁，被卷入异能杀人鬼与非人怪物的世界，在追查杀害恋人的凶手的过程中，逐渐触及自己被遗忘的过去与真相。本作的主要女主换成了寄居少女黑上紫与降魔忍都路凜香，描写主人公的秘密与过往。\",\"appeal\":\"可爱女主的浓密 H 场景与冲击性恐怖场景并存，情色与血腥两类内容被同时呈现。\",\"novelty\":\"MOONSTONE 品牌约10年来首部完全新作，且为分两部分构成的正统悬疑恐怖 AVG 的后篇。\",\"releaseDate\":\"2026-10-30\",\"eventType\":\"announcement\",\"isSequel\":true,\"predecessorTitle\":\"ストレイ・シープと死者の声 Vol.1\",\"tags\":[\"サスペンス\",\"ホラー\",\"探偵\",\"異能\",\"18禁\",\"AVG\"],\"gameType\":\"AVG（DVD/DL、18禁、Win10/11）\"}]}",
+  "usage": {
+    "inputTokens": 3240,
+    "outputTokens": 781,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 11317
+  },
+  "completed": true
+}

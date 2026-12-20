@@ -1,0 +1,9 @@
+export interface WishSource {kind:'daily'|'news'|'tracker'|'offline'|'manual'|'dlsite';id:string;title:string;url:string;}
+export interface WishVndbTag {id:string;name:string;nameEn:string;translated:boolean;rating:number|null;spoiler:0|1|2|null;lie:boolean;category:'cont'|'ero'|'tech'|'';}
+export interface WishDeveloper {id:string;name:string;original?:string;}
+export type WishPlayStatus='unplayed'|'playing'|'platinum';
+export interface WishMetadata {provider:'bangumi'|'vndb';id:string;title:string;aliases:string[];coverUrl:string;tags:string[];vndbTags?:WishVndbTag[];developers?:WishDeveloper[];summary:string;releaseDate:string;url:string;}
+export interface WishItem {id:string;playStatus?:WishPlayStatus;title:string;tags:string[];cover?:string;coverUrl?:string;summary?:string;releaseDate?:string;note?:string;source:WishSource;metadata?:WishMetadata;metadataError?:string;metadataUpdatedAt?:number;identification?:{basis:string;evidence:string;confidence:'confirmed'|'uncertain';references:{url:string;title:string}[];queries:string[]};createdAt:number;}
+export interface WishCandidate extends WishItem {evidence:string;matches:WishMetadata[];metadataProviders?:('bangumi'|'vndb')[];sourceTags?:string[];metadataError?:string;addedId?:string;dismissed?:boolean;originalMention?:string;aliases?:string[];basis?:string;confidence?:'confirmed'|'uncertain';references?:{url:string;title:string;snippet?:string}[];webQueries?:string[];webError?:string;}
+export interface WishJob {id:string;source:WishSource;status:'reading'|'running'|'done'|'error'|'uncertain';error?:string;warning?:string;candidateIds:string[];callId?:string;startedAt:number;}
+export interface WishState {items:WishItem[];dlsite:WishItem[];candidates:WishCandidate[];jobs:WishJob[];running:boolean;metadataUpdatingId?:string|null;phase:string;usage:number;config:{bangumi:boolean;vndb:boolean;hasBangumiToken:boolean;dailyTokens:number};}

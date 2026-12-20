@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"もんむす・くえすと! ぱらどっくすRPG中章\",\"studio\":\"とろとろレジスタンス\",\"summary\":\"这是以幻想世界为舞台的正统 RPG《もんむす・くえすと! ぱらどっくすRPG》的中章，讲述勇者ルカ旅途进入高潮阶段后的故事。战斗中一旦败给妖女怪物，主人公就会被逆推，并被描绘成沦为苗床、玩具或榨取对象的结局。中章收录的怪物总数在 200 体以上，并且全部都有败北后的逆推场景；战斗过的怪物还可以收为同伴一同冒险。\",\"appeal\":\"败北即被妖女逆推，且 200 体以上怪物全员备有败北后场景的逆推取向 RPG。\",\"novelty\":\"战斗、收服同伴与成人内容相互衔接，连已成为同伴的怪物娘也能通过“おねだり”触发逆推；页面未明确说明其他特色。\",\"releaseDate\":\"2017-06-23\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":null,\"tags\":[\"逆レ\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 957,
+    "outputTokens": 685,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8938
+  },
+  "completed": true
+}

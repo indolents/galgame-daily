@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"Teaching Feeling -傷肌少女との生活-\",\"studio\":\"FreakilyCharming\",\"summary\":\"玩家收养一名曾遭受虐待的少女，通过交流、肢体接触、外出和赠送衣物逐步拉近彼此关系。初期她反应冷淡，随着相处时间增加会逐渐敞开心扉。作品以日常相处与角色扮演为核心，官方明确说明不设真结局。\",\"appeal\":\"以缓慢推进的日常互动和换装养成为主要乐趣，强调纯爱氛围与关系变化。\",\"novelty\":\"换装自由度较高，服装会反映到主要H场景中；断面图、漫画表现与拟声台词可按需单独开关。\",\"releaseDate\":\"2015-10-27\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"断面図\",\"少女\",\"純愛\",\"ラブラブ/あまあま\",\"アヘ顔\",\"下僕\"],\"gameType\":\"日常养成/模拟\"}]}",
+  "usage": {
+    "inputTokens": 1094,
+    "outputTokens": 591,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8981
+  },
+  "completed": true
+}

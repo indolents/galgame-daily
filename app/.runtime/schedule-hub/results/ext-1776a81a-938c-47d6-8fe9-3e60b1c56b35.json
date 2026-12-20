@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"にゃくろのみこん！\",\"studio\":\"くろごまナイツ\",\"summary\":\"迷宫探索型 WWA 风加 roguelite 的 RPG，主角是兽耳女主人公。战斗失败就直接进 BAD END，鼓励反复周回。\",\"appeal\":\"输了就当场结束的紧张感。\",\"novelty\":\"WWA 风格迷宫与 roguelite 周回结合。\",\"releaseDate\":\"2025-12-27\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"兽耳\",\"迷宫\",\"周回\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

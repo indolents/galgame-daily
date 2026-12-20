@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"もんむす・くえすと!中章 ～負ければ妖女に犯される～\",\"studio\":\"とろとろレジスタンス\",\"summary\":\"一款以幻想世界冒险为舞台的模拟RPG冒险游戏，主人公是见习勇者少年，为促成人类与魔物共存而踏上讨伐魔王的旅途。通常部分以冒险形式推进，战斗部分为指令式RPG；登场敌怪物全部为女性型，战斗失败即进入逆推场景。本作是「もんむす・くえすと!前章」的续篇，剧情自中途开始，从本作开始游玩也可以。\",\"appeal\":\"以「战斗败北」为核心开关，超过70只女性型怪物各自准备了败北后的逆推结局，并明确说明全程没有男性主动责难女性的场景、没有逆转，主打彻底的M向体验。\",\"novelty\":\"除捕食场景可关闭的功能外，中章起官方实装了MOD功能，可游玩粉丝制作的追加剧本，也可自行创作剧本。\",\"releaseDate\":\"2011-12-17\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"もんむす・くえすと!前章\",\"tags\":[\"逆レ\"],\"gameType\":\"疑似RPG冒险（通常部分冒险形式、战斗部分指令式RPG）\",\"newsRole\":\"new_work\",\"releaseKind\":\"sequel\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 1459,
+    "outputTokens": 565,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9320
+  },
+  "completed": true
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"NEMESIS OF NELVA\",\"studio\":\"トトメル\",\"summary\":\"以战斗情色为核心的 RPG，战斗中被拘束、被玩具折腾，城镇里还有大量事件。\",\"appeal\":\"战斗败北即触发情色演出，战斗与 H 完全绑定。\",\"novelty\":\"战斗动画 + 城镇事件双线，含扶她要素。\",\"releaseDate\":\"2026-11-13\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"战斗情色\",\"扶她\",\"RPG Maker\",\"拘束\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

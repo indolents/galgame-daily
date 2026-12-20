@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"監獄勇者〜シルシェの牝穴懲役刑〜\",\"studio\":\"I'm moralist\",\"summary\":\"勇者シルシェ为救圣女リノ主动入狱，在监狱里被异种与看守轮番处置，走的是女主人公受难路线。\",\"appeal\":\"勇者自愿入狱的受难设定。\",\"novelty\":\"把救援动机与监狱调教绑在一起。\",\"releaseDate\":\"2025-08-29\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"监狱\",\"异种\",\"受难\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

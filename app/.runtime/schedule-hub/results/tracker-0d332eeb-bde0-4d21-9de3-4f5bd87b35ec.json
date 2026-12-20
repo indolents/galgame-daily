@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"湯けむりシースルー\",\"studio\":\"ゆめソフト\",\"summary\":\"这是一部 3D 成人向作品：玩家以透明人间的身份经营一家温泉旅馆。官方说明中，玩家可以观察前来旅馆的女性住客，也可以对她们恶作剧；作品采用自由度较高的系统，玩家能按自己的喜好选择游玩方式。ver1.4.0 更新追加了衣装换装系统，以及与电动玩具联动的功能。\",\"appeal\":\"玩家可以化身透明人间经营温泉旅馆，既能观察也能恶作剧，玩法自由度较高。\",\"novelty\":\"ver1.4.0 追加了衣装换装，并支持与 The Handy 系列电动玩具联动。\",\"releaseDate\":\"2026-05-28\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"おさわり\",\"つるぺた\",\"秘密さわさわ\",\"ツルペタ\"],\"gameType\":\"3D 模拟经营（成人向）\"}]}",
+  "usage": {
+    "inputTokens": 691,
+    "outputTokens": 849,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8836
+  },
+  "completed": true
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"小悪魔妹との30日間\",\"studio\":\"エロフラ部\",\"summary\":\"一款以“付钱给妹妹、换取亲密接触”为前提的日数经过型触摸对话模拟游戏。玩家在30天的时间推进中与妹妹相处互动，官方说明通关预计游玩时间为1至2小时。\",\"appeal\":\"女主角会自作主张地行动：即使没有下达指令也会自行开始动作，被放置不管还会抱怨，着重营造角色像活人一样的实时感。\",\"novelty\":\"本作的概念是“女主角一侧的自发行动”，强调实时性而非由玩家单方面下指令来推进。\",\"releaseDate\":\"2026-09-25\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"おさわり\",\"妹\",\"同居\",\"日常/生活\",\"妊娠/孕ませ\"],\"gameType\":\"おさわり会話シミュレーション（日数経過型）\"}]}",
+  "usage": {
+    "inputTokens": 675,
+    "outputTokens": 537,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8508
+  },
+  "completed": true
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"トリプルペアリング -Triple Pairing-\",\"studio\":\"HOOKSOFT\",\"summary\":\"三位女主角围绕主人公互相示好，好感度可视化，合宿日好感最高两人同时告白。\",\"appeal\":\"浏览器版不用安装，手机平板随时接着玩。\",\"novelty\":\"与下载版共享存档，可以在 PC 和手机之间换着玩。\",\"releaseDate\":\"2026-05-29\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"三角关系\",\"学园\",\"移植\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"edition\",\"newWorkEvidence\":\"2026年5月29日発売\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

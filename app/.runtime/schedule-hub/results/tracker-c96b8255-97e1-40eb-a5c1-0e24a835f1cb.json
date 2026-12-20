@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"なついろレッスン～the last summer time\",\"studio\":\"18番目の地下道\",\"summary\":\"主角因缘际会成了深闺大小姐的家庭教师。在只有两人的空间里，两人的心与身体一点点靠近，最终发展成亲密关系。\",\"appeal\":\"与深闺大小姐独处、慢慢变得亲密，回味这场夏日纯爱体验。\",\"novelty\":\"页面标签显示本作含有动画演出与触摸互动要素；其他玩法细节页面未明确说明。\",\"releaseDate\":\"2024-08-31\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"アニメ\",\"おさわり\",\"純愛\",\"ラブラブ/あまあま\"],\"gameType\":\"\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 647,
+    "outputTokens": 503,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8446
+  },
+  "completed": true
+}

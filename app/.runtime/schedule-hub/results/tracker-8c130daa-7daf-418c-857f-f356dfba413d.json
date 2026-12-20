@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"常識改変SRPG～ヒュプノゴブリン様の言う通り～\",\"studio\":\"グラス\",\"summary\":\"戦乱之世中，本应被淘汰的哥布林出现了突变个体——拥有常识改変能力的“催眠哥布林”，他计划打造专属的军队兼后宫。身手不凡的谍报员萨妮与斯蒂尔为救出被改変并掳走的贵族之女，假装自身也被改変，潜入哥布林巢穴。本作是一款操作哥布林及其麾下少女打通战场的简易SRPG。\",\"appeal\":\"强者被弱小哥布林轻易改変、反过来协助改変其他女主角的颠覆性走向，加上后宫与睡取要素。\",\"novelty\":\"以“常识改変”为核心的SRPG结构，另设可反复挑战的免费任务地图用于刷经验与道具，并含场景回想与两种难度模式。\",\"releaseDate\":\"2026-11-06\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"おっぱい\",\"常識改変\",\"戦場\",\"寝取り\",\"ハーレム\",\"ファンタジー\",\"パイズリ\",\"フェラチオ\"],\"gameType\":\"SRPG\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 982,
+    "outputTokens": 564,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8842
+  },
+  "completed": true
+}

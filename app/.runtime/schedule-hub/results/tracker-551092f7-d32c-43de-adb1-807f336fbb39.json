@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"Fallen / Brand New World\",\"studio\":\"パルティア教団\",\"summary\":\"在漫长的战争结束后，骑士和佣兵大多失业了。主角靠在祖父留下的酒场里勉强度日时，一名少女闯了进来。她趁主角外出片刻，把店内打理得焕然一新，并自称莉莉，说今后身边一切事务都交由她这位顺从的女仆来照料。于是主角悠闲的退休生活就此结束，与莉莉一同经营酒场的忙碌日子开始了。\",\"appeal\":\"在战后的酒场里，和主动上门、自称顺从女仆的少女莉莉一起生活、一同打理店面，主打甜蜜亲近的相处氛围。\",\"novelty\":\"以酒场经营为背景，结合女仆贴身照料与换装要素；页面未明确说明具体的游戏玩法。\",\"releaseDate\":\"2025-05-30\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"きせかえ\",\"断面図\",\"少女\",\"純愛\",\"ラブラブ/あまあま\",\"中出し\"],\"gameType\":\"成人向游戏（DLsite maniax）；具体玩法页面未明确说明\"}]}",
+  "usage": {
+    "inputTokens": 727,
+    "outputTokens": 615,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8638
+  },
+  "completed": true
+}

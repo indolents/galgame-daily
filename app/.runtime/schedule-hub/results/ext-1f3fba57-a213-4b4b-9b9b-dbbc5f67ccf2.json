@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"姫騎士シルヴィア\",\"studio\":\"ドリルさきいか\",\"summary\":\"为救国而战的公主骑士西尔维娅，在旅途中被卷进一连串情色事件的短篇 RPG。\",\"appeal\":\"公主骑士身份与「常识改写」叠加，救国的正剧被一步步扭成堕落剧。\",\"novelty\":\"RPG Maker 制作，主线推进中穿插常识改写事件，玩家选择会改变堕落进度。\",\"releaseDate\":\"2026-11-14\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"RPG Maker\",\"常识改写\",\"奇幻\",\"怀孕\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

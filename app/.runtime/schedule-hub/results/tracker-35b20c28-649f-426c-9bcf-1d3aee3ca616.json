@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"夢見るアプリ\",\"studio\":\"WendyBell\",\"summary\":\"WendyBell 的最新作品，一部以“自动生成应用”为题材的18禁AVG。主角是性格阴沉内向的少年，他发现一款能根据照片生成“梦”的应用，于是在梦中与班上的美少女同级生体验亲密场景。此前 WendyBell 推出的是侦探题材的《友恵の探偵物語 ～のぞき魔な私の天職～》，本作大幅改变了方向。\",\"appeal\":\"借“拍照生成梦”的应用设定，把与同级生美少女的色气妄想直接搬进梦境实现。\",\"novelty\":\"以时下流行的自动生成应用为题材，主角起初误以为它是视频生成工具，实际却是“造梦”应用，这一反转构成本作的设定核心。\",\"releaseDate\":\"2026-11-27\",\"eventType\":\"announcement\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"18禁\",\"AVG\",\"同级生\",\"梦境\",\"双女主\"],\"gameType\":\"AVG\"}]}",
+  "usage": {
+    "inputTokens": 2528,
+    "outputTokens": 455,
+    "cacheReadTokens": 6656,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9639
+  },
+  "completed": true
+}

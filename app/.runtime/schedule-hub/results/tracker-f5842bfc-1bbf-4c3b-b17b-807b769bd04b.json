@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"Demons Roots\",\"studio\":\"深爪貴族\",\"summary\":\"魔族被封锁在暗之世界已过1000年，濒临灭亡之际向人类世界发起最后一战，而那里是奴隶横行的悲剧大地。作品由深爪貴族制作，于2021年11月19日在DLsite上架。\",\"appeal\":\"以女主人公视角展开魔族对人间发起的最后一战，并配有7首原创战斗BGM。\",\"novelty\":\"战斗曲由曾参与《戦国ランス》《ママトト》的Shade氏创作，共7首，用于杂鱼战、Boss战及最终战。\",\"releaseDate\":\"2021-11-19\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"首輪/鎖/拘束具\",\"男の娘\",\"ファンタジー\",\"閉じ込め\",\"命令/無理矢理\",\"羞恥/恥辱\",\"しつけ\"],\"gameType\":\"RPG（含杂鱼战、Boss战与最终战）\"}]}",
+  "usage": {
+    "inputTokens": 725,
+    "outputTokens": 670,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8691
+  },
+  "completed": true
+}

@@ -1,0 +1,638 @@
+{
+  "Horror": {
+    "cn": "恐怖",
+    "k": "c"
+  },
+  "Mystery": {
+    "cn": "悬疑",
+    "k": "c"
+  },
+  "Drama": {
+    "cn": "剧情向",
+    "k": "c"
+  },
+  "Romance": {
+    "cn": "恋爱",
+    "k": "c"
+  },
+  "Comedy": {
+    "cn": "喜剧",
+    "k": "c"
+  },
+  "Slice of Life": {
+    "cn": "日常",
+    "k": "c"
+  },
+  "Slice of Life Drama": {
+    "cn": "日常剧",
+    "k": "c"
+  },
+  "Slice of Life Comedy": {
+    "cn": "日常喜剧",
+    "k": "c"
+  },
+  "Coming-of-Age Drama": {
+    "cn": "成长剧",
+    "k": "c"
+  },
+  "Life and Death Drama": {
+    "cn": "生死剧",
+    "k": "c"
+  },
+  "Psychological Trauma": {
+    "cn": "心理创伤",
+    "k": "c"
+  },
+  "Fantasy": {
+    "cn": "奇幻",
+    "k": "c"
+  },
+  "Clock Tower": {
+    "cn": "钟塔",
+    "k": "c"
+  },
+  "Magic": {
+    "cn": "魔法",
+    "k": "c"
+  },
+  "Alternate Dimensions": {
+    "cn": "平行世界",
+    "k": "c"
+  },
+  "Library": {
+    "cn": "图书室",
+    "k": "c"
+  },
+  "Curse": {
+    "cn": "诅咒",
+    "k": "c"
+  },
+  "Dream": {
+    "cn": "梦境",
+    "k": "c"
+  },
+  "Confinement": {
+    "cn": "监禁",
+    "k": "c"
+  },
+  "Kidnapping": {
+    "cn": "绑架",
+    "k": "c"
+  },
+  "Countryside": {
+    "cn": "乡下",
+    "k": "c"
+  },
+  "Fictional Modern Day Japanese Countryside": {
+    "cn": "虚构日本的乡下",
+    "k": "c"
+  },
+  "Shinto Shrine": {
+    "cn": "神社",
+    "k": "c"
+  },
+  "Summer": {
+    "cn": "夏天",
+    "k": "c"
+  },
+  "Winter": {
+    "cn": "冬天",
+    "k": "c"
+  },
+  "Snow": {
+    "cn": "雪",
+    "k": "c"
+  },
+  "Rain": {
+    "cn": "雨",
+    "k": "c"
+  },
+  "Ryokan": {
+    "cn": "温泉旅馆",
+    "k": "c"
+  },
+  "University": {
+    "cn": "大学",
+    "k": "c"
+  },
+  "High School": {
+    "cn": "高中",
+    "k": "c"
+  },
+  "All-girls School": {
+    "cn": "女校",
+    "k": "c"
+  },
+  "Student Council": {
+    "cn": "学生会",
+    "k": "c"
+  },
+  "Gardening Club": {
+    "cn": "园艺部",
+    "k": "c"
+  },
+  "Archery Club": {
+    "cn": "弓道部",
+    "k": "c"
+  },
+  "Fictional Modern Day European Town": {
+    "cn": "虚构欧风城镇",
+    "k": "c"
+  },
+  "Musical Themes": {
+    "cn": "音乐主题",
+    "k": "c"
+  },
+  "Musical Environment": {
+    "cn": "音乐环境",
+    "k": "c"
+  },
+  "Insert Songs": {
+    "cn": "插曲",
+    "k": "c"
+  },
+  "Betrayal": {
+    "cn": "背叛",
+    "k": "c"
+  },
+  "Jealousy": {
+    "cn": "嫉妒",
+    "k": "c"
+  },
+  "Dramatic Love Triangle": {
+    "cn": "三角恋",
+    "k": "c"
+  },
+  "Love Triangle": {
+    "cn": "三角恋",
+    "k": "c"
+  },
+  "Relationship Problems": {
+    "cn": "感情破裂",
+    "k": "c"
+  },
+  "Group of Friends": {
+    "cn": "朋友圈",
+    "k": "c"
+  },
+  "Friendship": {
+    "cn": "友情",
+    "k": "c"
+  },
+  "Forbidden Love": {
+    "cn": "禁忌之恋",
+    "k": "c"
+  },
+  "Love Overcomes All": {
+    "cn": "爱能跨越一切",
+    "k": "c"
+  },
+  "Blackmail": {
+    "cn": "威胁",
+    "k": "c"
+  },
+  "Infidelity": {
+    "cn": "出轨",
+    "k": "c"
+  },
+  "Homunculus Support Character": {
+    "cn": "人造人",
+    "k": "c"
+  },
+  "Central Heroine": {
+    "cn": "核心女主",
+    "k": "c"
+  },
+  "Modern Tsundere Heroine": {
+    "cn": "现代傲娇",
+    "k": "c"
+  },
+  "Shy Heroine": {
+    "cn": "害羞女主",
+    "k": "c"
+  },
+  "Timid Heroine": {
+    "cn": "怯懦女主",
+    "k": "c"
+  },
+  "White Haired Heroine": {
+    "cn": "白发女主",
+    "k": "c"
+  },
+  "Instrumentalist Heroine": {
+    "cn": "器乐女主",
+    "k": "c"
+  },
+  "Singer Heroine": {
+    "cn": "歌手女主",
+    "k": "c"
+  },
+  "Musician Heroine": {
+    "cn": "音乐人女主",
+    "k": "c"
+  },
+  "Married Heroine": {
+    "cn": "已婚女主",
+    "k": "c"
+  },
+  "Ojousama Heroine": {
+    "cn": "大小姐",
+    "k": "c"
+  },
+  "Kemonomimi Heroine": {
+    "cn": "兽耳女主",
+    "k": "c"
+  },
+  "Lesbian Heroine": {
+    "cn": "百合女主",
+    "k": "c"
+  },
+  "Teacher Heroine": {
+    "cn": "教师女主",
+    "k": "c"
+  },
+  "Oneesan-type Heroine": {
+    "cn": "姐姐系",
+    "k": "c"
+  },
+  "Office Lady Heroine": {
+    "cn": "职场女性",
+    "k": "c"
+  },
+  "Perverted Heroine": {
+    "cn": "色气女主",
+    "k": "c"
+  },
+  "Foreigner Heroine": {
+    "cn": "外国女主",
+    "k": "c"
+  },
+  "Deredere Heroine": {
+    "cn": "娇妻系",
+    "k": "c"
+  },
+  "Tomboy Heroine": {
+    "cn": "假小子",
+    "k": "c"
+  },
+  "Heroine with Sexual Experience": {
+    "cn": "有经验的女主",
+    "k": "c"
+  },
+  "Heroine's Mother as a Heroine": {
+    "cn": "母亲也是攻略对象",
+    "k": "c"
+  },
+  "Heroine in Relationship with Other(s)": {
+    "cn": "有男友的女主",
+    "k": "c"
+  },
+  "Protagonist's Childhood Friend as a Heroine": {
+    "cn": "青梅竹马",
+    "k": "c"
+  },
+  "More Than Seven Heroines": {
+    "cn": "七个以上女主",
+    "k": "c"
+  },
+  "Major Antagonist": {
+    "cn": "主要反派",
+    "k": "c"
+  },
+  "Protagonist as the Only Male": {
+    "cn": "唯一的男性",
+    "k": "c"
+  },
+  "Maid Heroine": {
+    "cn": "女仆",
+    "k": "c"
+  },
+  "Only Younger Heroines": {
+    "cn": "只有年下女主",
+    "k": "c"
+  },
+  "Only Blood-related Heroines": {
+    "cn": "只有实妹",
+    "k": "c"
+  },
+  "Villainous Protagonist": {
+    "cn": "反派主角",
+    "k": "c"
+  },
+  "Perverted Protagonist": {
+    "cn": "变态主角",
+    "k": "c"
+  },
+  "Con Artist Protagonist": {
+    "cn": "骗子主角",
+    "k": "c"
+  },
+  "Romantically Indecisive Protagonist": {
+    "cn": "优柔寡断的主角",
+    "k": "c"
+  },
+  "Amnesiac Protagonist": {
+    "cn": "失忆主角",
+    "k": "c"
+  },
+  "Hetare Protagonist": {
+    "cn": "废柴主角",
+    "k": "c"
+  },
+  "Instrumentalist Protagonist": {
+    "cn": "器乐主角",
+    "k": "c"
+  },
+  "Musician Protagonist": {
+    "cn": "音乐人主角",
+    "k": "c"
+  },
+  "Trap Protagonist": {
+    "cn": "伪娘主角",
+    "k": "c"
+  },
+  "University Student Protagonist": {
+    "cn": "大学生主角",
+    "k": "c"
+  },
+  "Protagonist in Relationship": {
+    "cn": "已有恋人",
+    "k": "c"
+  },
+  "Adult Protagonist": {
+    "cn": "成年主角",
+    "k": "c"
+  },
+  "Proactive Protagonist": {
+    "cn": "主动的主角",
+    "k": "c"
+  },
+  "Student Protagonist": {
+    "cn": "学生主角",
+    "k": "c"
+  },
+  "Protagonist with Sexual Experience": {
+    "cn": "主角有经验",
+    "k": "c"
+  },
+  "Ladder Structure": {
+    "cn": "阶梯结构",
+    "k": "t"
+  },
+  "Multiple Endings": {
+    "cn": "多结局",
+    "k": "t"
+  },
+  "More Than Seven Endings": {
+    "cn": "七个以上结局",
+    "k": "t"
+  },
+  "One True End": {
+    "cn": "单一真结局",
+    "k": "t"
+  },
+  "Lots of Choices": {
+    "cn": "大量选项",
+    "k": "t"
+  },
+  "Branching Plot": {
+    "cn": "分支剧情",
+    "k": "t"
+  },
+  "Linear Plot": {
+    "cn": "线性剧情",
+    "k": "t"
+  },
+  "Episodic Story": {
+    "cn": "篇章式",
+    "k": "t"
+  },
+  "Cliffhanger Ending": {
+    "cn": "悬念结局",
+    "k": "t"
+  },
+  "Bad Ending(s)": {
+    "cn": "坏结局",
+    "k": "t"
+  },
+  "Bad Endings with Story": {
+    "cn": "有剧情的坏结局",
+    "k": "t"
+  },
+  "High Amount of Bad Endings": {
+    "cn": "大量坏结局",
+    "k": "t"
+  },
+  "Harem Ending": {
+    "cn": "后宫结局",
+    "k": "t"
+  },
+  "Kinetic Novel": {
+    "cn": "小说式",
+    "k": "t"
+  },
+  "No Sexual Content": {
+    "cn": "无 H 内容",
+    "k": "t"
+  },
+  "No Character Sprites": {
+    "cn": "无立绘",
+    "k": "t"
+  },
+  "Naked Sprites": {
+    "cn": "裸体立绘",
+    "k": "t"
+  },
+  "Correct Choice Indicator": {
+    "cn": "选项提示",
+    "k": "t"
+  },
+  "Built-in Walkthrough": {
+    "cn": "内置攻略",
+    "k": "t"
+  },
+  "Rhythm Game": {
+    "cn": "节奏游戏",
+    "k": "t"
+  },
+  "Interactive Movie": {
+    "cn": "互动电影",
+    "k": "t"
+  },
+  "Timed Choices": {
+    "cn": "限时选项",
+    "k": "t"
+  },
+  "Unlockable Routes": {
+    "cn": "解锁路线",
+    "k": "t"
+  },
+  "Other Perspectives": {
+    "cn": "多视角",
+    "k": "t"
+  },
+  "Flashback": {
+    "cn": "回忆",
+    "k": "t"
+  },
+  "Normal Scene Recollection": {
+    "cn": "回忆段落",
+    "k": "t"
+  },
+  "Passage of Time": {
+    "cn": "时间跨度",
+    "k": "t"
+  },
+  "Long Common Route": {
+    "cn": "长共通线",
+    "k": "t"
+  },
+  "Multiple Route Mystery": {
+    "cn": "多线悬疑",
+    "k": "t"
+  },
+  "Anthology": {
+    "cn": "合集",
+    "k": "t"
+  },
+  "Scenario Selection": {
+    "cn": "剧本选择",
+    "k": "t"
+  },
+  "Brief Branches Only": {
+    "cn": "少量分支",
+    "k": "t"
+  },
+  "Varying Ending Songs": {
+    "cn": "结局曲变化",
+    "k": "t"
+  },
+  "Varied Title Screens": {
+    "cn": "标题画面变化",
+    "k": "t"
+  },
+  "Game Over": {
+    "cn": "游戏结束",
+    "k": "t"
+  },
+  "Bonus Side Stories": {
+    "cn": "附赠侧篇",
+    "k": "t"
+  },
+  "Few Choices": {
+    "cn": "选项少",
+    "k": "t"
+  },
+  "Only Good Endings": {
+    "cn": "只有好结局",
+    "k": "t"
+  },
+  "Unoriginal Soundtrack": {
+    "cn": "素材音乐",
+    "k": "t"
+  },
+  "Unoriginal Graphics": {
+    "cn": "素材图",
+    "k": "t"
+  },
+  "Super Deformed CGs": {
+    "cn": "Q 版 CG",
+    "k": "t"
+  },
+  "Multiple Opening Movies": {
+    "cn": "多段 OP",
+    "k": "t"
+  },
+  "Netorare": {
+    "cn": "NTR",
+    "k": "e"
+  },
+  "Netori": {
+    "cn": "寝取",
+    "k": "e"
+  },
+  "BDSM": {
+    "cn": "BDSM",
+    "k": "e"
+  },
+  "Voyeurism": {
+    "cn": "窥视",
+    "k": "e"
+  },
+  "Group Sex of One Male and Several Females": {
+    "cn": "一男多女",
+    "k": "e"
+  },
+  "Threesome": {
+    "cn": "3P",
+    "k": "e"
+  },
+  "Sexual Corruption": {
+    "cn": "堕落",
+    "k": "e"
+  },
+  "Sexual Slavery (Choukyou Variation)": {
+    "cn": "调教",
+    "k": "e"
+  },
+  "Exhibitionism": {
+    "cn": "露出",
+    "k": "e"
+  },
+  "Nukige": {
+    "cn": "拔作",
+    "k": "e"
+  },
+  "Blood-related Brother/Sister Incest": {
+    "cn": "实兄妹",
+    "k": "e"
+  },
+  "Non-blood-related Brother/Sister Incest": {
+    "cn": "义兄妹",
+    "k": "e"
+  },
+  "Defloration": {
+    "cn": "初体验",
+    "k": "e"
+  },
+  "Sexual Fantasizing": {
+    "cn": "妄想",
+    "k": "e"
+  },
+  "Pregnancy": {
+    "cn": "怀孕",
+    "k": "e"
+  },
+  "Lesbian Sex": {
+    "cn": "百合",
+    "k": "e"
+  },
+  "Tribadism": {
+    "cn": "百合",
+    "k": "e"
+  },
+  "Pillow Talk": {
+    "cn": "枕边话",
+    "k": "e"
+  },
+  "Rapist Protagonist": {
+    "cn": "加害者主角",
+    "k": "e"
+  },
+  "High Amounts of Rape": {
+    "cn": "大量强暴",
+    "k": "e"
+  },
+  "Pubic Hair Option": {
+    "cn": "体毛可选",
+    "k": "e"
+  },
+  "Long Sexual Clines": {
+    "cn": "长 H 场景",
+    "k": "e"
+  },
+  "Vibrators": {
+    "cn": "振动棒",
+    "k": "e"
+  }
+}

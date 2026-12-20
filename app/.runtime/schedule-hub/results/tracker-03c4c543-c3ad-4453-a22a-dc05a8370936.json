@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"D.C.5 to 4 Luminous Memories ～ダ・カーポ5 トゥ 4～ ルミナスメモリーズ\",\"studio\":\"CIRCUS\",\"summary\":\"CIRCUS 推出的全年龄向粉丝盘（Fandisc），《D.C.4》与《D.C.5》两部作品的角色共同登场。正篇收录 4 个短篇章节，舞台分布在初音岛、香々見岛及其附近的本岛、鷺澤本家与白河本家等地，并有穿越回过去香々見岛的情节。实体版还同捆 2 张广播剧 CD，分别讲述諳子尚未成为家人时的往事，以及詩名与ちよ子之间的故事。\",\"appeal\":\"两代《D.C.》角色同台的新春短篇合集，系列粉丝向的“珠玉エピソード集”。\",\"novelty\":\"以《D.C.4》《D.C.5》共通粉丝盘的形式收录 4 篇正篇章节加 2 张限定广播剧 CD。\",\"releaseDate\":\"2026-10-30\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"D.C.4／D.C.5\",\"tags\":[\"全年齢\",\"AVG\",\"恋愛アドベンチャー\",\"ファンディスク\",\"D.C.シリーズ\"],\"gameType\":\"AVG（全年齢向け恋愛アドベンチャー、DVD/DL、Win11）\"}]}",
+  "usage": {
+    "inputTokens": 4583,
+    "outputTokens": 826,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 12705
+  },
+  "completed": true
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"血従のアイリス\",\"studio\":\"HoneyBunny+\",\"summary\":\"一款以女仆、异形与黑暗奇幻为题材的成人向2D动作游戏，采用全6个关卡的Boss Rush结构。每个Boss都有不同的拘束攻击，并在拘束时呈现像素演出与立绘变化；全部Boss都配有专属败北事件。游戏还准备了休闲模式与练习关卡，供不擅长动作游戏的玩家使用。\",\"appeal\":\"在推进Boss战动作玩法的同时，可以直接观看拘束演出与各Boss专属的败北事件。\",\"novelty\":\"把全6关Boss Rush、逐Boss差异化的拘束攻击与立绘变化、以及全员专属败北事件集中在同一部作品里。\",\"releaseDate\":\"2026-11-05\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"戦闘エロ\",\"メイド\",\"異種えっち\",\"拘束\",\"中出し\",\"屈辱\",\"合意なし\"],\"gameType\":\"2D动作（Boss Rush）\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 709,
+    "outputTokens": 966,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8971
+  },
+  "completed": true
+}

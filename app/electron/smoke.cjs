@@ -1,0 +1,26 @@
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function runSmoke(main,store,emit,consoleErrors){
+  const dir=path.join(store.root,'checks');await fs.mkdir(dir,{recursive:true});const results=[];
+  const js=code=>main.webContents.executeJavaScript(code);
+  async function until(expression){const deadline=Date.now()+8000;while(!await js(expression)){if(Date.now()>deadline)throw new Error('界面等待超时：'+expression);await wait(60);}}
+  const click=selector=>js(`document.querySelector(${JSON.stringify(selector)})?.click()`);
+  async function capture(name){await fs.writeFile(path.join(dir,name+'.png'),(await main.webContents.capturePage()).toPNG());}
+  await until(`document.querySelector('.scene-image')?.complete && document.querySelector('.scene-image')?.naturalWidth>0`);
+  results.push({check:'真实窗口启动、预加载通信和首图',ok:await js(`!!window.toolbox && !!document.querySelector('.sidebar')`)});await capture('launch');
+  await click('[data-page="downloads"]');await until(`document.querySelector('h2')?.textContent==='下载中心'`);results.push({check:'下载中心导航',ok:true});
+  await click('[data-page="themes"]');await until(`document.querySelectorAll('.theme-card').length===10`);await js(`document.querySelectorAll('.theme-card img').forEach(i=>i.loading='eager')`);await until(`[...document.querySelectorAll('.theme-card img')].every(i=>i.complete&&i.naturalWidth>0)`);results.push({check:'十张场景图均能从本地加载',ok:true});await capture('themes');
+  await click('[data-scene="valentine"]');await until(`document.querySelector('[data-scene="valentine"]').getAttribute('aria-pressed')==='true'`);await click('[data-page="library"]');await until(`document.querySelector('.scene-image')?.getAttribute('src').includes('valentine')`);results.push({check:'手动主题切换与持久化',ok:true});
+  await js(`window.toolbox.settings({appearance:'light'})`);await until(`document.documentElement.dataset.theme==='light'`);await capture('library-light');results.push({check:'日间模式切换',ok:true});
+  await click('[data-action="add"]');await until(`document.querySelector('dialog')?.open`);await js(`document.getElementById('post-urls').value='https://example.com/p/123456789';document.getElementById('add-form').requestSubmit()`);await until(`document.querySelector('.toast.error')!==null`);assert.equal(store.state.jobs.length,0);await click('[data-action="close-dialog"]');results.push({check:'添加帖子拒绝外站 URL',ok:true});
+  const now=new Date().toISOString();await store.putPost({id:'1000000000',title:'离线阅读检查样本',forum:'检查样本',url:'https://tieba.baidu.com/p/1000000000',author:'检查楼主',savedAt:now,updatedAt:now,pageCount:1,completedPages:[1],complete:true,warnings:[],floors:[{id:'1001',number:1,author:'检查楼主',authorId:'8',avatar:'',html:'<p>这是一条用于检查离线排版的本地样本。</p>',time:'2026-11-05',isOp:true,replyCount:1,replies:[{id:'2001',author:'回复人',avatar:'',html:'<p>楼中楼回复内容。</p>',time:'2026-11-05'}]},{id:'1002',number:2,author:'另一位用户',authorId:'9',avatar:'',html:'<p>第二层内容。</p>',time:'2026-11-05',isOp:false,replyCount:0,replies:[]}]});emit();await until(`document.querySelector('[data-action="read"][data-id="1000000000"]')!==null`);await click('[data-action="read"][data-id="1000000000"]');await until(`document.querySelectorAll('.reader-floor').length===2`);await click('[data-action="only-op"]');await until(`document.querySelectorAll('.reader-floor').length===1`);await click('[data-action="expand-replies"]');await until(`!document.querySelector('.floor-replies').open`);results.push({check:'离线阅读、只看楼主与楼中楼展开收起',ok:true});await capture('reader');
+  main.setSize(880,700);await wait(200);results.push({check:'最小窗口尺寸无横向溢出',ok:await js(`document.documentElement.scrollWidth<=document.documentElement.clientWidth`)});await capture('minimum-width');
+  store.state.jobs.push({id:'smoke-tieba-job',tool:'tieba',postId:'1000000000',title:'离线阅读检查样本',forum:'检查样本',status:'completed',phase:'下载完成',progress:100,page:1,pages:1,createdAt:now,updatedAt:now});await store.save();emit();
+  await click('[data-page="downloads"]');await until(`!!document.querySelector('.job-card [data-action="delete"]')`);await capture('download-actions');
+  await click('[data-action="clear-jobs"]');await until(`document.querySelector('#clear-jobs-dialog')?.open`);await click('[data-action="confirm-clear-jobs"]');await until(`document.querySelectorAll('.job-card').length===0`);assert.equal(store.state.posts.length,1);results.push({check:'清空贴吧下载队列保留离线存档',ok:true});
+  await click('[data-page="library"]');await until(`!!document.querySelector('.post-card [data-action="delete"]')`);await click('.post-card [data-action="delete"]');await until(`document.querySelector('#delete-dialog')?.open`);await click('[data-action="confirm-delete"]');await until(`!document.querySelector('.post-main[data-id="1000000000"]')`);assert.equal(store.state.posts.length,0);results.push({check:'收藏卡片删除存档入口',ok:true});
+  const report={results,consoleErrors,bridge:await js(`!!window.toolbox`)};await fs.writeFile(path.join(dir,'launch.json'),JSON.stringify(report,null,2));if(results.some(r=>!r.ok)||consoleErrors.length)throw new Error('窗口检查失败，请查看 launch.json');
+}
+module.exports={runSmoke};

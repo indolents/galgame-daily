@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"エクとワールドパトロール\",\"studio\":\"kir\",\"summary\":\"虚拟现实游戏世界中出现了可疑用户，新人巡查队员艾克负责取缔他们。玩家将与艾克一同外出巡查，收集证据并逮捕可疑人物。页面同时提示，若抵不住诱惑，艾克可能会沉溺于快感之中。\",\"appeal\":\"与新人巡查队员艾克搭档，在虚拟现实游戏世界里收集证据、逮捕可疑对象。\",\"novelty\":\"以虚拟现实游戏世界为舞台的巡查、取证与逮捕流程，并设有艾克受诱惑而堕落的分支。\",\"releaseDate\":\"2026-11-02\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"警察/刑事\",\"快楽堕ち\",\"悪堕ち\",\"拘束\",\"露出\"],\"gameType\":\"3D作品\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}",
+  "usage": {
+    "inputTokens": 691,
+    "outputTokens": 576,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8563
+  },
+  "completed": true
+}

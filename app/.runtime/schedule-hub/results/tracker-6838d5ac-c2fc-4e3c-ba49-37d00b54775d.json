@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"Get Revenge and Heroines ～ヒロインを入手せよ～\",\"studio\":\"センターフィールド\",\"summary\":\"为了讨伐魔王，各路女主角接连来到主人公面前。已成为魔族的主人公被锻炼强化，反过来击退她们并将其捕获。作品围绕男性主人公从被讨伐的一方转为反击、捕获女主角的过程展开，具体玩法与游戏系统页面未明确说明。\",\"appeal\":\"被女主角们围攻的魔族主人公反杀成功、把讨伐者变成捕获对象的逆袭快感。\",\"novelty\":\"主人公不再是勇者一方而是魔族，与前来讨伐魔王的女主角们形成立场反转的对立关系。\",\"releaseDate\":\"2026-11-03\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"男主人公\",\"ファンタジー\",\"キス\",\"拘束\",\"本番なし\",\"リョナ\"],\"gameType\":\"同人游戏\"}]}",
+  "usage": {
+    "inputTokens": 614,
+    "outputTokens": 941,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8851
+  },
+  "completed": true
+}

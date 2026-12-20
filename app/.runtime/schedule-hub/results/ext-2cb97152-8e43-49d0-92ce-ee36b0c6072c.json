@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"セカンドアビス\",\"studio\":\"大人の道楽\",\"summary\":\"女主角与同伴一起冒险的 RPG，沿路会遭遇异种与触手类敌人，并带有怀孕等要素。\",\"appeal\":\"女主人公队伍一路被异种袭击。\",\"novelty\":\"正统冒险流程里塞满异种 H。\",\"releaseDate\":\"2026-11-17\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"异种\",\"冒险\",\"怀孕\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"逆転支配 ～傀儡の女教師～\",\"studio\":\"BISHOP\",\"summary\":\"支配学园的高傲女教师们被「认识改変」一点点拿下，本月人气文章第 1 位就是这篇比官网更早的速报。\",\"appeal\":\"高冷教师被认知改写后反转立场，BISHOP 熟练的支配题材。\",\"novelty\":\"以「认识改変」为核心手段，而非单纯胁迫。\",\"releaseDate\":\"2027-01-29\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"新作公布\",\"教师\",\"支配\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"BISHOPの新作『逆転支配 ～傀儡の女教師～』の速報記事で、公式サイトよりも早くスクープ紹介したのだから、誰しもが納得の1位でしょう。\"},{\"title\":\"廃村少女［弐］外伝 ～千艶万匣～\",\"studio\":\"エスクード\",\"summary\":\"《廃村少女［弐］》的外传，表纸插画连载三回全部挤进月榜前十（4、8、10 位），铃与七々瀬的逃脱后剧情与酒池肉林篇陆续公开。\",\"appeal\":\"系列一贯的封闭村落氛围，外传补完本篇之后的日常。\",\"novelty\":\"三次连载分别公开不同路线，附 BOOTH 限定挂轴。\",\"releaseDate\":\"2026-10-30\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"廃村少女［弐］\",\"tags\":[\"已发售\",\"外传\",\"封闭村落\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"fandisc\",\"newWorkEvidence\":\"エスクード『廃村少女［弐］外伝 ～千艶万匣～』の表紙イラスト連動連載特集が4位、8位、10位と全3回ともベスト10にランクイン。\"},{\"title\":\"天獄のヴィネア ～災厄の魔女と七つの罪～\",\"studio\":\"ensemble\",\"summary\":\"ensemble 的暗黑奇幻新作，BugBug 11 月号做了总力特集，本月排行第 5 位。\",\"appeal\":\"魔女与七宗罪的暗黑奇幻设定，ensemble 少见的重口味路线。\",\"novelty\":\"以「罪」为单位推进的章节结构，走群像剧。\",\"releaseDate\":\"2026-10-30\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"已发售\",\"暗黑奇幻\",\"魔女\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"11月号は本日発売!! ensembleが放つダークファンタジー『天獄のヴィネア』を総力特集!!\"},{\"title\":\"魔法騎士リーンフォリア２\",\"studio\":\"Lusterise\",\"summary\":\"上月以介绍文章拿下月榜第 1 位的 Lusterise 作品，本月被提及为「上月冠军」。\",\"appeal\":\"魔法骑士题材的续作，变身与败北演出并重。\",\"novelty\":\"页面仅作排行回顾，未给出新情报。\",\"releaseDate\":null,\"eventType\":\"other\",\"isSequel\":true,\"predecessorTitle\":\"魔法騎士リーンフォリア\",\"tags\":[\"回顾\",\"魔法骑士\"],\"gameType\":\"AVG\",\"newsRole\":\"old_work\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

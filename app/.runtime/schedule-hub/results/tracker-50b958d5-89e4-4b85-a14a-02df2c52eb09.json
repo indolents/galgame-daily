@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"天獄のヴィネア～災厄の魔女と七つの罪～\",\"studio\":\"ensemble\",\"summary\":\"ensemble 的暗黑幻想剧情作，标题指向灾厄魔女与七宗罪。文章称其延续了《旭光のマリアージュ》的系谱，并以多个版本在 Getchu、Melonbooks 等预约榜前列出现。\",\"appeal\":\"暗黑幻想世界观与罪孽题材，加上多版本店铺特典，适合剧情向玩家和收藏者。\",\"novelty\":\"延续《旭光のマリアージュ》系谱的暗黑幻想新作，并推出 DX旭天パック版等多个版本。\",\"releaseDate\":null,\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"暗黑幻想\",\"剧情向\",\"魔女\",\"七宗罪\"],\"gameType\":\"剧情向美少女游戏\"},{\"title\":\"廃村少女［弐］ 外伝 ～千艶万匣～\",\"studio\":\"エスクード\",\"summary\":\"《廃村少女［弐］》的外传作品，属于靠口碑积累人气的和风传奇怪谈恐怖系列。文章将其列为当月受关注的新作，并在 Sofmap、Getchu 等预约/销量榜入榜。\",\"appeal\":\"和风怪谈恐怖与系列口碑，外传形式适合想继续接触该系列的玩家。\",\"novelty\":\"以“千艶万匣”外传扩展《廃村少女［弐］》的和风恐怖系列。\",\"releaseDate\":null,\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"廃村少女［弐］\",\"tags\":[\"和风\",\"传奇怪谈\",\"恐怖\",\"外传\"],\"gameType\":\"和风恐怖美少女游戏\"},{\"title\":\"美少女万華鏡 Complete Collection -15th Anniversary Edition-\",\"studio\":\"ωstar\",\"summary\":\"ωstar 的《美少女万華鏡》系列 15 周年纪念合集，文章称其为由八宝備仁负责的神秘官能系列。该版本在 Sofmap、Getchu、Melonbooks 等榜单名列前茅，并有店铺原创特典。\",\"appeal\":\"八宝備仁的神秘官能风格与 15 周年纪念合集，适合系列粉丝和收藏者。\",\"novelty\":\"15 周年纪念版合集，Sofmap 有偿特典包含全新绘制 B2W 绒面挂毯与原创亚克力面板。\",\"releaseDate\":null,\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"官能\",\"神秘\",\"合集\",\"15周年\",\"八宝備仁\"],\"gameType\":\"官能美少女游戏合集\"}]}",
+  "usage": {
+    "inputTokens": 3667,
+    "outputTokens": 6546,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 17509
+  },
+  "completed": true
+}

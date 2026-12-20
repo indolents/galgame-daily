@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"夢見るアプリ\",\"studio\":\"WendyBell\",\"summary\":\"WendyBell 新作。主角是班里不起眼的男生，捡到一款以为是「生成视频」的应用，把同学的照片和场景登进去，夜里就在梦中与她以恋人身份相处——那其实是一款造梦应用。女主是小鞠奈美与三鴨千依里，现实里只是点头之交。原画えーたろー、剧本藤枝卓也，2026-11-27 发售。\",\"appeal\":\"梦里对同级生美少女为所欲为，现实关系也跟着松动。\",\"novelty\":\"把「误解成生成视频应用」的梗做成剧情核心，并按梦与现实的落差推进。\",\"releaseDate\":\"2026-11-27\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"发售在即\",\"同级生\",\"梦境\",\"应用\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"公式サイトではマスターアップが発表されて後は発売を待つだけ\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

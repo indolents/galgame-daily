@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"もんむす・くえすと! ぱらどっくすRPG前章\",\"studio\":\"とろとろレジスタンス\",\"summary\":\"一款以奇幻世界为舞台的正统 RPG，主角是见习勇者少年，沿着曾是英雄的父亲的足迹踏上冒险旅程，追寻自己的命运。前章收录的怪物总数在 150 只以上，玩家可以在战斗中败北，也可以把敌方妖女怪物收为同伴，与她们一同冒险。作品明确标注不含男性主动责难女性的场面，成人内容的方向集中在败北后被妖女逆推的情节上。\",\"appeal\":\"战斗败北后会被妖女怪物逆推，且全部怪物都备有败北后的专属结局。\",\"novelty\":\"把“败北即逆推”做成覆盖全部 150 只以上怪物的系统性内容，并可与收为同伴的妖女再次触发同类情节。\",\"releaseDate\":\"2015-03-14\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"逆転無し\",\"逆レ\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 979,
+    "outputTokens": 437,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8712
+  },
+  "completed": true
+}

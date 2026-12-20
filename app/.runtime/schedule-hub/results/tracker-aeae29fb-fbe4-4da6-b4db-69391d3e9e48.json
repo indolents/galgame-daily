@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"世間知らずの猫エルーシャ\",\"studio\":\"もふもふ愛好会\",\"summary\":\"主角是一名兽人族少女,为了组建家庭第一次离开森林深处,踏入一个兽人族不享有人权的国家展开冒险。作品以 RPG 形式描写她在旅途中遭遇的各种不讲理对待。\",\"appeal\":\"以兽人族少女在歧视性国度中的旅途与遭遇为主线,配合女主角视角与凌辱向情境。\",\"novelty\":\"采用 RPG Maker 制作的兽人题材女主人公 RPG,核心设定是兽人族在所处国家没有人权。\",\"releaseDate\":\"2026-04-01\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"女主人公\",\"ツクール\",\"異種えっち\",\"閉じ込め\",\"トランス/暗示\",\"下僕\",\"屈辱\",\"合意なし\"],\"gameType\":\"RPG\"}]}",
+  "usage": {
+    "inputTokens": 631,
+    "outputTokens": 489,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8416
+  },
+  "completed": true
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ふたりぐらし\",\"studio\":\"PICOPICOSOFT\",\"summary\":\"成年向け的同居生活SLG・ADV。因某些缘由前来投靠“你”的亲戚少女みお，与你开始了两个人的同居日子。作品以这段共同生活的日常为主线展开。\",\"appeal\":\"与投靠自己而来的亲戚少女みお同住，在日常生活里逐步加深亲密关系的甜蜜同居体验。\",\"novelty\":\"将同居生活日常与SLG・ADV形式结合，围绕“ふたりぐらし”这一共同生活主题展开。\",\"releaseDate\":\"2025-04-25\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"おさわり\",\"男主人公\",\"同棲\",\"日常/生活\",\"ラブラブ/あまあま\",\"中出し\",\"妊娠/孕ませ\",\"処女\"],\"gameType\":\"同棲生活SLG・ADV\"}]}",
+  "usage": {
+    "inputTokens": 618,
+    "outputTokens": 337,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8251
+  },
+  "completed": true
+}

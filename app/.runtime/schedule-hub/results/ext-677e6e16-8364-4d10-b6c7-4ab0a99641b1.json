@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"対魔忍RPGX\",\"studio\":\"Lilith\",\"summary\":\"BugBug.NEWS 11/7–11/13 周间人气排行第 1 位是该作的活动报道：あやめ换红、ユーリ换きらら的衣装交换（チェンジリング）活动。同一榜单的 2 位是 BugBug 12 月号电子版上线，3 位是《娼姫レティシア》重制版评测。\",\"appeal\":\"长期运营的对魔忍 RPGX，靠角色换装活动继续占住人气榜首。\",\"novelty\":\"本期榜单前十里只有它和《魔法戦士ソルシエルナイツ》属于当期新作消息，其余是评测与周边。\",\"releaseDate\":null,\"eventType\":\"other\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"榜单\",\"活动\",\"RPG\"],\"gameType\":\"RPG\",\"newsRole\":\"other\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"対魔忍RPGX』レポート\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

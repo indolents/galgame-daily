@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"戦女神VERITA 廉価版\",\"studio\":\"エウシュリー\",\"summary\":\"连接《战女神》与《幻燐》两大系列的作品，以战女神塞莉卡与门菲尔王里乌伊双主人公推进。战败被流放的公主将军艾克莉亚向弑神者求死，而弑神者再度现身使大陆中原各方势力开始蠢动。\",\"appeal\":\"RPG 的战女神与 SLG 的幻燐两套要素叠在一部里，50 人以上的角色登场，多结局会改写历史走向。\",\"novelty\":\"2010 年原作支持 Windows10/11 后以廉价版重新发售，长期没法玩的环境问题这次解决了。\",\"releaseDate\":\"2026-11-27\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"复刻\",\"奇幻\",\"RPG\"],\"gameType\":\"RPG\",\"newsRole\":\"old_work\",\"releaseKind\":\"edition\",\"newWorkEvidence\":\"大人気『戦女神』シリーズより『戦女神VERITA』が新OS対応になってお求めやすい廉価版として再登場!!／オリジナルは2010年4月発売で、今でも人気のあるタイトルだ。しかし長らくプレイする環境がなかった。それが今回、Windows10/11に対応＆廉価版としてお得な価格で再販される。\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

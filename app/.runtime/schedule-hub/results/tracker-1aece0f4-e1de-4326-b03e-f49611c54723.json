@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\n  \"items\": [\n    {\n      \"title\": \"風紀委員は女淫魔の夢を見るか?\",\n      \"studio\": \"みるきーうぇい\",\n      \"summary\": \"担任风纪委员、表面正经内心好色的主人公姬野彩羽，在放学后巡逻时遇见了从魔界而来的少女莉莉，并与之缔结了成为魅魔的契约。要完成契约，她必须像自己一样击败「与魔物缔结契约的人类」；而要让魅魔能力开花，就不得不去做色情的事。作品讲述她能否以魅魔之身跨越这些苦难、夺回原本的生活。\",\n      \"appeal\": \"风纪委员女主角被迫化身魅魔、靠H行为觉醒能力的立场反差与羞耻感。\",\n      \"novelty\": \"以「契约战斗＋能力觉醒条件」为框架，将cosplay、常识改変、暗示、潮吹、露出等要素围绕女主角展开。\",\n      \"releaseDate\": \"2025-05-04\",\n      \"eventType\": \"release\",\n      \"isSequel\": null,\n      \"predecessorTitle\": null,\n      \"tags\": [\"女主人公\", \"サキュバス/淫魔\", \"コスプレ\", \"常識改変\", \"トランス/暗示\", \"潮吹き\", \"羞恥/恥辱\", \"露出\"],\n      \"gameType\": \"\",\n      \"newsRole\": \"new_work\",\n      \"releaseKind\": \"original\",\n      \"newWorkEvidence\": \"\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 769,
+    "outputTokens": 651,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8716
+  },
+  "completed": true
+}

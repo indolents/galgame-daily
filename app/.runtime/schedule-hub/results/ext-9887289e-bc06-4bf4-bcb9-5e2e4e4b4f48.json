@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"王様恋愛ミニファンディスク ロイヤルスイート\",\"studio\":\"ASa Project\",\"summary\":\"《王様恋愛》的迷你粉丝碟，把八位女主角两两分组，收录四篇本篇之后的后日谈，内容从强硬的 H 转向甜腻的イチャラブ。\",\"appeal\":\"本篇里不讲道理的王，这次被女主角们反过来要求腻在一起。\",\"novelty\":\"用「两人一组」的结构写后日谈，而不是每人一条独立短篇。\",\"releaseDate\":\"2027-01-29\",\"eventType\":\"release\",\"isSequel\":true,\"predecessorTitle\":\"王様恋愛\",\"tags\":[\"FD\",\"恋爱喜剧\",\"イチャラブ\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"fandisc\",\"newWorkEvidence\":\"2026年9月に発売され話題を集めた『王様恋愛』に早くもミニファンディスクが登場!! ミニファンディスクではヒロイン8人が二人ずつに分かれ、本編よりずっとイチャイチャしてくるアフターストーリー4本を収録。\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

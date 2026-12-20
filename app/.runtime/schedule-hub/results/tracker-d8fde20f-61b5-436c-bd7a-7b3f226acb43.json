@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\n  \"items\": [\n    {\n      \"title\": \"逆襲のオーク X\",\n      \"studio\": \"ぺぺろんちーの\",\n      \"summary\": \"主角是流浪的亚人族兽人「イスカンダル」。该种族没有雌性，因此一直需要借用其他种族的母胎。他嗅到森林深处精灵们的气味，于是闯入精灵圣域；挡在他面前的是半精灵、精灵、高等精灵、古代精灵等历经战斗的精灵。\",\n      \"appeal\": \"以兽人一方为主视角，对精灵圣域展开「狩猎」，主打异种交配与寝取、屈辱题材。\",\n      \"novelty\": \"按页面设定，猎物分为半精灵、精灵、高等精灵、古代精灵等多个精灵阶层；页面未明确说明具体玩法系统。\",\n      \"releaseDate\": \"2026-11-03\",\n      \"eventType\": \"announcement\",\n      \"isSequel\": null,\n      \"predecessorTitle\": null,\n      \"tags\": [\n        \"おっぱい\",\n        \"寝取り\",\n        \"ファンタジー\",\n        \"青姦\",\n        \"異種えっち\",\n        \"出産\",\n        \"屈辱\",\n        \"合意なし\"\n      ],\n      \"gameType\": \"同人ゲーム\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 844,
+    "outputTokens": 688,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8828
+  },
+  "completed": true
+}

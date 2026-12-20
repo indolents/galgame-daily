@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"コラプトウェイストランド\",\"studio\":\"Deveria Studios\",\"summary\":\"一款全3D探索恐怖游戏。玩家在不熟悉的异星荒野中迫降，被迫进行绝境求生。化异形的生物盘踞在废墟掩体中，四处徘徊寻找幸存者。玩家从安全的掩体乘上老旧列车，为搜寻物资而踏入危险的荒野；在有限的背包栏位中精选道具，并在据点的合成台上强化武器与防具以击退敌人。\",\"appeal\":\"在全3D异星荒野中求生探索，战斗失败即进入激烈H场景的双重压迫感。\",\"novelty\":\"以全3D探索恐怖为框架，把掩体据点、列车出行、背包管理与合成强化串成一套生存循环，并将败北结果直接接入成人场景。\",\"releaseDate\":\"2026-10-22\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"男主人公\",\"女性優位\",\"体格差\",\"ホラー\",\"異種えっち\",\"逆レ\",\"男性受け\"],\"gameType\":\"全3D探索恐怖·生存动作\"}]}",
+  "usage": {
+    "inputTokens": 735,
+    "outputTokens": 607,
+    "cacheReadTokens": 7424,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8766
+  },
+  "completed": true
+}

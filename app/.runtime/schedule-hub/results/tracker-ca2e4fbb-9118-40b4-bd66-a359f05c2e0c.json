@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\"items\":[{\"title\":\"死神商館RExEX ～ ボイス&新規シナリオDLC+サウンドトラック\",\"studio\":\"サークル冥魅亭\",\"summary\":\"本作是《死神商館RExEX ～カネのチカラをマシマシして女冒険者のハーレムを作るRPG～》的追加DLC，需要先购买本体才能使用；它不适用于《死神娼館》，并且要求本体为ver1.2.00a（最新版本）。追加内容包含新收录语音27000词、7名新女主角、77张新CG、141种新场景、6首新曲原声（原创曲合计44首）以及30种新怪物立绘。\",\"appeal\":\"一次性为已购本体追加大量语音、新女主角与CG、场景，追加量在页面中逐项列明。\",\"novelty\":\"以“语音+新剧情DLC，外加原声”的组合形式提供，并给出了词数、CG数、场景数等具体追加规模。\",\"releaseDate\":\"2026-04-24\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"おさわり\",\"男主人公\",\"メイド\",\"ラブラブ/あまあま\",\"逆レ\",\"中出し\",\"巨乳/爆乳\",\"処女\",\"DLC\"],\"gameType\":\"RPG本篇追加DLC（语音/新剧情+原声）\"}]}\n```",
+  "usage": {
+    "inputTokens": 851,
+    "outputTokens": 879,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 9026
+  },
+  "completed": true
+}

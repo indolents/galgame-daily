@@ -1,0 +1,17 @@
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const {dialog}=require('electron');
+const {threadId}=require('./tieba/parse.cjs');
+const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function exportPost(store,window,id){
+  threadId(id);const post=await store.getPost(id);if(!post)throw new Error('找不到本地存档');
+  const title=post.title.replace(/[<>:"/\\|?*\u0000-\u001f]/g,'_').slice(0,90)||id;
+  const result=await dialog.showSaveDialog(window,{title:'导出离线网页',defaultPath:title+'.html',filters:[{name:'离线网页',extensions:['html']}]});if(result.canceled)return {cancelled:true};
+  const file=result.filePath,assets=path.basename(file,'.html')+'.assets',target=path.join(path.dirname(file),assets);await fs.mkdir(target,{recursive:true});
+  const media=path.join(store.postDir(id),'media');try{for(const name of await fs.readdir(media)){if(/^[a-f0-9]{24}\.[a-z0-9]+$/.test(name))await fs.copyFile(path.join(media,name),path.join(target,name));}}catch(e){if(e.code!=='ENOENT')throw e;}
+  const local=html=>String(html||'').replace(/archive:\/\/post\/\d+\/media\/([a-f0-9]{24}\.[a-z0-9]+)/g,(_,name)=>encodeURIComponent(assets)+'/'+name);
+  const author=(item,op=false)=>`<header class="author">${item.avatar?`<img class="avatar" src="${escape(local(item.avatar))}" alt="">`:''}<span><b>${escape(item.author)}</b>${op?' <small>楼主</small>':''}<span class="time">${escape(item.time)}</span></span></header>`;
+  const html=`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; base-uri 'none'"><title>${escape(post.title)}</title><style>body{font:16px/1.85 system-ui,sans-serif;margin:0;background:#f0f3ef;color:#283c33}main{max-width:900px;margin:30px auto;background:#fff;border-radius:12px;padding:30px}h1{font-size:26px}.meta,.time{color:#748577;font-size:12px}.time{display:block}.floor{border-top:1px solid #e3e9df;padding:25px 0}.author{display:flex;gap:12px;align-items:center;margin-bottom:16px}.avatar{width:40px;height:40px;border-radius:50%;object-fit:cover}.body{overflow-wrap:anywhere}.body img,.body video{max-width:100%;height:auto}.reply{background:#f5f7f2;padding:15px;border-radius:6px;margin-top:12px}.reply .avatar{width:26px;height:26px}details{margin-top:20px}summary{color:#517455}blockquote{border-left:3px solid #a8bd9d;padding-left:14px}pre{white-space:pre-wrap}@media(max-width:600px){main{margin:0;padding:18px}h1{font-size:22px}}</style><main><div class="meta">${escape(post.forum)}吧 · 本地存档 · ${escape(post.savedAt)}</div><h1>${escape(post.title)}</h1>${post.warnings.length?`<details><summary>存档提示（${post.warnings.length}）</summary>${post.warnings.map(w=>`<p>${escape(w)}</p>`).join('')}</details>`:''}${post.floors.map(f=>`<section class="floor"><div class="meta">${f.number} 楼</div>${author(f,f.isOp)}<div class="body">${local(f.html)}</div>${f.replies.length?`<details open><summary>楼中楼 · ${f.replies.length} 条</summary>${f.replies.map(r=>`<div class="reply">${author(r)}<div class="body">${local(r.html)}</div></div>`).join('')}</details>`:''}</section>`).join('')}<p class="meta">魔物百宝箱 · 离线导出</p></main></html>`;
+  await fs.writeFile(file,html,'utf8');return {path:file};
+}
+module.exports={exportPost};

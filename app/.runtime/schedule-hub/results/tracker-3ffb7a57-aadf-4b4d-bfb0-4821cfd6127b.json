@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\n  \"items\": [\n    {\n      \"title\": \"雑魚マンアイランド\",\n      \"studio\": \"れろれろ\",\n      \"summary\": \"主人公漂流到一座岛上，先后救起并结识了同班的两名辣妹同学橘にゃち和白井つむぎ。性格粗枝大叶、我行我素的なゃち，与说话强硬、举止粗鲁却意外有少女一面的つむぎ，此后三人一同在岛上行动。作品围绕这两名角色展开，页面以角色介绍和身体数据为主。\",\n      \"appeal\": \"两位身材丰满的辣妹同学在漂流岛上与主人公共同生活，并配有寝取られ／寝取らせ标签。\",\n      \"novelty\": \"页面仅给出两名女主角的性格设定与三围数据，具体玩法与系统特色页面未明确说明。\",\n      \"releaseDate\": \"2026-11-01\",\n      \"eventType\": \"release\",\n      \"isSequel\": null,\n      \"predecessorTitle\": null,\n      \"tags\": [\"淫語\", \"男主人公\", \"寝取られ\", \"寝取らせ\", \"寝取り\", \"オホ声\", \"巨乳/爆乳\", \"ムチムチ\"],\n      \"gameType\": \"\"\n    }\n  ]\n}\n```",
+  "usage": {
+    "inputTokens": 673,
+    "outputTokens": 536,
+    "cacheReadTokens": 7424,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8633
+  },
+  "completed": true
+}

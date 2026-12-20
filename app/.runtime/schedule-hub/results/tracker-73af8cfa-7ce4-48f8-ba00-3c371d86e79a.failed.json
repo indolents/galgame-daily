@@ -1,0 +1,11 @@
+{
+  "reason": "max-tokens",
+  "usage": {
+    "inputTokens": 234,
+    "outputTokens": 4096,
+    "cacheReadTokens": 13568,
+    "cacheWriteTokens": 0,
+    "totalTokens": 17898
+  },
+  "completed": false
+}

@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"今日の2-X\",\"studio\":\"Waffle\",\"summary\":\"人与异种族共存的学园里，主人公编入公认的婚活·孕活特别班 2-X，与 5 名主要加 5 名副女主角推进关系。\",\"appeal\":\"兽耳、精灵、鬼、半人马一次凑齐，外道度拉满。\",\"novelty\":\"混血设定给作品一个「异种族积极造人」的正当理由。\",\"releaseDate\":\"2026-11-27\",\"eventType\":\"release\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"人外\",\"后宫\",\"学园\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"Waffle 2026年11月27日発売予定\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

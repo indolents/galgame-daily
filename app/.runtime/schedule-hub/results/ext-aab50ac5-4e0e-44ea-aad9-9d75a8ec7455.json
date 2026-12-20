@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"生命のスペア\",\"studio\":\"あかべぇそふとすりぃ\",\"summary\":\"中島大河执笔的死生观作品，女主角患不治之症「桜紋病」，身边还有为提供心脏备件而生的妹妹。\",\"appeal\":\"把死亡写得不说教、不哲学过头，靠角色自己的价值观讲。\",\"novelty\":\"原本是按甜腻中价恋爱作立案，写着写着变成严肃人情剧。\",\"releaseDate\":null,\"eventType\":\"other\",\"isSequel\":false,\"predecessorTitle\":null,\"tags\":[\"死生观\",\"人情剧\",\"专栏\"],\"gameType\":\"AVG\",\"newsRole\":\"other\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"いわゆる死生観モノとカテゴライズされている『生命のスペア』\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

@@ -1,0 +1,68 @@
+.paper { width: min(1190px, calc(100% - 48px)); margin: 26px auto 0; }
+.issue-copy .guide-brand { margin: 0 0 10px; color: var(--gold); font: italic 17px/1.4 var(--display); }
+.issue-cover .issue-title { font-size: clamp(37px, 6vw, 74px); letter-spacing: .055em; }
+.hero-art {
+  position: relative;
+  flex: none;
+  width: clamp(132px, 23vw, 272px);
+  aspect-ratio: 1.28;
+  margin-inline-end: clamp(2px, 3vw, 30px);
+}
+.hero-art::before {
+  content: "";
+  position: absolute;
+  inset: -4% 13% 1%;
+  border: 2px solid #f6d9b4;
+  outline: 1px solid #ecc59c88;
+  outline-offset: 6px;
+  border-radius: 48% 48% 43% 43% / 55% 55% 35% 35%;
+  background: radial-gradient(ellipse at 47% 36%, #fef4e2, #edd3df 62%, #c394b4);
+}
+.hero-art::after {
+  content: "";
+  position: absolute;
+  top: 29%;
+  right: 7%;
+  width: 8px;
+  aspect-ratio: 1;
+  background: var(--gold);
+  box-shadow: 13px -1px 0 -2px #e6c9b5;
+  transform: rotate(45deg);
+}
+.mascot {
+  position: absolute;
+  z-index: 1;
+  bottom: -6%;
+  left: 5%;
+  width: 90%;
+  aspect-ratio: 1;
+  background: url('__SPRITE__') left center / 300% 100% no-repeat;
+  filter: drop-shadow(0 8px 7px #2e253f59);
+}
+.issue-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px 20px;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-block: 1px solid var(--line);
+  background: #f7ede0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.issue-details strong { color: var(--accent); font-size: 15px; font-variant-numeric: tabular-nums; }
+.legend { display: flex; flex-wrap: wrap; gap: 5px; margin-inline-start: auto; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 20px; margin-top: 40px; padding: 14px 0 26px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+footer a { text-underline-offset: 3px; }
+@media (max-width: 580px) {
+  .paper { width: calc(100% - 24px); margin-top: 12px; }
+  .issue-copy .guide-brand { margin-bottom: 6px; font-size: 14px; }
+  .issue-cover .issue-title { font-size: clamp(28px, 7.9vw, 40px); letter-spacing: .02em; }
+  .hero-art { width: clamp(103px, 30vw, 145px); margin-inline-end: 0; }
+  .hero-art::before { outline-offset: 3px; }
+  .hero-art::after { width: 5px; right: 6%; box-shadow: none; }
+  .issue-details { padding-inline: 10px; }
+  .legend { margin-inline-start: 0; }
+}
+@media print { .paper { margin: 0; width: 100%; } .hero-art { display: none; } }

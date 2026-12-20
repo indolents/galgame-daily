@@ -1,0 +1,12 @@
+{
+  "deepseekKey": "",
+  "model": "deepseek-chat",
+  "baseUrl": "https://api.deepseek.com",
+  "concurrency": 3,
+  "titleBatch": 24,
+  "minIntervalHours": 44,
+  "translateChunkChars": 2200,
+  "mail": {
+    "enabled": true
+  }
+}

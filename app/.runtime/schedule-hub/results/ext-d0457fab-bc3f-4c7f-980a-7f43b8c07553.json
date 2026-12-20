@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"遺作リメイク\",\"studio\":\"FG REMAKE\",\"summary\":\"FG REMAKE《遺作リメイク》制作访谈：原作是 1995 年 elf 的凌辱脱出 AVG，导演ヤス谈为何在令和时代选择重制、如何取舍当年的过激内容，以及「おやぢ三部作」的后续打算。\",\"appeal\":\"想知道旧校舍脱出玩法与凌辱戏在重制版里被保留到什么程度，这段访谈直接给了说法。\",\"novelty\":\"FG REMAKE 明确表示重制顺序按「玩家想要的程度」排，继《同級生》《下級生》之后轮到おやぢ三部曲。\",\"releaseDate\":\"2026-12-25\",\"eventType\":\"announcement\",\"isSequel\":false,\"predecessorTitle\":\"遺作\",\"tags\":[\"重制\",\"凌辱\",\"悬疑\",\"脱出\"],\"gameType\":\"AVG\",\"newsRole\":\"new_work\",\"releaseKind\":\"remake\",\"newWorkEvidence\":\"FG REMAKE待望の新作は『遺作リメイク』!! 原作は用務員・伊頭遺作の罠により旧校舎に閉じ込められた主人公たちが脱出を目指す、elf代表・蛭田氏によるシナリオとゲーム性が多くの人々を魅了した傑作だ。\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}

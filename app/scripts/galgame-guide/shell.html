@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="本期 Galgame 作品、系列关系和女主角图鉴。">
+  <title>Galgame 作品介绍 · __ISSUE__</title>
+  <style>__STYLE__</style>
+</head>
+<body id="top">
+<div class="paper">
+  <header>
+    <div class="issue-cover">
+      <div class="issue-copy">
+        <p class="guide-brand">Galgame 日报</p>
+        <h1 class="issue-title" data-f="title">作品<span class="issue-kind">图鉴</span></h1>
+        <p data-f="date">__DATE__</p>
+        __REPORTLINK__
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="mascot"></div></div>
+    </div>
+    <div class="issue-details">
+      <p>__ORIGIN__ <strong>__ORIGINALS__</strong> 部 · 系列补充 <strong>__EXTRAS__</strong> 部</p>
+      <p class="legend" aria-label="无剧透标签类别"><span class="tag c">题材</span><span class="tag t">系统</span><span class="tag e">尺度</span></p>
+    </div>
+  </header>
+  <div class="guide-layout" id="browse-guide">
+    __CONTENTS__
+    <main>
+      <form class="filter-bar guide-filter" id="guide-filter" role="search" aria-label="筛选作品" hidden>
+        <label class="query">搜索作品<input id="guide-query" type="search" placeholder="搜作品名、会社、系列或标签" autocomplete="off"></label>
+        <div class="filter-options">
+          <label class="check"><input id="only-originals" type="checkbox">仅看本期</label>
+          <label class="check"><input id="hide-portraits" type="checkbox">收起角色图</label>
+          <button type="reset">重置</button>
+        </div>
+      </form>
+      <p class="filter-count" id="guide-count" role="status"></p>
+      <p class="empty" id="guide-empty" hidden>没有找到符合条件的作品。</p>
+      __GROUPS__
+    </main>
+  </div>
+  <footer>
+    <p>资料来源 · VNDB　游戏封面与角色图属于各自权利方。</p>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+</div>
+<a class="browse-jump" href="#browse-guide" hidden>回到筛选 ↑</a>
+<dialog class="portrait-dialog" aria-labelledby="portrait-caption">
+  <form method="dialog"><button type="submit" autofocus>关闭 <span aria-hidden="true">×</span></button></form>
+  <img alt="">
+  <p id="portrait-caption"></p>
+</dialog>
+<script>__SCRIPT__</script>
+</body>
+</html>

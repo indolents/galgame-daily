@@ -1,0 +1,11 @@
+{
+  "text": "```json\n{\"items\":[{\"title\":\"堕ちた聖痕:夜行伝令\",\"studio\":\"乳糖クエスト\",\"summary\":\"这是一部以「勇者遗志的继承者」少年カイウス与他的青梅竹马リリアン一同前往王都为线索的长篇NTR・堕落RPG。旅途中与各色男性的相遇、无法回避的交易、通行证、委托以及同行者关系，都会作为一次次小选择累积起来，逐步改变リリアン的命运。玩家需要在「守护」与「视而不见」之间做取舍。\",\"appeal\":\"把「守护还是默许」的抉择交给玩家，看着青梅竹马的未来被自己一步步改写。\",\"novelty\":\"以旅途中通行证、委托、同行者关系等细碎判断层层叠加，推动女主角走向堕落的长篇RPG结构。\",\"releaseDate\":\"2026-07-25\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"鬱\",\"男主人公\",\"幼なじみ\",\"純愛\",\"寝取られ\"],\"gameType\":\"RPG\",\"newsRole\":\"new_work\",\"releaseKind\":\"original\",\"newWorkEvidence\":\"\"}]}\n```",
+  "usage": {
+    "inputTokens": 737,
+    "outputTokens": 440,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8473
+  },
+  "completed": true
+}

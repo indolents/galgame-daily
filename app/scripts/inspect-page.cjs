@@ -1,0 +1,4 @@
+const fs=require('node:fs');const cheerio=require('cheerio');
+const probe=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));if(probe.error){console.log(probe.error);process.exit(0);}
+const $=cheerio.load(probe.html);const counts={};$('[class]').each((_,el)=>{for(const name of ($(el).attr('class')||'').split(/\s+/)){counts[name]=(counts[name]||0)+1;}});
+console.log(JSON.stringify({meta:probe.meta,title:$('title').text(),textPreview:probe.text?.slice(0,1000),fieldCount:$('[data-field]').length,bodyChildren:$('body').children().map((_,el)=>({tag:el.tagName,id:$(el).attr('id'),class:$(el).attr('class')})).get().slice(0,15),classes:Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,65),scripts:$('script').map((_,el)=>({id:$(el).attr('id'),src:$(el).attr('src'),type:$(el).attr('type'),length:($(el).html()||'').length})).get()},null,2));

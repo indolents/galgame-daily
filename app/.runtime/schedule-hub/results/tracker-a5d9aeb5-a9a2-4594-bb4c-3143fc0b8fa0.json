@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"駆動妖精アイディールレイズ\",\"studio\":\"Riez-ON\",\"summary\":\"本作是一款以机器人/人造人为题材的SF作品，女主角身着紧身衣，全篇采用实时3D渲染，官方提示需要相应的显卡性能。作品支持日语、英语、简体中文与繁体中文四种语言显示；本页面为R18版Ver2.2.2的大型更新通知，体验版通过 ci-en 的文章页面提供下载。\",\"appeal\":\"全篇实时3D呈现的机械少女SF设定，并附带日、英、中多语言支持。\",\"novelty\":\"作品全程使用实时3D而非静态立绘，体验版需经由外部 ci-en 页面获取；页面未明确说明是否为系列续作。\",\"releaseDate\":\"2023-09-16\",\"eventType\":\"other\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"3D作品\",\"ロボット/アンドロイド\",\"レオタード\",\"SF\",\"売春/援交\",\"複数プレイ/乱交\",\"屈辱\",\"スレンダー\"],\"gameType\":\"リアルタイム3D\"}]}",
+  "usage": {
+    "inputTokens": 783,
+    "outputTokens": 803,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8882
+  },
+  "completed": true
+}

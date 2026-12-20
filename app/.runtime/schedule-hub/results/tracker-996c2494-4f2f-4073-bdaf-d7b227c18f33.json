@@ -1,0 +1,11 @@
+{
+  "text": "{\"items\":[{\"title\":\"ideal -eve's room-\",\"studio\":\"NoID\",\"summary\":\"故事发生在西历20XX年，那时人形机器人已广泛融入社会，但人类尚未从劳动束缚中解放出来。主角因工作被机器人取代而自暴自弃，在垃圾山遇见了损坏的家事机器人伊芙。为了赚取她的修理费用，主角开始把一台普通的家事机器人改造成一名配信者。\",\"appeal\":\"主角与损坏的家事机器人相遇后，与她共同生活并一起成长，同时作品带有恋爱喜剧与甜蜜互动要素。\",\"novelty\":\"核心设定是“把家事机器人改造成配信者”，背景为SF式近未来，呈现废败与背德氛围。\",\"releaseDate\":\"2026-09-26\",\"eventType\":\"announcement\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"ロボット/アンドロイド\",\"メイド\",\"SF\",\"退廃/背徳/インモラル\",\"ラブコメ\",\"ラブラブ/あまあま\",\"ツルペタ\",\"リョナ\"],\"gameType\":\"\"}]}",
+  "usage": {
+    "inputTokens": 699,
+    "outputTokens": 607,
+    "cacheReadTokens": 7296,
+    "cacheWriteTokens": 0,
+    "totalTokens": 8602
+  },
+  "completed": true
+}

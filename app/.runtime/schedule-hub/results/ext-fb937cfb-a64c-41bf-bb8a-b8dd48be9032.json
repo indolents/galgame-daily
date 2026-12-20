@@ -1,0 +1,10 @@
+{
+  "text": "{\"items\":[{\"title\":\"憑隷学園\",\"studio\":\"コラプト\",\"summary\":\"以学园为舞台的凭依解谜冒险：主角靠凭依不断扩张后宫，同时寻找学园里藏着的结界石。\",\"appeal\":\"凭依加后宫的解谜推进。\",\"novelty\":\"把凭依能力做成探索与收后宫的双重手段。\",\"releaseDate\":\"2026-11-15\",\"eventType\":\"release\",\"isSequel\":null,\"predecessorTitle\":null,\"tags\":[\"凭依\",\"学园\",\"解谜\",\"后宫\"],\"gameType\":\"ADV\"}]}",
+  "usage": {
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "totalTokens": 0
+  },
+  "completed": true,
+  "external": true
+}
