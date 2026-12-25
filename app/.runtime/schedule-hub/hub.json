@@ -21677,9 +21677,9 @@
         "recordId": "bug-284933",
         "source": "bugbug",
         "contentHash": "24d8e118b1bf15e22509cfe97441206e466fca25fa221defd019e13148658fd6",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641204,
+        "startedAt": 1798218383964,
         "accounted": true
       }
     },
@@ -21703,9 +21703,9 @@
         "recordId": "bug-284626",
         "source": "bugbug",
         "contentHash": "20691daf347699a48392638f049b7c42d4813d872d6422a61739d3570f4e6a6e",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641152,
+        "startedAt": 1798218383906,
         "accounted": true
       }
     },
@@ -21759,9 +21759,9 @@
         "recordId": "bug-284603",
         "source": "bugbug",
         "contentHash": "d578ce74d5bd1b50c5246fb7b63882633371cef1229500e72766012c160e4493",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641191,
+        "startedAt": 1798218383948,
         "accounted": true
       }
     },
@@ -21800,9 +21800,9 @@
         "recordId": "bug-284367",
         "source": "bugbug",
         "contentHash": "dc68418204e2a41d2477cef2bb8c2be226253f54c484ae0a716340e247b9cf1a",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641232,
+        "startedAt": 1798218384095,
         "accounted": true
       }
     },
@@ -21826,9 +21826,9 @@
         "recordId": "bug-284586",
         "source": "bugbug",
         "contentHash": "517fc236fbc807d674829a7c8ec7d6b4c0a3e19daf8b9cbef1f6be02707a4eda",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641285,
+        "startedAt": 1798218384139,
         "accounted": true
       }
     },
@@ -21867,9 +21867,9 @@
         "recordId": "bug-284609",
         "source": "bugbug",
         "contentHash": "be52c4cc982642e21d7a1fa554557b2841ba11baf97ca05c9b69f383a430f4af",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641178,
+        "startedAt": 1798218383937,
         "accounted": true
       }
     },
@@ -21943,9 +21943,9 @@
         "recordId": "bug-284413",
         "source": "bugbug",
         "contentHash": "c3c2a08674883bfc8955f9efed0385267caa138c62765c6cfed0890827cec7bb",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641217,
+        "startedAt": 1798218383974,
         "accounted": true
       }
     },
@@ -22009,9 +22009,9 @@
         "recordId": "bug-284389",
         "source": "bugbug",
         "contentHash": "be0d10ba1cefefddc538028cea3fbdb84e6c286a0892527d6c4d6244bbe442c6",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641165,
+        "startedAt": 1798218383922,
         "accounted": true
       }
     },
@@ -22066,9 +22066,9 @@
         "recordId": "bug-284438",
         "source": "bugbug",
         "contentHash": "783b7a7ff7d29865116d62fdd9a4bce70ed63af08e456186b46e0db2c9c1a4c4",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641244,
+        "startedAt": 1798218384107,
         "accounted": true
       }
     },
@@ -22092,9 +22092,9 @@
         "recordId": "bug-283919",
         "source": "bugbug",
         "contentHash": "dd10da45b20c291d5f0957ba9ef1823bf885e4a13d8f732e7fa6c00dcad91ecd",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641257,
+        "startedAt": 1798218384116,
         "accounted": true
       }
     },
@@ -22154,10 +22154,280 @@
         "recordId": "bug-279896",
         "source": "bugbug",
         "contentHash": "9395fe52124a3dffb5e28cc91e75c8fe1b5ab18fcbb8fa7e56316c604e7d8555",
-        "day": "2026-12-18",
+        "day": "2026-12-26",
         "reserve": 0,
-        "startedAt": 1797592641271,
+        "startedAt": 1798218384126,
         "accounted": true
+      }
+    },
+    "bug-287556": {
+      "id": "bug-287556",
+      "publishedAt": "2026-12-19T00:00:20+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/287556/",
+      "title": "【月間人気記事ランキング】独占スクープしたダーク系美少女ゲームの速報記事が2ヶ月連続1位の偉業達成!!【6年7ヶ月目：2026/10/24〜2026/11/23】",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "844f7c1ae7924b518df6974bc40873bdd7445e1cfb2497bceddd79928214791d",
+      "documentFile": "bug-287556-844f7c1ae7924b518df6974bc40873bdd7445e1cfb2497bceddd79928214791d.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-286472": {
+      "id": "bug-286472",
+      "publishedAt": "2026-12-14T16:00:34+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/286472/",
+      "title": "『花鐘カナデ＊グラム Chapter:5EX』を速報チェック!! NanaWindの大人気シリーズをもっと楽しめるイチャエロ満載のエクストラストーリー",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "6ac456818ad1e031d05207afab74dc58758537349507e818162962bbbc1d9570",
+      "documentFile": "bug-286472-6ac456818ad1e031d05207afab74dc58758537349507e818162962bbbc1d9570.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-285049": {
+      "id": "bug-285049",
+      "publishedAt": "2026-12-08T16:00:24+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/285049/",
+      "title": "『鬼チンＶＳ ～隣の家の幸せ妻～』（でぼの巣製作所）を速報チェック!! 鬼チ○ポを手に入れたクズ主人公が隣の美人若妻を欲望のままに寝取り鬼チン漬けに堕とす!!",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "68ac53ed1d9b9fabf6f744f53c2fdede478bd82cb2a570e5342b9f22e74bfc7f",
+      "documentFile": "bug-285049-68ac53ed1d9b9fabf6f744f53c2fdede478bd82cb2a570e5342b9f22e74bfc7f.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-285089": {
+      "id": "bug-285089",
+      "publishedAt": "2026-12-06T17:00:31+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/285089/",
+      "title": "『へっぽこチョロいぞ放課後のこっくりさん！』（milimili：AMUSE CRAFT EROTICA）速報チェック!! ポンコツ可愛いこっくりさんをエッチでお助け♥",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "f80963198677a5df1f3162b5d6341ea8fe95c0e0f0501b6ec1dcb43049c0b371",
+      "documentFile": "bug-285089-f80963198677a5df1f3162b5d6341ea8fe95c0e0f0501b6ec1dcb43049c0b371.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-288148": {
+      "id": "bug-288148",
+      "publishedAt": "2026-12-25T16:00:31+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/288148/",
+      "title": "Miel『悪役令嬢母娘に乗っ取られる貴族令息に転生したので、前世の知識と巨チンで悪だくみを潰して孕ませオナホにする話』は痛快下剋上ファンタジー!! 悪女母娘をハメ堕とせ♪",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "c40fc65ad455d5ff919fea58b49931be1e29229dc5cd00d29d983f1402ce0fe2",
+      "documentFile": "bug-288148-c40fc65ad455d5ff919fea58b49931be1e29229dc5cd00d29d983f1402ce0fe2.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-287414": {
+      "id": "bug-287414",
+      "publishedAt": "2026-12-23T16:00:10+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/287414/",
+      "title": "『小日向柚月も初夜したいっ！～うさみみ神さまと風待ち恋模様～』発売直前!! ユニゾンシフトの大人気作『小日向柚月と初夜したいっ！』のアペンド作品だぞ♪",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "fc078bf49b52dc783737ffc8a5e370ea2be477ebc457ba95fb53cde4a29e375d",
+      "documentFile": "bug-287414-fc078bf49b52dc783737ffc8a5e370ea2be477ebc457ba95fb53cde4a29e375d.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-287459": {
+      "id": "bug-287459",
+      "publishedAt": "2026-12-22T16:00:15+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/287459/",
+      "title": "『Nightmare×BlackSmith ～紅蓮のエクリプス～』（Guilty Nightmare Project）発売間近!! 新ヒロインは凄腕の美少女鍛冶師!!",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "3ec5e980535d1a2a7d5cb1db9fe107f2960a888f2c2cc6acd28a9106405a2520",
+      "documentFile": "bug-287459-3ec5e980535d1a2a7d5cb1db9fe107f2960a888f2c2cc6acd28a9106405a2520.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-286846": {
+      "id": "bug-286846",
+      "publishedAt": "2026-12-21T17:00:18+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/286846/",
+      "title": "『Summer Pockets Sunnyside Stories』ついに発売!! Keyの名作『サマポケ』のショートストーリーを集めた新作ビジュアルノベル",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "61dfed6ffebb31bc57fb6e15989d51017921ae3fda59df195be84a4c94bbda53",
+      "documentFile": "bug-286846-61dfed6ffebb31bc57fb6e15989d51017921ae3fda59df195be84a4c94bbda53.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-287712": {
+      "id": "bug-287712",
+      "publishedAt": "2026-12-20T21:00:46+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/287712/",
+      "title": "なんだかんだで目前に迫れば盛り上がる年末商戦!! リアルイベントと併せてお正月休みは美少女ゲームで満喫しよう♪ 12月の新作発売予定カレンダー最新情報",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "2559e72154930c87938eb5e3d77db4efb6dd458214bb5639dc31d7c0be6c94d8",
+      "documentFile": "bug-287712-2559e72154930c87938eb5e3d77db4efb6dd458214bb5639dc31d7c0be6c94d8.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-287493": {
+      "id": "bug-287493",
+      "publishedAt": "2026-12-20T17:00:25+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/287493/",
+      "title": "『ホめられて伸びるSR少女たち2』（MOONSTONE Cherry）発売直前!! スペシャルレアな美少女たちをホめて恋してＨして伸ばすイチャラブコメディ待望の続編♪",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "651c1e8a9c5336de7a54a2fd057a7d4a3b18db49656a1323f5e39b08b201b896",
+      "documentFile": "bug-287493-651c1e8a9c5336de7a54a2fd057a7d4a3b18db49656a1323f5e39b08b201b896.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-287461": {
+      "id": "bug-287461",
+      "publishedAt": "2026-12-19T21:00:21+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/287461/",
+      "title": "Guilty Dash『紫幻華は淫祀の夜に嗤う -倖せの村へようこそ-』発売間近!! “悪意”が存在しない村で行われる絶望と堕落の宴に刮目せよ!!",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "f9c1a0264a2703046e13928d5b370b8d9e6b3530a9aaa3f97d4ed2517ad41895",
+      "documentFile": "bug-287461-f9c1a0264a2703046e13928d5b370b8d9e6b3530a9aaa3f97d4ed2517ad41895.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-286172": {
+      "id": "bug-286172",
+      "publishedAt": "2026-12-17T16:00:10+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/286172/",
+      "title": "『異世界・巨乳ナースの性処理病棟！』（Calcite）発売迫る!! エルフやサキュバスの異世界ナースたちに溜まった魔力をヌキヌキされちゃう激シコ看護ファンタジー♥",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "e5cb7a694b68be5bdcd5099418cf5a26b8e35a1a30573d8c03f2b7fb993545de",
+      "documentFile": "bug-286172-e5cb7a694b68be5bdcd5099418cf5a26b8e35a1a30573d8c03f2b7fb993545de.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-286921": {
+      "id": "bug-286921",
+      "publishedAt": "2026-12-16T16:00:56+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/286921/",
+      "title": "あかいろPocketデビュー作『巨乳母娘でNTR～ホームステイで寝取りたい～』発売直前!! 悩みを抱える美人母娘の恋愛相談に乗って寝取っちゃおう♥",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "974a69c901a7c7b24860a5e62d029749cc5005979ab8e8025a1ec7a3dd63d112",
+      "documentFile": "bug-286921-974a69c901a7c7b24860a5e62d029749cc5005979ab8e8025a1ec7a3dd63d112.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-285687": {
+      "id": "bug-285687",
+      "publishedAt": "2026-12-13T21:00:17+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/285687/",
+      "title": "『きつ×みこ ～お狐さまと巫女お姉さんと過ごす、ちょっと不思議でとっても甘い夏休み～』（ANIM）もうすぐ発売!! 封印を解かれた狐耳神様と美人巫女にヌかれまくり♡",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "4e96ce83feb6928039aedb5a8551df2dbe6bfdcf357bfe1ec6d77360ada421ee",
+      "documentFile": "bug-285687-4e96ce83feb6928039aedb5a8551df2dbe6bfdcf357bfe1ec6d77360ada421ee.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-285246": {
+      "id": "bug-285246",
+      "publishedAt": "2026-12-13T17:00:35+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/285246/",
+      "title": "『遺作リメイク』いよいよ発売!! 不気味なおやぢに旧校舎へ監禁され一人ずつ餌食になるelfの鬼畜サスペンスAVG超名作がFG REMAKEの手で令和に再臨",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "79be2d9d3a5766ede19deec3881a8f480cbb2273eb66c4bfdf46906c600460f9",
+      "documentFile": "bug-285246-79be2d9d3a5766ede19deec3881a8f480cbb2273eb66c4bfdf46906c600460f9.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-285643": {
+      "id": "bug-285643",
+      "publishedAt": "2026-12-12T16:00:16+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/285643/",
+      "title": "『ユメウツツ補習授業 ～Ｈなコトも勉強しないとダメですか？～』（TinkerBell）もうすぐ発売!! JK二人が性の補習授業でエロい知識を実践的に叩き込まれる♥",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "18adbe628b3cf8f037ea51779397bb4cf2ae70466f071ef68dd0ee3216e5bd26",
+      "documentFile": "bug-285643-18adbe628b3cf8f037ea51779397bb4cf2ae70466f071ef68dd0ee3216e5bd26.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-284980": {
+      "id": "bug-284980",
+      "publishedAt": "2026-12-09T16:00:44+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/284980/",
+      "title": "『鉄廻城砦の灰花』が発売間近!! VISUAL ARTS Scripts待望の第2弾!! 火災により廃墟と化した巨大違法建築物群で謎の少女と共に宝物を探し出そう",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "60360614b9272d41048161a870b438091cd20304135f3c046fff44f32a86dd74",
+      "documentFile": "bug-284980-60360614b9272d41048161a870b438091cd20304135f3c046fff44f32a86dd74.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
+      }
+    },
+    "bug-284880": {
+      "id": "bug-284880",
+      "publishedAt": "2026-12-07T16:00:28+0900",
+      "source": "bugbug",
+      "url": "https://www.bugbug.news/b_game/284880/",
+      "title": "『同僚の秘密がヤバい』（アパタイト）発売直前!! 全身に調教済みの証を刻まれていた同僚と恋人になってゆく“大人の嗜好”を詰め込んだ一作!!",
+      "firstSeenAt": 1798218304860,
+      "analysisStatus": "pending",
+      "contentHash": "d67b9648020a8c02e23ef5ff278c06443f896b4938adc39bc3c640682ed2aa02",
+      "documentFile": "bug-284880-d67b9648020a8c02e23ef5ff278c06443f896b4938adc39bc3c640682ed2aa02.json",
+      "scanWindow": {
+        "from": "2026-12-03",
+        "to": "2026-12-26"
       }
     }
   },
@@ -22889,67 +23159,24 @@
     "2026-12-12": 0,
     "2026-12-14": 0,
     "2026-12-16": 0,
-    "2026-12-18": 0
+    "2026-12-18": 0,
+    "2026-12-26": 0
   },
   "autoDays": {
     "dlsite": "2026-11-11",
     "bugbug": "2026-11-11"
   },
   "lastDlsiteScan": 1796378764985,
-  "bugCheckpoint": 1796378747716,
+  "bugCheckpoint": 1798218366812,
   "warnings": [
-    "日榜：来源连接失败（ECONNRESET）：www.dlsite.com",
-    "周榜：来源连接失败（ECONNRESET）：www.dlsite.com",
-    "月榜：来源连接失败（ECONNRESET）：www.dlsite.com",
-    "年榜：来源连接失败（ECONNRESET）：www.dlsite.com",
-    "累计榜：来源连接失败（ECONNRESET）：www.dlsite.com",
-    "ext-06e6f768-9286-4793-a01d-cb34bd058d71.json：DSH 作品版本字段无效",
-    "ext-0d02319e-e357-45a4-9c9c-2244cef98aa6.json：DSH 作品版本字段无效",
-    "ext-419aba4d-d78c-48ca-a3e1-4bfe5d42d143.json：DSH 作品版本字段无效",
-    "ext-701bf61d-702c-4387-86f7-ece6a216115b.json：DSH 作品版本字段无效",
-    "ext-a5dce787-b50d-4f8a-b5d6-33d10d454d39.json：DSH 作品版本字段无效",
-    "ext-bb5669c9-143f-4dfe-bd28-42c723a35be0.json：DSH 作品版本字段无效",
-    "ext-c120ba7a-e585-4fd1-a9db-f7ba9ab7a764.json：DSH 作品版本字段无效",
-    "ext-c5d9fb3f-727b-44eb-b46b-7cb9abde96ee.json：DSH 作品版本字段无效",
-    "ext-e886d664-2378-400d-9dfc-13b9316b6e01.json：DSH 作品版本字段无效",
-    "ext-ea1d2d44-f6c6-4591-8290-9375d04a88fd.json：DSH 作品版本字段无效",
-    "ext-f3a3556a-bc60-4694-bad7-22af3e9ab77d.json：DSH 作品版本字段无效",
-    "ext-06e6f768-9286-4793-a01d-cb34bd058d71.json：DSH 作品版本字段无效",
-    "ext-0d02319e-e357-45a4-9c9c-2244cef98aa6.json：DSH 作品版本字段无效",
-    "ext-419aba4d-d78c-48ca-a3e1-4bfe5d42d143.json：DSH 作品版本字段无效",
-    "ext-701bf61d-702c-4387-86f7-ece6a216115b.json：DSH 作品版本字段无效",
-    "ext-a5dce787-b50d-4f8a-b5d6-33d10d454d39.json：DSH 作品版本字段无效",
-    "ext-bb5669c9-143f-4dfe-bd28-42c723a35be0.json：DSH 作品版本字段无效",
-    "ext-c120ba7a-e585-4fd1-a9db-f7ba9ab7a764.json：DSH 作品版本字段无效",
-    "ext-c5d9fb3f-727b-44eb-b46b-7cb9abde96ee.json：DSH 作品版本字段无效",
-    "ext-e886d664-2378-400d-9dfc-13b9316b6e01.json：DSH 作品版本字段无效",
-    "ext-ea1d2d44-f6c6-4591-8290-9375d04a88fd.json：DSH 作品版本字段无效",
-    "ext-f3a3556a-bc60-4694-bad7-22af3e9ab77d.json：DSH 作品版本字段无效",
-    "ext-06e6f768-9286-4793-a01d-cb34bd058d71.json：DSH 作品版本字段无效",
-    "ext-0d02319e-e357-45a4-9c9c-2244cef98aa6.json：DSH 作品版本字段无效",
-    "ext-419aba4d-d78c-48ca-a3e1-4bfe5d42d143.json：DSH 作品版本字段无效",
-    "ext-701bf61d-702c-4387-86f7-ece6a216115b.json：DSH 作品版本字段无效",
-    "ext-a5dce787-b50d-4f8a-b5d6-33d10d454d39.json：DSH 作品版本字段无效",
-    "ext-bb5669c9-143f-4dfe-bd28-42c723a35be0.json：DSH 作品版本字段无效",
-    "ext-c120ba7a-e585-4fd1-a9db-f7ba9ab7a764.json：DSH 作品版本字段无效",
-    "ext-c5d9fb3f-727b-44eb-b46b-7cb9abde96ee.json：DSH 作品版本字段无效",
-    "ext-e886d664-2378-400d-9dfc-13b9316b6e01.json：DSH 作品版本字段无效",
-    "ext-ea1d2d44-f6c6-4591-8290-9375d04a88fd.json：DSH 作品版本字段无效",
-    "ext-f3a3556a-bc60-4694-bad7-22af3e9ab77d.json：DSH 作品版本字段无效",
-    "ext-06e6f768-9286-4793-a01d-cb34bd058d71.json：DSH 作品版本字段无效",
-    "ext-0d02319e-e357-45a4-9c9c-2244cef98aa6.json：DSH 作品版本字段无效",
-    "ext-419aba4d-d78c-48ca-a3e1-4bfe5d42d143.json：DSH 作品版本字段无效",
-    "ext-701bf61d-702c-4387-86f7-ece6a216115b.json：DSH 作品版本字段无效",
-    "ext-a5dce787-b50d-4f8a-b5d6-33d10d454d39.json：DSH 作品版本字段无效",
-    "ext-bb5669c9-143f-4dfe-bd28-42c723a35be0.json：DSH 作品版本字段无效",
-    "ext-c120ba7a-e585-4fd1-a9db-f7ba9ab7a764.json：DSH 作品版本字段无效",
-    "ext-c5d9fb3f-727b-44eb-b46b-7cb9abde96ee.json：DSH 作品版本字段无效",
-    "ext-e886d664-2378-400d-9dfc-13b9316b6e01.json：DSH 作品版本字段无效",
-    "ext-ea1d2d44-f6c6-4591-8290-9375d04a88fd.json：DSH 作品版本字段无效",
-    "ext-f3a3556a-bc60-4694-bad7-22af3e9ab77d.json：DSH 作品版本字段无效"
+    "日榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证",
+    "周榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证",
+    "月榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证",
+    "年榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证",
+    "累计榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证"
   ],
   "call": null,
-  "lastError": "部分榜单读取失败；已取得商品和去重记录已保存。日榜：来源连接失败（ECONNRESET）：www.dlsite.com；周榜：来源连接失败（ECONNRESET）：www.dlsite.com；月榜：来源连接失败（ECONNRESET）：www.dlsite.com；年榜：来源连接失败（ECONNRESET）：www.dlsite.com；累计榜：来源连接失败（ECONNRESET）：www.dlsite.com",
+  "lastError": "部分榜单读取失败；已取得商品和去重记录已保存。日榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证；周榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证；月榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证；年榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证；累计榜：DLsite 未返回正常排行榜，可能需要在来源窗口完成网站验证",
   "newsBatches": {
     "daily-2ec1ffb3-0b69-4ce0-80ed-ad883c8c95f2": {
       "id": "daily-2ec1ffb3-0b69-4ce0-80ed-ad883c8c95f2",
@@ -23400,6 +23627,105 @@
           "contentHash": "9395fe52124a3dffb5e28cc91e75c8fe1b5ab18fcbb8fa7e56316c604e7d8555",
           "done": true,
           "items": []
+        }
+      ]
+    },
+    "daily-af8c77ac-ebca-4da7-8162-5f3362cbf5eb": {
+      "id": "daily-af8c77ac-ebca-4da7-8162-5f3362cbf5eb",
+      "startedAt": 1798218304860,
+      "backfill": false,
+      "status": "pending",
+      "scanFinished": true,
+      "articles": [
+        {
+          "id": "bug-287556",
+          "contentHash": "844f7c1ae7924b518df6974bc40873bdd7445e1cfb2497bceddd79928214791d",
+          "done": false
+        },
+        {
+          "id": "bug-286472",
+          "contentHash": "6ac456818ad1e031d05207afab74dc58758537349507e818162962bbbc1d9570",
+          "done": false
+        },
+        {
+          "id": "bug-285049",
+          "contentHash": "68ac53ed1d9b9fabf6f744f53c2fdede478bd82cb2a570e5342b9f22e74bfc7f",
+          "done": false
+        },
+        {
+          "id": "bug-285089",
+          "contentHash": "f80963198677a5df1f3162b5d6341ea8fe95c0e0f0501b6ec1dcb43049c0b371",
+          "done": false
+        },
+        {
+          "id": "bug-288148",
+          "contentHash": "c40fc65ad455d5ff919fea58b49931be1e29229dc5cd00d29d983f1402ce0fe2",
+          "done": false
+        },
+        {
+          "id": "bug-287414",
+          "contentHash": "fc078bf49b52dc783737ffc8a5e370ea2be477ebc457ba95fb53cde4a29e375d",
+          "done": false
+        },
+        {
+          "id": "bug-287459",
+          "contentHash": "3ec5e980535d1a2a7d5cb1db9fe107f2960a888f2c2cc6acd28a9106405a2520",
+          "done": false
+        },
+        {
+          "id": "bug-286846",
+          "contentHash": "61dfed6ffebb31bc57fb6e15989d51017921ae3fda59df195be84a4c94bbda53",
+          "done": false
+        },
+        {
+          "id": "bug-287712",
+          "contentHash": "2559e72154930c87938eb5e3d77db4efb6dd458214bb5639dc31d7c0be6c94d8",
+          "done": false
+        },
+        {
+          "id": "bug-287493",
+          "contentHash": "651c1e8a9c5336de7a54a2fd057a7d4a3b18db49656a1323f5e39b08b201b896",
+          "done": false
+        },
+        {
+          "id": "bug-287461",
+          "contentHash": "f9c1a0264a2703046e13928d5b370b8d9e6b3530a9aaa3f97d4ed2517ad41895",
+          "done": false
+        },
+        {
+          "id": "bug-286172",
+          "contentHash": "e5cb7a694b68be5bdcd5099418cf5a26b8e35a1a30573d8c03f2b7fb993545de",
+          "done": false
+        },
+        {
+          "id": "bug-286921",
+          "contentHash": "974a69c901a7c7b24860a5e62d029749cc5005979ab8e8025a1ec7a3dd63d112",
+          "done": false
+        },
+        {
+          "id": "bug-285687",
+          "contentHash": "4e96ce83feb6928039aedb5a8551df2dbe6bfdcf357bfe1ec6d77360ada421ee",
+          "done": false
+        },
+        {
+          "id": "bug-285246",
+          "contentHash": "79be2d9d3a5766ede19deec3881a8f480cbb2273eb66c4bfdf46906c600460f9",
+          "done": false
+        },
+        {
+          "id": "bug-285643",
+          "contentHash": "18adbe628b3cf8f037ea51779397bb4cf2ae70466f071ef68dd0ee3216e5bd26",
+          "done": false
+        },
+        {
+          "id": "bug-284980",
+          "contentHash": "60360614b9272d41048161a870b438091cd20304135f3c046fff44f32a86dd74",
+          "done": false
+        },
+        {
+          "id": "bug-284880",
+          "contentHash": "d67b9648020a8c02e23ef5ff278c06443f896b4938adc39bc3c640682ed2aa02",
+          "done": false
         }
       ]
     }

@@ -1,0 +1,1756 @@
+{
+ "search": {
+  "失われた未来を求めて": [
+   {
+    "id": "v4880",
+    "title": "Ushinawareta Mirai o Motomete",
+    "alttitle": "失われた未来を求めて"
+   }
+  ],
+  "变态监狱": [
+   {
+    "id": "v31055",
+    "title": "Hentai Prison",
+    "alttitle": "ヘンタイ・プリズン"
+   }
+  ],
+  "车轮之国": [
+   {
+    "id": "v57",
+    "title": "Sharin no Kuni, Himawari no Shoujo",
+    "alttitle": "車輪の国、向日葵の少女"
+   },
+   {
+    "id": "v84",
+    "title": "Sharin no Kuni, Yuukyuu no Shounenshoujo",
+    "alttitle": "車輪の国、悠久の少年少女"
+   },
+   {
+    "id": "v20273",
+    "title": "G-Senjou no Maou - Dai Bangaihen \"Sharin no Kuni no Maou\"",
+    "alttitle": "G線上の魔王 大番外編『車輪の国の魔王』"
+   }
+  ],
+  "春滚滚": [
+   {
+    "id": "v9198",
+    "title": "Harumade, Kururu.",
+    "alttitle": "はるまで、くるる。"
+   }
+  ],
+  "鲨鱼共度七日": [],
+  "八命阵": [
+   {
+    "id": "v12455",
+    "title": "Soushuu Senshinkan Gakuen: Hachimyoujin",
+    "alttitle": "相州戦神館學園 八命陣"
+   }
+  ],
+  "灰色": [
+   {
+    "id": "v1655",
+    "title": "Haiiro no Sora ni Ochita Tsubasa",
+    "alttitle": "灰色の空に堕ちた翼"
+   },
+   {
+    "id": "v5154",
+    "title": "Grisaia no Kajitsu -LE FRUIT DE LA GRISAIA-",
+    "alttitle": "グリザイアの果実 -LE FRUIT DE LA GRISAIA-"
+   },
+   {
+    "id": "v7723",
+    "title": "Grisaia no Meikyuu -LE LABYRINTHE DE LA GRISAIA-",
+    "alttitle": "グリザイアの迷宮 -LE LABYRINTHE DE LA GRISAIA-"
+   },
+   {
+    "id": "v7724",
+    "title": "Grisaia no Rakuen -LE EDEN DE LA GRISAIA-",
+    "alttitle": "グリザイアの楽園 -LE EDEN DE LA GRISAIA-"
+   },
+   {
+    "id": "v9942",
+    "title": "Haiiro no Doukutsu",
+    "alttitle": "灰色の洞窟"
+   },
+   {
+    "id": "v18830",
+    "title": "Grisaia no Yuukan",
+    "alttitle": "グリザイアの有閑"
+   },
+   {
+    "id": "v18831",
+    "title": "Grisaia no Zankou",
+    "alttitle": "グリザイアの残光"
+   },
+   {
+    "id": "v19072",
+    "title": "Grisaia no Senritsu",
+    "alttitle": "グリザイアの旋律"
+   },
+   {
+    "id": "v20194",
+    "title": "Grisaia: Phantom Trigger Vol. 1",
+    "alttitle": "グリザイア ファントムトリガー Vol. 1"
+   },
+   {
+    "id": "v22790",
+    "title": "Grisaia: Phantom Trigger Vol. 2",
+    "alttitle": "グリザイア ファントムトリガー Vol. 2"
+   },
+   {
+    "id": "v22791",
+    "title": "Grisaia: Phantom Trigger Vol. 3",
+    "alttitle": "グリザイア ファントムトリガー Vol. 3"
+   },
+   {
+    "id": "v22792",
+    "title": "Grisaia: Phantom Trigger Vol. 4",
+    "alttitle": "グリザイア ファントムトリガー Vol. 4"
+   }
+  ],
+  "Fate/stay night": [
+   {
+    "id": "v11",
+    "title": "Fate/stay night",
+    "alttitle": ""
+   },
+   {
+    "id": "v50",
+    "title": "Fate/hollow ataraxia",
+    "alttitle": ""
+   }
+  ],
+  "景之海": [
+   {
+    "id": "v20860",
+    "title": "Hikari no Umi no Apeiria",
+    "alttitle": "景の海のアペイリア"
+   },
+   {
+    "id": "v21857",
+    "title": "Hikari no Umi no Apeiria ~Casablanca no Kishi~",
+    "alttitle": "景の海のアペイリア ～カサブランカの騎士～"
+   }
+  ],
+  "G弦": [
+   {
+    "id": "v211",
+    "title": "G-senjou no Maou",
+    "alttitle": "G線上の魔王"
+   },
+   {
+    "id": "v20273",
+    "title": "G-Senjou no Maou - Dai Bangaihen \"Sharin no Kuni no Maou\"",
+    "alttitle": "G線上の魔王 大番外編『車輪の国の魔王』"
+   }
+  ],
+  "装甲恶鬼村正": [
+   {
+    "id": "v2016",
+    "title": "Soukou Akki Muramasa",
+    "alttitle": "装甲悪鬼村正"
+   },
+   {
+    "id": "v4707",
+    "title": "Soukou Akki Muramasa: Janen Hen",
+    "alttitle": "装甲悪鬼村正 邪念編"
+   }
+  ],
+  "マブラヴ": [
+   {
+    "id": "v92",
+    "title": "Muv-Luv Alternative",
+    "alttitle": "マブラヴ　オルタネイティヴ"
+   },
+   {
+    "id": "v93",
+    "title": "Muv-Luv",
+    "alttitle": "マブラヴ"
+   },
+   {
+    "id": "v94",
+    "title": "Kimi ga Nozomu Eien",
+    "alttitle": "君が望む永遠"
+   },
+   {
+    "id": "v404",
+    "title": "Muv-Luv Supplement",
+    "alttitle": "マブラヴ サプリメント"
+   },
+   {
+    "id": "v405",
+    "title": "Muv-Luv Altered Fable",
+    "alttitle": "マブラヴ ALTERED FABLE"
+   },
+   {
+    "id": "v4463",
+    "title": "Muv-Luv Unlimited: The Day After",
+    "alttitle": "マブラヴ アンリミテッド ザ・デイアフター"
+   },
+   {
+    "id": "v7052",
+    "title": "Muv-Luv Alternative - Total Eclipse",
+    "alttitle": "マブラヴ オルタネイティヴ トータル・イクリプス"
+   },
+   {
+    "id": "v26768",
+    "title": "Muv-Luv Integrate",
+    "alttitle": ""
+   },
+   {
+    "id": "v30412",
+    "title": "Muv-Luv Resonative",
+    "alttitle": "マブラヴ レゾネイティヴ"
+   },
+   {
+    "id": "v32753",
+    "title": "Muv-Luv Alternative Chronicles: Chicken Divers",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ チキン・ダイバーズ"
+   },
+   {
+    "id": "v32754",
+    "title": "Muv-Luv Alternative Chronicles: Rain Dancers",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ レイン・ダンサーズ"
+   },
+   {
+    "id": "v32785",
+    "title": "Muv-Luv Alternative Chronicles: Shokuzai",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ 贖罪"
+   }
+  ],
+  "战女神系列": [],
+  "最后的现在": [
+   {
+    "id": "v1278",
+    "title": "Saihate no Ima",
+    "alttitle": "最果てのイマ"
+   }
+  ],
+  "春开意遥遥": [
+   {
+    "id": "v9198",
+    "title": "Harumade, Kururu.",
+    "alttitle": "はるまで、くるる。"
+   }
+  ],
+  "SPSS": [],
+  "SPRB": [
+   {
+    "id": "v20424",
+    "title": "Summer Pockets",
+    "alttitle": ""
+   }
+  ],
+  "aqua chime": [
+   {
+    "id": "v71106",
+    "title": "Aqua Chime",
+    "alttitle": "アクアチャイム -Aqua Chime-"
+   }
+  ],
+  "魔法×绮舍-Witches spiritual home-": [
+   {
+    "id": "v21455",
+    "title": "Maho x Roba -Witches Spiritual Home-",
+    "alttitle": "まほ×ろば -Witches spiritual home-"
+   }
+  ],
+  "我梦见了她": [
+   {
+    "id": "v28915",
+    "title": "Dreamin' Her -Boku wa, Kanojo no Yume o Miru.-",
+    "alttitle": "Dreamin' Her -僕は、彼女の夢を見る。-"
+   }
+  ],
+  "ランジェリーズ": [
+   {
+    "id": "v985",
+    "title": "Lingeries",
+    "alttitle": "ランジェリーズ"
+   },
+   {
+    "id": "v50148",
+    "title": "LingerieS",
+    "alttitle": "ランジェリーズ"
+   },
+   {
+    "id": "v69025",
+    "title": "LingerieS 2",
+    "alttitle": "ランジェリーズ２"
+   }
+  ],
+  "爱之吻": [
+   {
+    "id": "v26180",
+    "title": "Ai Kiss",
+    "alttitle": "アイキス"
+   }
+  ],
+  "ひなたのつき": [
+   {
+    "id": "v12798",
+    "title": "Hinata no Tsuki",
+    "alttitle": "ひなたのつき"
+   }
+  ],
+  "殻ノ少女": [
+   {
+    "id": "v515",
+    "title": "Cartagra ~Tsuki Kurui no Yamai~",
+    "alttitle": "カルタグラ～ツキ狂イノ病～"
+   },
+   {
+    "id": "v564",
+    "title": "PP -Pianissimo- Ayatsuri Ningyou no Rinbu",
+    "alttitle": "PP -ピアニッシモ- 操リ人形ノ輪舞"
+   },
+   {
+    "id": "v810",
+    "title": "Kara no Shoujo",
+    "alttitle": "殻ノ少女"
+   },
+   {
+    "id": "v5922",
+    "title": "Kara no Shoujo - The Second Episode",
+    "alttitle": "虚ノ少女"
+   },
+   {
+    "id": "v17012",
+    "title": "Kara no Shoujo - The Last Episode",
+    "alttitle": "天ノ少女"
+   }
+  ],
+  "セヴンデイズ 見知らぬJKと密室生活": [
+   {
+    "id": "v54791",
+    "title": "Seaven Days: Mishiranu JK to Misshitsu Seikatsu",
+    "alttitle": "セヴンデイズ 見知らぬJKと密室生活"
+   }
+  ],
+  "美少女万華鏡 -神が造りたもうた少女たち-": [
+   {
+    "id": "v14365",
+    "title": "Bishoujo Mangekyou -Kami ga Tsukuritamouta Shoujo-tachi-",
+    "alttitle": "美少女万華鏡 -神が造りたもうた少女たち-"
+   }
+  ],
+  "ATRI -My Dear Moments-": [
+   {
+    "id": "v27448",
+    "title": "ATRI -My Dear Moments-",
+    "alttitle": ""
+   }
+  ],
+  "終のステラ": [
+   {
+    "id": "v29443",
+    "title": "Tsui no Stella",
+    "alttitle": "終のステラ"
+   },
+   {
+    "id": "v50789",
+    "title": "Tsui no Stella Gojitsudan: Kasukana Kibou no Nikki",
+    "alttitle": "終のステラ後日談：微かな希望の日記"
+   }
+  ],
+  "ルーシー・ザ・エターナル・ソング": [],
+  "露西，她所期望的一切": [
+   {
+    "id": "v16743",
+    "title": "Lucy - Geunyeoga Baradeon Geot -",
+    "alttitle": "루시 - 그녀가 바라던 것 -"
+   }
+  ],
+  "planetarian ～ちいさなほしのゆめ～": [
+   {
+    "id": "v34",
+    "title": "planetarian ~Chiisana Hoshi no Yume~",
+    "alttitle": "planetarian ～ちいさなほしのゆめ～"
+   },
+   {
+    "id": "v27747",
+    "title": "planetarian ~Snow Globe~",
+    "alttitle": "planetarian～雪圏球～"
+   }
+  ],
+  "eden*": [
+   {
+    "id": "v1286",
+    "title": "eden* They were only two, on the planet.",
+    "alttitle": ""
+   },
+   {
+    "id": "v36762",
+    "title": "Marionette Eden",
+    "alttitle": "マリオネットエデン"
+   }
+  ],
+  "ef - a fairy tale of the two.": [
+   {
+    "id": "v88",
+    "title": "ef - a fairy tale of the two.",
+    "alttitle": ""
+   },
+   {
+    "id": "v4189",
+    "title": "Tenshi no Nichiyoubi “ef - a fairy tale of the two.” Pleasurable Box.",
+    "alttitle": "天使の日曜日 “ef - a fairy tale of the two.” Pleasurable Box."
+   },
+   {
+    "id": "v33911",
+    "title": "Seikishi Ricca no Monogatari: Hakuyoku to In'yoku no Shimai",
+    "alttitle": "聖騎士リッカの物語 白翼と淫翼の姉妹"
+   }
+  ],
+  "すぴぱら - Alice the magical conductor.": [],
+  "sppl": [
+   {
+    "id": "v6700",
+    "title": "Supipara",
+    "alttitle": "すぴぱら"
+   }
+  ],
+  "まいてつ": [
+   {
+    "id": "v12392",
+    "title": "Monobeno -Happy End-",
+    "alttitle": "ものべの -happy end-"
+   },
+   {
+    "id": "v18131",
+    "title": "Maitetsu",
+    "alttitle": "まいてつ"
+   },
+   {
+    "id": "v25635",
+    "title": "Maitetsu - Last Run!!",
+    "alttitle": "まいてつ Last Run!!"
+   }
+  ],
+  "はるのあしおと": [
+   {
+    "id": "v179",
+    "title": "Haru no Ashioto",
+    "alttitle": "はるのあしおと"
+   },
+   {
+    "id": "v591",
+    "title": "Sakura no Sakukoro -Haru no Ashioto Pleasurable Box-",
+    "alttitle": "さくらのさくころ - はるのあしおと Pleasurable Box -"
+   }
+  ],
+  "魔法使いの夜": [
+   {
+    "id": "v777",
+    "title": "Mahoutsukai no Yoru",
+    "alttitle": "魔法使いの夜"
+   }
+  ],
+  "種付けおじさん": [
+   {
+    "id": "v26551",
+    "title": "Tanezuke Ojisan Isekai e ~Haramase-shi Tanemaki Gonzou, Elf no Sato e Nagaretsuku Hen~",
+    "alttitle": "種付けおじさん異世界へ　～孕ませ士種蒔権蔵、エルフの里へ流れ着く編～"
+   },
+   {
+    "id": "v28736",
+    "title": "Papakatsu Aya-chan to Tanetsuke Oji-san",
+    "alttitle": "パパ活あやちゃんと種付けおじさん"
+   },
+   {
+    "id": "v36429",
+    "title": "Saimin Massage Tanetsuke Oji-san ~Nani mo Shirazu ni Haramasareru Seiso Hitozuma~",
+    "alttitle": "催眠マッサージ種付けおじさん ～何も知らずに孕まされる清楚人妻～"
+   }
+  ],
+  "朧村正": [],
+  "胧村正": [],
+  "十三機兵防衛圏": [],
+  "十三机兵防卫圈": [],
+  "ユニコーンオーバーロード": [],
+  "圣兽之王": [],
+  "マブラヴ オルタネイティヴ": [
+   {
+    "id": "v92",
+    "title": "Muv-Luv Alternative",
+    "alttitle": "マブラヴ　オルタネイティヴ"
+   },
+   {
+    "id": "v93",
+    "title": "Muv-Luv",
+    "alttitle": "マブラヴ"
+   },
+   {
+    "id": "v4463",
+    "title": "Muv-Luv Unlimited: The Day After",
+    "alttitle": "マブラヴ アンリミテッド ザ・デイアフター"
+   },
+   {
+    "id": "v7052",
+    "title": "Muv-Luv Alternative - Total Eclipse",
+    "alttitle": "マブラヴ オルタネイティヴ トータル・イクリプス"
+   },
+   {
+    "id": "v32753",
+    "title": "Muv-Luv Alternative Chronicles: Chicken Divers",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ チキン・ダイバーズ"
+   },
+   {
+    "id": "v32754",
+    "title": "Muv-Luv Alternative Chronicles: Rain Dancers",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ レイン・ダンサーズ"
+   },
+   {
+    "id": "v32785",
+    "title": "Muv-Luv Alternative Chronicles: Shokuzai",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ 贖罪"
+   },
+   {
+    "id": "v32787",
+    "title": "Muv-Luv Alternative Chronicles: Keishou",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ 継承"
+   },
+   {
+    "id": "v32788",
+    "title": "Muv-Luv Alternative Chronicles: Shoukei",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ 憧憬"
+   },
+   {
+    "id": "v32789",
+    "title": "Muv-Luv Alternative Chronicles: Saitan",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ 再誕"
+   },
+   {
+    "id": "v32791",
+    "title": "Muv-Luv Alternative Chronicles ~War Ensemble~",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ  WAR ENSEMBLE"
+   },
+   {
+    "id": "v32793",
+    "title": "Muv-Luv Alternative Chronicles: Last Divers",
+    "alttitle": "マブラヴ オルタネイティヴ クロニクルズ ～ラスト・ダイバーズ～"
+   }
+  ],
+  "淑女同萌": [
+   {
+    "id": "v13631",
+    "title": "Hello Lady!",
+    "alttitle": "ハロー・レディ！"
+   },
+   {
+    "id": "v15892",
+    "title": "Hello Lady! -New Division-",
+    "alttitle": "ハロー・レディ！ -New Division-"
+   }
+  ],
+  "少女世界的生存之道": [
+   {
+    "id": "v48125",
+    "title": "Otome Sekai no Arukikata",
+    "alttitle": "オトメ世界の歩き方"
+   }
+  ],
+  "永不落幕的前奏诗": [
+   {
+    "id": "v15637",
+    "title": "Soreyori no Prologue",
+    "alttitle": "ソレヨリノ前奏詩"
+   }
+  ],
+  "CLANNAD": [
+   {
+    "id": "v4",
+    "title": "CLANNAD",
+    "alttitle": ""
+   },
+   {
+    "id": "v33",
+    "title": "Kanon",
+    "alttitle": ""
+   },
+   {
+    "id": "v36",
+    "title": "AIR",
+    "alttitle": ""
+   },
+   {
+    "id": "v4060",
+    "title": "CLANNAD - Hikari Mimamoru Sakamichi de",
+    "alttitle": "CLANNAD -クラナド- 光見守る坂道で"
+   },
+   {
+    "id": "v5698",
+    "title": "CLANNAD: Lost \"Winter\"",
+    "alttitle": ""
+   },
+   {
+    "id": "v7983",
+    "title": "Clannad -The Past Path-",
+    "alttitle": ""
+   },
+   {
+    "id": "v29951",
+    "title": "CLANNAD Another Story ~Xiwang de Yuzhou~",
+    "alttitle": "CLANNAD Another Story ～希望的宇宙～"
+   },
+   {
+    "id": "v54298",
+    "title": "CLANNAD -Happy Birthday-",
+    "alttitle": ""
+   },
+   {
+    "id": "v64642",
+    "title": "QUIZ de CLANNAD",
+    "alttitle": ""
+   }
+  ],
+  "リトルバスターズ！": [
+   {
+    "id": "v5",
+    "title": "Little Busters!",
+    "alttitle": "リトルバスターズ！"
+   },
+   {
+    "id": "v11567",
+    "title": "Little Busters! SS",
+    "alttitle": "リトルバスターズ！ＳＳ"
+   }
+  ],
+  "ひぐらしのなく頃に": [
+   {
+    "id": "v24",
+    "title": "Umineko no Naku Koro ni",
+    "alttitle": "うみねこのなく頃に"
+   },
+   {
+    "id": "v67",
+    "title": "Higurashi no Naku Koro ni",
+    "alttitle": "ひぐらしのなく頃に"
+   },
+   {
+    "id": "v68",
+    "title": "Higurashi no Naku Koro ni Kai",
+    "alttitle": "ひぐらしのなく頃に解"
+   },
+   {
+    "id": "v69",
+    "title": "Higurashi no Naku Koro ni Rei",
+    "alttitle": "ひぐらしのなく頃に礼"
+   },
+   {
+    "id": "v2153",
+    "title": "Umineko no Naku Koro ni Chiru",
+    "alttitle": "うみねこのなく頃に散"
+   },
+   {
+    "id": "v3895",
+    "title": "Higurashi no Naku Koro ni ~Ikiutsushi Hen~",
+    "alttitle": "ひぐらしのなく頃に～逝映し編～"
+   },
+   {
+    "id": "v5691",
+    "title": "Umineko no Naku Koro ni Tsubasa",
+    "alttitle": "うみねこのなく頃に翼"
+   },
+   {
+    "id": "v9047",
+    "title": "Umineko no Naku Koro ni Hane",
+    "alttitle": "うみねこのなく頃に羽"
+   },
+   {
+    "id": "v15523",
+    "title": "Higurashi no Naku Koro ni Hou",
+    "alttitle": "ひぐらしのなく頃に奉"
+   },
+   {
+    "id": "v23407",
+    "title": "Umineko no Naku Koro ni Saku",
+    "alttitle": "うみねこのなく頃に咲"
+   },
+   {
+    "id": "v31157",
+    "title": "Higurashi no Naku Koro ni: Console Arcs",
+    "alttitle": "ひぐらしのなく頃に: Console Arcs"
+   },
+   {
+    "id": "v42278",
+    "title": "Higurashi no Naku Koro ni Mei",
+    "alttitle": "ひぐらしのなく頃に命"
+   }
+  ],
+  "D.C.～ダ・カーポ～": [
+   {
+    "id": "v264",
+    "title": "D.C. ~Da Capo~",
+    "alttitle": "D.C.～ダ・カーポ～"
+   },
+   {
+    "id": "v266",
+    "title": "D.C. II ~Da Capo II~",
+    "alttitle": "D.C.II ～ダ・カーポII～"
+   },
+   {
+    "id": "v272",
+    "title": "D.C. ~Da Capo~ Onsen Hen",
+    "alttitle": "D.C.~ダ・カーポ~温泉編"
+   },
+   {
+    "id": "v273",
+    "title": "D.C. ~Da Capo~ Seasons",
+    "alttitle": "D.C. ～ダ・カーポ～ シーズンズ"
+   },
+   {
+    "id": "v276",
+    "title": "D.C.P.K. ~Da CaPoker~",
+    "alttitle": "D.C.P.K.～ダ・カーポーカー～"
+   },
+   {
+    "id": "v320",
+    "title": "Archimedes no Wasuremono",
+    "alttitle": "アルキメデスのわすれもの"
+   },
+   {
+    "id": "v384",
+    "title": "D.C. II ~Da Capo II~ Spring Celebration",
+    "alttitle": "D.C.II Spring Celebration ～ダ・カーポII～ スプリング セレブレイション"
+   },
+   {
+    "id": "v1910",
+    "title": "D.C. II ~Da Capo II~ To You - Side Episodes",
+    "alttitle": "D.C.II To You ～ダ・カーポII～トゥーユー サイドエピソード"
+   },
+   {
+    "id": "v2932",
+    "title": "D.C. II ~Da Capo II~ Fall in Love",
+    "alttitle": "D.C.II Fall in Love ～ダ・カーポII～フォーリンラブ"
+   },
+   {
+    "id": "v3537",
+    "title": "Kotori Love Ex P",
+    "alttitle": "ことり Love Ex P"
+   },
+   {
+    "id": "v5409",
+    "title": "D.C. Dream X'mas ~Da Capo~ Dream Christmas",
+    "alttitle": "D.C.Dream X’mas～ダ・カーポ～ドリームクリスマス"
+   },
+   {
+    "id": "v6438",
+    "title": "D.C. III ~Da Capo III~",
+    "alttitle": "D.C.III ～ダ・カーポIII～"
+   }
+  ],
+  "月に寄りそう乙女の作法": [
+   {
+    "id": "v10680",
+    "title": "Tsuki ni Yorisou Otome no Sahou",
+    "alttitle": "月に寄りそう乙女の作法"
+   },
+   {
+    "id": "v12246",
+    "title": "Otome Riron to Sono Shuuhen -Ecole de Paris-",
+    "alttitle": "乙女理論とその周辺 -Ecole de Paris-"
+   },
+   {
+    "id": "v15293",
+    "title": "Tsuki ni Yorisou Otome no Sahou 2",
+    "alttitle": "月に寄りそう乙女の作法2"
+   },
+   {
+    "id": "v18130",
+    "title": "Otome Riron to Sono go no Shuuhen -Belle Epoque-",
+    "alttitle": "乙女理論とその後の周辺 -Belle Epoque-"
+   },
+   {
+    "id": "v20623",
+    "title": "Tsuki ni Yorisou Otome no Sahou 2.1 ExSxPAR!!",
+    "alttitle": "月に寄りそう乙女の作法2.1 E×S×PAR!!"
+   },
+   {
+    "id": "v21501",
+    "title": "Tsuki ni Yorisou Otome no Sahou 2.2 AxL+SA!!",
+    "alttitle": "月に寄りそう乙女の作法2.2 A×L+SA!!"
+   },
+   {
+    "id": "v69809",
+    "title": "Tsuki ni Yorisou Otome no Sahou 3",
+    "alttitle": "月に寄りそう乙女の作法3"
+   }
+  ],
+  "Clover Heart's": [
+   {
+    "id": "v176",
+    "title": "Clover Heart's",
+    "alttitle": ""
+   },
+   {
+    "id": "v1384",
+    "title": "Koi no Recipe, Oshiemasu",
+    "alttitle": "恋のレシピ、教えます"
+   }
+  ],
+  "Clover Day's": [
+   {
+    "id": "v13325",
+    "title": "Clover Day's",
+    "alttitle": ""
+   },
+   {
+    "id": "v38507",
+    "title": "Clover 5Days",
+    "alttitle": ""
+   },
+   {
+    "id": "v49362",
+    "title": "Clover Memory's",
+    "alttitle": ""
+   }
+  ],
+  "Clover Memory's": [
+   {
+    "id": "v49362",
+    "title": "Clover Memory's",
+    "alttitle": ""
+   }
+  ],
+  "9-nine-": [
+   {
+    "id": "v3112",
+    "title": "Kyokugen Dasshutsu - 9-Jikan 9-Nin 9 no Tobira",
+    "alttitle": "極限脱出 9時間9人9の扉"
+   },
+   {
+    "id": "v19829",
+    "title": "9-nine- Kokonotsu Kokonoka Kokonoiro",
+    "alttitle": "9-nine-ここのつここのかここのいろ"
+   },
+   {
+    "id": "v21668",
+    "title": "9-nine- Sorairo Sorauta Soranooto",
+    "alttitle": "9-nine-そらいろそらうたそらのおと"
+   },
+   {
+    "id": "v23740",
+    "title": "9-nine- Haruiro Harukoi Harunokaze",
+    "alttitle": "9-nine-はるいろはるこいはるのかぜ"
+   },
+   {
+    "id": "v26523",
+    "title": "9-nine- Yukiiro Yukihana Yukinoato",
+    "alttitle": "9-nine-ゆきいろゆきはなゆきのあと"
+   },
+   {
+    "id": "v29724",
+    "title": "9-nine- Shinshou",
+    "alttitle": "9-nine- 新章"
+   },
+   {
+    "id": "v52407",
+    "title": "as:9-nine- ARTEISIA",
+    "alttitle": ""
+   }
+  ],
+  "フタコイ": [
+   {
+    "id": "v4685",
+    "title": "Futakoi",
+    "alttitle": "双恋"
+   },
+   {
+    "id": "v4686",
+    "title": "Futakoi Alternative: Koi to Shoujo to Machinegun",
+    "alttitle": "フタコイオルタナティブ　恋と少女とマシンガン"
+   }
+  ],
+  "魔王のくせに生イキだっ！": [
+   {
+    "id": "v10325",
+    "title": "Maou no Kuse ni Namaiki da!",
+    "alttitle": "魔王のくせに生イキだっ！"
+   },
+   {
+    "id": "v12994",
+    "title": "Maou no Kuse ni Namaiki da! 2 ~Kondo wa Seisen da!~",
+    "alttitle": "魔王のくせに生イキだっ！2 ～今度は性戦だ！～"
+   },
+   {
+    "id": "v15360",
+    "title": "Maou no Kuse ni Namaiki da! Torotoro Tropical!",
+    "alttitle": "魔王のくせに生イキだっ！とろとろトロピカル！"
+   }
+  ],
+  "法兰西少女": [],
+  "カタネガイ": [
+   {
+    "id": "v55892",
+    "title": "Katanegai",
+    "alttitle": "カタネガイ"
+   }
+  ],
+  "命运石之门：重启": [],
+  "死馆": [
+   {
+    "id": "v19233",
+    "title": "Shiniyuku Kimi, Yakata ni Mebuku Zouo",
+    "alttitle": "死に逝く君、館に芽吹く憎悪"
+   },
+   {
+    "id": "v49274",
+    "title": "Shiniyuku Kishi, Isekai ni Hibiku Danmatsuma",
+    "alttitle": "死に逝く騎士、異世界に響く断末魔"
+   }
+  ],
+  "euphoria": [
+   {
+    "id": "v6540",
+    "title": "euphoria",
+    "alttitle": ""
+   },
+   {
+    "id": "v11770",
+    "title": "Renjou Kata no Euphoria",
+    "alttitle": "恋情過多のユーフォリア"
+   },
+   {
+    "id": "v18939",
+    "title": "Tsuyukusa Euphoria",
+    "alttitle": "露草ユーフォリア"
+   },
+   {
+    "id": "v19492",
+    "title": "Anata Nikki ~Euforia~",
+    "alttitle": "貴方日記～ユーフォリア～"
+   },
+   {
+    "id": "v32397",
+    "title": "Kemomimi Euforia",
+    "alttitle": "けもみみユーフォリア"
+   },
+   {
+    "id": "v38702",
+    "title": "V obyatyakh eyforii",
+    "alttitle": "В объятьях эйфории"
+   },
+   {
+    "id": "v44838",
+    "title": "u4ia",
+    "alttitle": ""
+   },
+   {
+    "id": "v60453",
+    "title": "Hyper Euphoria",
+    "alttitle": "ハイパー・ユーフォリア"
+   },
+   {
+    "id": "v68661",
+    "title": "Aibyou Sekai V Subete ga Ai ni Itaru -Euphoria-",
+    "alttitle": "愛病世界Ⅴ 全てが愛に至る-Euphoria-"
+   },
+   {
+    "id": "v71950",
+    "title": "Zombie Euphoria",
+    "alttitle": ""
+   }
+  ],
+  "创彼女": [
+   {
+    "id": "v31136",
+    "title": "Sousaku Kanojo no Ren'ai Koushiki",
+    "alttitle": "創作彼女の恋愛公式"
+   }
+  ],
+  "悠刻少女": [],
+  "马赛克天使": [],
+  "天狱": [
+   {
+    "id": "v9208",
+    "title": "Shoujo Shin'iki ∽ Shoujo Tengoku -The Garden of Fifth Zoa-",
+    "alttitle": "少女神域∽少女天獄 -The Garden of Fifth Zoa-"
+   }
+  ],
+  "旭光": [
+   {
+    "id": "v49512",
+    "title": "Kyokkou no Marriage",
+    "alttitle": "旭光のマリアージュ"
+   }
+  ],
+  "蒼の彼方のフォーリズム": [
+   {
+    "id": "v4028",
+    "title": "Koi to Senkyo to Chocolate",
+    "alttitle": "恋と選挙とチョコレート"
+   },
+   {
+    "id": "v12849",
+    "title": "Ao no Kanata no Four Rhythm",
+    "alttitle": "蒼の彼方のフォーリズム"
+   },
+   {
+    "id": "v20228",
+    "title": "Ao no Kanata no Four Rhythm - EXTRA1",
+    "alttitle": "蒼の彼方のフォーリズム EXTRA1"
+   },
+   {
+    "id": "v21438",
+    "title": "Ao no Kanata no Four Rhythm - EXTRA2",
+    "alttitle": "蒼の彼方のフォーリズム EXTRA2"
+   },
+   {
+    "id": "v32620",
+    "title": "Ao no Kanata no Four Rhythm - If 01 - Minamo Shirase -",
+    "alttitle": "蒼の彼方のフォーリズム IF 01 - MINAMO SHIRASE -"
+   },
+   {
+    "id": "v56138",
+    "title": "Cang zhi Bifang de Sichongzou: Jiaoyu Shijie de Dajuan",
+    "alttitle": "苍之彼方的四重奏：交予世界的答卷"
+   }
+  ],
+  "小金井荘と金色の揚羽蝶": [
+   {
+    "id": "v63082",
+    "title": "Koganei-sou to Konjiki no Agehachou",
+    "alttitle": "小金井荘と金色の揚羽蝶"
+   }
+  ],
+  "装甲悪鬼村正": [
+   {
+    "id": "v2016",
+    "title": "Soukou Akki Muramasa",
+    "alttitle": "装甲悪鬼村正"
+   },
+   {
+    "id": "v4707",
+    "title": "Soukou Akki Muramasa: Janen Hen",
+    "alttitle": "装甲悪鬼村正 邪念編"
+   },
+   {
+    "id": "v19151",
+    "title": "Soukou Akki Muramasa: Shokuzai Hen",
+    "alttitle": "装甲悪鬼村正 贖罪編"
+   }
+  ],
+  "智代アフター ～It's a Wonderful Life～": [
+   {
+    "id": "v12",
+    "title": "Tomoyo After ~It's a Wonderful Life~",
+    "alttitle": "智代アフター ～It’s a Wonderful Life～"
+   }
+  ],
+  "智代After": [
+   {
+    "id": "v12",
+    "title": "Tomoyo After ~It's a Wonderful Life~",
+    "alttitle": "智代アフター ～It’s a Wonderful Life～"
+   }
+  ],
+  "Rewrite": [
+   {
+    "id": "v751",
+    "title": "Rewrite",
+    "alttitle": ""
+   },
+   {
+    "id": "v917",
+    "title": "Sono Hanabira ni Kuchizuke o",
+    "alttitle": "その花びらにくちづけを"
+   },
+   {
+    "id": "v922",
+    "title": "Sono Hanabira ni Kuchizuke o: Watashi no Ouji-sama",
+    "alttitle": "その花びらにくちづけを わたしの王子さま"
+   },
+   {
+    "id": "v925",
+    "title": "Sono Hanabira ni Kuchizuke o: Anata to Koibito Tsunagi",
+    "alttitle": "その花びらにくちづけを　あなたと恋人つなぎ"
+   },
+   {
+    "id": "v926",
+    "title": "Sono Hanabira ni Kuchizuke o: Itoshisa no Photograph",
+    "alttitle": "その花びらにくちづけを 愛しさのフォトグラフ"
+   },
+   {
+    "id": "v938",
+    "title": "Sono Hanabira ni Kuchizuke o: Anata o Suki na Shiawase",
+    "alttitle": "その花びらにくちづけを　あなたを好きな幸せ"
+   },
+   {
+    "id": "v1162",
+    "title": "Omega no Shikai -1. Shiki no Hajimari-",
+    "alttitle": "Omegaの視界 1.シキのはじまり"
+   },
+   {
+    "id": "v2511",
+    "title": "Sono Hanabira ni Kuchizuke o: Kuchibiru to Kiss de Tsubuyaite",
+    "alttitle": "その花びらにくちづけを 唇とキスで呟いて"
+   },
+   {
+    "id": "v3031",
+    "title": "Sono Hanabira ni Kuchizuke o: Amakute Hoshikute Torokeru Chuu",
+    "alttitle": "その花びらにくちづけを　あまくてほしくてとろけるちゅう"
+   },
+   {
+    "id": "v3413",
+    "title": "Sono Hanabira ni Kuchizuke o: Tenshi no Hanabira Zome",
+    "alttitle": "その花びらにくちづけを 天使の花びら染め"
+   },
+   {
+    "id": "v5744",
+    "title": "Sono Hanabira ni Kuchizuke o: Amakute Otona no Torokeru Chuu",
+    "alttitle": "その花びらにくちづけを あまくておとなのとろけるちゅう"
+   },
+   {
+    "id": "v7249",
+    "title": "Mirai Nikki -13 Ninme no Nikki Shoyuusha-",
+    "alttitle": "未来日記 -13人目の日記所有者-"
+   }
+  ],
+  "Summer Pockets": [
+   {
+    "id": "v20424",
+    "title": "Summer Pockets",
+    "alttitle": ""
+   },
+   {
+    "id": "v50957",
+    "title": "Summer Pockets: Xiari Xuanlan Zhi Zhong",
+    "alttitle": "夏日口袋：夏日绚烂之中"
+   },
+   {
+    "id": "v69324",
+    "title": "Summer Pockets Sunnyside Stories",
+    "alttitle": ""
+   }
+  ],
+  "ONE ～輝く季節へ～": [
+   {
+    "id": "v51",
+    "title": "ONE ~Kagayaku Kisetsu e~",
+    "alttitle": "ONE ～輝く季節へ～"
+   }
+  ],
+  "クドわふたー": [
+   {
+    "id": "v3079",
+    "title": "Kud Wafter",
+    "alttitle": "クドわふたー"
+   }
+  ],
+  "真剑恋": [],
+  "拔作岛": [
+   {
+    "id": "v22899",
+    "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka?",
+    "alttitle": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？"
+   },
+   {
+    "id": "v23741",
+    "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka? 2",
+    "alttitle": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2"
+   }
+  ],
+  "金辉恋曲的FD": [],
+  "この青空に約束を―": [
+   {
+    "id": "v182",
+    "title": "Kono Aozora ni Yakusoku o",
+    "alttitle": "この青空に約束を―"
+   }
+  ],
+  "俺たちに翼はない": [
+   {
+    "id": "v842",
+    "title": "Ore-tachi ni Tsubasa wa Nai ~Prelude~",
+    "alttitle": "俺たちに翼はない ～Prelude～"
+   },
+   {
+    "id": "v1141",
+    "title": "Ore-tachi ni Tsubasa wa Nai",
+    "alttitle": "俺たちに翼はない"
+   },
+   {
+    "id": "v3194",
+    "title": "Ore-tachi ni Tsubasa wa Nai AfterStory",
+    "alttitle": "俺たちに翼はない AfterStory"
+   }
+  ],
+  "Monkeys!¡": [
+   {
+    "id": "v31262",
+    "title": "Monkeys!¡",
+    "alttitle": ""
+   },
+   {
+    "id": "v52734",
+    "title": "A Totally Normal Game About Cute Monkeys",
+    "alttitle": ""
+   }
+  ],
+  "ティンクル☆くるせいだーす": [
+   {
+    "id": "v666",
+    "title": "Twinkle ☆ Crusaders",
+    "alttitle": "ティンクル☆くるせいだーす"
+   },
+   {
+    "id": "v1478",
+    "title": "Twinkle ☆ Crusaders - Miracle Disc",
+    "alttitle": "ティンクル☆くるせいだーす ミラクルディスク"
+   },
+   {
+    "id": "v5937",
+    "title": "Twinkle ☆ Crusaders -Passion Star Stream-",
+    "alttitle": "ティンクル☆くるせいだーす -Passion Star Stream-"
+   }
+  ],
+  "公主女巫": [],
+  "WHITE ALBUM2": [
+   {
+    "id": "v7771",
+    "title": "WHITE ALBUM2",
+    "alttitle": ""
+   },
+   {
+    "id": "v16493",
+    "title": "WHITE ALBUM2 Mini After Story",
+    "alttitle": "WHITE ALBUM2 ミニアフターストーリー"
+   }
+  ],
+  "初雪さくら": [],
+  "初雪樱": [
+   {
+    "id": "v7302",
+    "title": "Hatsuyuki Sakura",
+    "alttitle": "はつゆきさくら"
+   }
+  ],
+  "サマポケ": [
+   {
+    "id": "v20424",
+    "title": "Summer Pockets",
+    "alttitle": ""
+   }
+  ],
+  "夏兜": [],
+  "丸子と銀河竜": [],
+  "丸子与银河龙": [
+   {
+    "id": "v26902",
+    "title": "Marco to Ginga Ryuu",
+    "alttitle": "マルコと銀河竜"
+   }
+  ],
+  "ピュア×コネクト": [
+   {
+    "id": "v16166",
+    "title": "PURE×CONNECT",
+    "alttitle": "ピュア×コネクト"
+   }
+  ],
+  "ゆきこいめると": [
+   {
+    "id": "v15064",
+    "title": "Yuki Koi Melt",
+    "alttitle": "ゆきこいめると"
+   }
+  ],
+  "Dreamin' Her - 僕は、彼女の夢を見る。-": [
+   {
+    "id": "v28915",
+    "title": "Dreamin' Her -Boku wa, Kanojo no Yume o Miru.-",
+    "alttitle": "Dreamin' Her -僕は、彼女の夢を見る。-"
+   }
+  ],
+  "セヴンデイズ あなたとすごす七日間": [
+   {
+    "id": "v19654",
+    "title": "Seven Days: Anata to Sugosu Nanokakan",
+    "alttitle": "セヴンデイズ あなたとすごす七日間"
+   }
+  ],
+  "転性魔王さまは勇者に勝てない！２": [
+   {
+    "id": "v69295",
+    "title": "Tensei Maou-sama wa Yuusha ni Katenai! 2",
+    "alttitle": "転性魔王さまは勇者に勝てない！２"
+   }
+  ],
+  "変態監獄": [],
+  "Hentai Kangoku": [],
+  "車輪の国、向日葵の少女": [
+   {
+    "id": "v57",
+    "title": "Sharin no Kuni, Himawari no Shoujo",
+    "alttitle": "車輪の国、向日葵の少女"
+   },
+   {
+    "id": "v84",
+    "title": "Sharin no Kuni, Yuukyuu no Shounenshoujo",
+    "alttitle": "車輪の国、悠久の少年少女"
+   }
+  ],
+  "春滾滾": [],
+  "サメと七日間": [],
+  "Shark and Seven Days": [],
+  "八命陣": [
+   {
+    "id": "v12455",
+    "title": "Soushuu Senshinkan Gakuen: Hachimyoujin",
+    "alttitle": "相州戦神館學園 八命陣"
+   }
+  ],
+  "景の海のアペイリア": [
+   {
+    "id": "v20860",
+    "title": "Hikari no Umi no Apeiria",
+    "alttitle": "景の海のアペイリア"
+   },
+   {
+    "id": "v21857",
+    "title": "Hikari no Umi no Apeiria ~Casablanca no Kishi~",
+    "alttitle": "景の海のアペイリア ～カサブランカの騎士～"
+   }
+  ],
+  "G線上の魔王": [
+   {
+    "id": "v211",
+    "title": "G-senjou no Maou",
+    "alttitle": "G線上の魔王"
+   },
+   {
+    "id": "v828",
+    "title": "Tayutama -Kiss on My Deity-",
+    "alttitle": "タユタマ -kiss on my deity-"
+   },
+   {
+    "id": "v20273",
+    "title": "G-Senjou no Maou - Dai Bangaihen \"Sharin no Kuni no Maou\"",
+    "alttitle": "G線上の魔王 大番外編『車輪の国の魔王』"
+   }
+  ],
+  "戦女神": [
+   {
+    "id": "v557",
+    "title": "Ikusa Megami 2 ~Ushinawareshi Kioku e no Chinkonka~",
+    "alttitle": "戦女神２ ～失われし記憶への鎮魂歌～"
+   },
+   {
+    "id": "v768",
+    "title": "Ikusa Megami Zero",
+    "alttitle": "戦女神ZERO"
+   },
+   {
+    "id": "v770",
+    "title": "Ikusa Megami",
+    "alttitle": "戦女神"
+   },
+   {
+    "id": "v1843",
+    "title": "Ikusa Megami Celest no Ikinari Kozukuri Shinkon Seikatsu ~Shikata Arumai, Ware o Shikkari Haramasero~",
+    "alttitle": "戦女神セレストのいきなり子作り新婚生活～仕方あるまい、我をしっかり孕ませろ～"
+   },
+   {
+    "id": "v2836",
+    "title": "Ikusa Megami VERITA",
+    "alttitle": "戦女神VERITA"
+   },
+   {
+    "id": "v7573",
+    "title": "Eien no Ikusa Hime",
+    "alttitle": "永焔の戦姫"
+   },
+   {
+    "id": "v11165",
+    "title": "Sei Kishi Athena -Mesubuta e to Ochiru Ikusa Megami-",
+    "alttitle": "性騎士アテナ -メス豚へと堕ちる戦女神-"
+   },
+   {
+    "id": "v13999",
+    "title": "Tenbin no La DEA. ~Ikusa Megami Memoria~",
+    "alttitle": "天秤のLa DEA。 ～戦女神MEMORIA～"
+   },
+   {
+    "id": "v16137",
+    "title": "Ore no Saimin Fantasia ~Ero Saimin de Ikusa Megami kara Maou made Hame Houdai!!~",
+    "alttitle": "俺の催眠ファンタジア ～エロ催眠で戦女神から魔王までハメ放題!!～"
+   }
+  ],
+  "最果てのイマ": [
+   {
+    "id": "v1278",
+    "title": "Saihate no Ima",
+    "alttitle": "最果てのイマ"
+   }
+  ],
+  "春開意遥遥": [],
+  "Summer Pockets REFLECTION BLUE": [
+   {
+    "id": "v20424",
+    "title": "Summer Pockets",
+    "alttitle": ""
+   }
+  ],
+  "魔法×綺舎": [],
+  "Witches spiritual home": [
+   {
+    "id": "v21455",
+    "title": "Maho x Roba -Witches Spiritual Home-",
+    "alttitle": "まほ×ろば -Witches spiritual home-"
+   }
+  ],
+  "彼女を夢見た": [],
+  "アイキス": [
+   {
+    "id": "v26180",
+    "title": "Ai Kiss",
+    "alttitle": "アイキス"
+   },
+   {
+    "id": "v28985",
+    "title": "Ai Kiss 2",
+    "alttitle": "アイキス2"
+   },
+   {
+    "id": "v29759",
+    "title": "Ai Kiss 2 - Shinnyuusei wa Osuki Desu ka?",
+    "alttitle": "アイキス2 新入生はお好きですか？"
+   },
+   {
+    "id": "v32132",
+    "title": "Ai Kiss 3",
+    "alttitle": "アイキス３"
+   },
+   {
+    "id": "v39905",
+    "title": "Ai Kiss FD - Nanase After",
+    "alttitle": "アイキスFD 七瀬アフター"
+   }
+  ],
+  "ルーシー -彼女が望んだすべて-": [],
+  "Lucy -The Eternity She Wished For-": [
+   {
+    "id": "v16743",
+    "title": "Lucy - Geunyeoga Baradeon Geot -",
+    "alttitle": "루시 - 그녀가 바라던 것 -"
+   }
+  ],
+  "ルーシー": [
+   {
+    "id": "v89",
+    "title": "_summer",
+    "alttitle": ""
+   },
+   {
+    "id": "v1161",
+    "title": "Omega no Shikai -Aki Kaketa Shiki no Ai-",
+    "alttitle": "Omegaの視界 アキかけたシキのアイ"
+   },
+   {
+    "id": "v1162",
+    "title": "Omega no Shikai -1. Shiki no Hajimari-",
+    "alttitle": "Omegaの視界 1.シキのはじまり"
+   },
+   {
+    "id": "v1294",
+    "title": "ARIA The ORIGINATION ~Aoi Hoshi no Il Cielo~",
+    "alttitle": "ARIA The ORIGINATION ～蒼い惑星のエルシエロ～"
+   },
+   {
+    "id": "v1502",
+    "title": "Code Geass ~Hangyaku no Lelouch~ Lost Colors",
+    "alttitle": "コードギアス 反逆のルルーシュ　LOST COLORS"
+   },
+   {
+    "id": "v1971",
+    "title": "Lucian Bee's: Resurrection Supernova",
+    "alttitle": ""
+   },
+   {
+    "id": "v2390",
+    "title": "Hikari no Valusia ~What a beautiful hopes~",
+    "alttitle": "白光のヴァルーシア ～What a beautiful hopes～"
+   },
+   {
+    "id": "v2565",
+    "title": "Seitenshi Yumiel Shadow Crusade",
+    "alttitle": "聖天使ユミエル シャドークルセイド"
+   },
+   {
+    "id": "v3862",
+    "title": "Enbou no Felshis ~Horizon of the Earth and Sky~",
+    "alttitle": "遠望のフェルシス Horizon of the earth and sky"
+   },
+   {
+    "id": "v4984",
+    "title": "Ripple ~Blue Seal e Youkoso~",
+    "alttitle": "Ripple～ブルーシールへようこそっ～"
+   },
+   {
+    "id": "v5306",
+    "title": "Fukushuu no Susume ~Gyakuten no Catharsis~",
+    "alttitle": "復讐ノススメ～逆転のカタルシス～"
+   },
+   {
+    "id": "v5784",
+    "title": "Smile☆Shooter ~First☆Ticket~",
+    "alttitle": "スマイル☆シューター ～ふぁーすと☆ちけっと～"
+   }
+  ],
+  "サクラノ詩": [
+   {
+    "id": "v562",
+    "title": "Sakura no Uta -Sakura no Mori no Ue o Mau-",
+    "alttitle": "サクラノ詩－櫻の森の上を舞う－"
+   },
+   {
+    "id": "v60562",
+    "title": "Sakura no Uta Re:Graphic Append Disc",
+    "alttitle": "サクラノ詩 Re:Graphic アペンドディスク"
+   }
+  ],
+  "Oboro Muramasa": [],
+  "Muramasa: The Demon Blade": [],
+  "13 Sentinels: Aegis Rim": [],
+  "十三機兵防衛圏 デジタル・アーカイブス": [],
+  "Unicorn Overlord": [
+   {
+    "id": "v52141",
+    "title": "Unicorn Overlord -Guowang de Jiari-",
+    "alttitle": "Unicorn Overlord -国王的假日-"
+   }
+  ],
+  "レディ・エクスプロージョン": [],
+  "Lady Explosion": [],
+  "少女世界のサバイバル": [],
+  "少女世界の生存戦略": [],
+  "少女世界のサバイバルガイド": [],
+  "終わらない前奏曲": [],
+  "終わらない前奏詩": [],
+  "フランス少女": [],
+  "フランス少女 ～Une fille blanche～": [],
+  "France Shoujo": [
+   {
+    "id": "v800",
+    "title": "France Shoujo ~Une fille blanche~",
+    "alttitle": "仏蘭西少女～Une fille blanche～"
+   }
+  ],
+  "STEINS;GATE 0": [
+   {
+    "id": "v2002",
+    "title": "STEINS;GATE",
+    "alttitle": ""
+   },
+   {
+    "id": "v11660",
+    "title": "STEINS;GATE: Senkei Kousoku no Phenogram",
+    "alttitle": "STEINS;GATE 線形拘束のフェノグラム"
+   },
+   {
+    "id": "v17102",
+    "title": "STEINS;GATE 0",
+    "alttitle": ""
+   }
+  ],
+  "死館": [],
+  "死館 -DEAD MANSION-": [],
+  "死館 ～DEAD MANSION～": [],
+  "創彼女": [],
+  "創彼女 ～クリエイト・ガール～": [],
+  "Create Girl": [
+   {
+    "id": "v31136",
+    "title": "Sousaku Kanojo no Ren'ai Koushiki",
+    "alttitle": "創作彼女の恋愛公式"
+   },
+   {
+    "id": "v46214",
+    "title": "In an effort to get my two friends to date, I created a Magical Girl D&D campaign?!",
+    "alttitle": ""
+   }
+  ],
+  "悠刻のファムファタル": [
+   {
+    "id": "v50072",
+    "title": "Yuukoku no Femme Fatale",
+    "alttitle": "悠刻のファムファタル"
+   }
+  ],
+  "モザイクエンジェル": [],
+  "Mosaic Angel": [
+   {
+    "id": "v10804",
+    "title": "Boku ga Tenshi ni Natta Wake",
+    "alttitle": "僕が天使になった理由"
+   }
+  ],
+  "モザイク・エンジェル": [],
+  "天獄": [
+   {
+    "id": "v2463",
+    "title": "Gakuen Tengoku ~Kyonyuu de Ikimakuri~",
+    "alttitle": "学園天獄～巨乳でイキまくり～"
+   },
+   {
+    "id": "v9208",
+    "title": "Shoujo Shin'iki ∽ Shoujo Tengoku -The Garden of Fifth Zoa-",
+    "alttitle": "少女神域∽少女天獄 -The Garden of Fifth Zoa-"
+   },
+   {
+    "id": "v12585",
+    "title": "Niizuma Tokusou Patoreiza ~Ryakudatsu Tengoku Hen~",
+    "alttitle": "新妻特捜パトレイザー ～略奪天獄篇～"
+   },
+   {
+    "id": "v25938",
+    "title": "Gakuen Tengoku",
+    "alttitle": "学怨天獄"
+   },
+   {
+    "id": "v33150",
+    "title": "Tengoku Struggle -strayside-",
+    "alttitle": "天獄ストラグル -strayside-"
+   },
+   {
+    "id": "v40171",
+    "title": "Queen Succubus no Wana~Tengoku e~",
+    "alttitle": "クイーンサキュバスの罠～天獄へ～"
+   },
+   {
+    "id": "v45631",
+    "title": "Kousoukenki Arch Braver Gakuen Tengoku",
+    "alttitle": "光装剣姫アークブレイバー 楽園天獄"
+   },
+   {
+    "id": "v49512",
+    "title": "Kyokkou no Marriage",
+    "alttitle": "旭光のマリアージュ"
+   },
+   {
+    "id": "v58442",
+    "title": "GAKUEN-Tengoku",
+    "alttitle": "GAKUEN-天獄"
+   },
+   {
+    "id": "v66155",
+    "title": "Tengoku no Vinea ~Saiyaku no Majo to Nanatsu no Tsumi~",
+    "alttitle": "天獄のヴィネア〜災厄の魔女と七つの罪〜"
+   }
+  ],
+  "智代アフター": [
+   {
+    "id": "v12",
+    "title": "Tomoyo After ~It's a Wonderful Life~",
+    "alttitle": "智代アフター ～It’s a Wonderful Life～"
+   }
+  ],
+  "真剣で私に恋しなさい！": [
+   {
+    "id": "v1143",
+    "title": "Maji de Watashi ni Koi Shinasai!",
+    "alttitle": "真剣で私に恋しなさい！"
+   },
+   {
+    "id": "v6245",
+    "title": "Maji de Watashi ni Koishinasai! S",
+    "alttitle": "真剣で私に恋しなさい！S"
+   },
+   {
+    "id": "v16539",
+    "title": "\"Maji de Watashi ni Koishinasai!\" Drama CD",
+    "alttitle": "「真剣で私に恋しなさい！」ドラマCD"
+   },
+   {
+    "id": "v20012",
+    "title": "Maji de Watashi ni Koishinasai!! Spark",
+    "alttitle": "真剣で私に恋しなさい！！SPARK"
+   },
+   {
+    "id": "v20598",
+    "title": "Maji de Watashi ni Koishinasai! A-1",
+    "alttitle": "真剣で私に恋しなさい！A-1"
+   },
+   {
+    "id": "v20599",
+    "title": "Maji de Watashi ni Koishinasai! A-2",
+    "alttitle": "真剣で私に恋しなさい！A-2"
+   },
+   {
+    "id": "v20600",
+    "title": "Maji de Watashi ni Koishinasai! A-3",
+    "alttitle": "真剣で私に恋しなさい！A-3"
+   },
+   {
+    "id": "v20601",
+    "title": "Maji de Watashi ni Koishinasai! A-4",
+    "alttitle": "真剣で私に恋しなさい！A-4"
+   },
+   {
+    "id": "v20602",
+    "title": "Maji de Watashi ni Koishinasai! A-5",
+    "alttitle": "真剣で私に恋しなさい！A-5"
+   },
+   {
+    "id": "v20604",
+    "title": "Maji de Watashi ni Koishinasai! A Plus Disk",
+    "alttitle": "真剣で私に恋しなさい！Ａ プラスディスク"
+   },
+   {
+    "id": "v27092",
+    "title": "Maji de Watashi ni Koishinasai! A - Ryouken Route After",
+    "alttitle": "真剣で私に恋しなさい! A 猟犬ルートアフター"
+   }
+  ],
+  "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？": [
+   {
+    "id": "v22899",
+    "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka?",
+    "alttitle": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？"
+   },
+   {
+    "id": "v23741",
+    "title": "Nukige Mitai na Shima ni Sunderu Watashi wa Dou Surya Ii Desu ka? 2",
+    "alttitle": "抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか？ 2"
+   }
+  ],
+  "金色ラブリッチェ -Golden Time-": [
+   {
+    "id": "v21852",
+    "title": "Kin'iro Loveriche",
+    "alttitle": "金色ラブリッチェ"
+   },
+   {
+    "id": "v24717",
+    "title": "Kin'iro Loveriche -Golden Time-",
+    "alttitle": "金色ラブリッチェ-Golden Time-"
+   }
+  ],
+  "プリンセスウィッチ": [],
+  "プリンセス・ウィッチ": [],
+  "初雪の桜": [],
+  "はつゆきさくら": [
+   {
+    "id": "v7302",
+    "title": "Hatsuyuki Sakura",
+    "alttitle": "はつゆきさくら"
+   }
+  ],
+  "サマーポケッツ": [
+   {
+    "id": "v20424",
+    "title": "Summer Pockets",
+    "alttitle": ""
+   }
+  ],
+  "マルコと銀河竜": [
+   {
+    "id": "v26902",
+    "title": "Marco to Ginga Ryuu",
+    "alttitle": "マルコと銀河竜"
+   }
+  ]
+ },
+ "byId": {}
+}
